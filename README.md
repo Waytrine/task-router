@@ -10,7 +10,7 @@
 
 <a href="https://huggingface.co/Waytrine/task-router"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Waytrine%2Ftask--router-ffd21e" alt="Model weights on Hugging Face: Waytrine/task-router"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-blue" alt="Code license: MIT"></a> <a href="https://huggingface.co/Waytrine/task-router"><img src="https://img.shields.io/badge/weights-Apache--2.0-blue" alt="Weights license: Apache-2.0"></a>
 
-**[Model weights](https://huggingface.co/Waytrine/task-router)** · **[Case study](https://wyt.si/task-router/)** · **[API reference](https://wyt.si/task-router/api/)** · **[Model card](MODEL_CARD.md)**
+**[Model weights](https://huggingface.co/Waytrine/task-router)** · **[Case study](https://wyt.si/task-router/)** · **[API reference](https://wyt.si/task-router/api/)** · **[Model card](MODEL_CARD.md)** · **[Model & eval card](#model--eval-card)** · **[Code map](#code-map)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/headline-dark.svg">
@@ -37,6 +37,44 @@ v4 was trained on synthetic data only and scored 97.8% on the synthetic test, bu
 - **The client never waits on it.** PugPort calls with a deadline, falls back to rule-based routing on a miss or error, backs off for 30 s after an error, and pins the model version and the SHA-256 of the weights that every response reports.
 
 Fine-tuned with the [Laya](https://github.com/NandhaKishorM/laya) framework from `convaiinnovations/laya-multilingual` (encoder `jhu-clsp/mmBERT-base`). Chinese and English. The service design (single-flight queue, stale-job dropping, logs without request bodies) is explained in the [API reference](service/API.md#design-decisions).
+
+## Model & eval card
+
+The short version of the [model card](MODEL_CARD.md) and [evaluation notes](eval/README.md). Every number below is copied from [`eval/synthetic/v4_test_report.json`](eval/synthetic/v4_test_report.json) or [`eval/REAL_TRAFFIC.md`](eval/REAL_TRAFFIC.md).
+
+| | |
+|---|---|
+| **Model** | `jhu-clsp/mmBERT-base` encoder (ModernBERT, 22 layers, hidden size 768), fine-tuned with Laya from `convaiinnovations/laya-multilingual`. 321,908,998 parameters (322M), counted from the v4 weights. |
+| **Heads** | Ten single-choice questions answered in one encoder pass. Task: `task_type` (10 labels), `difficulty` (4), `input_modality` (6), `media_output` (9). Tools: `web_search`, `document_read`, `run_commands`, `browser_use` (yes / no / unclear). Scope: `project_access` (4), `executor_intent` (6). |
+| **Training loss** | Soft cross-entropy (Laya `loss="soft-ce"`). Each (request, question) pair is one decision, scored only over that question's own labels; the loss is the mean over all decisions in a batch. 4 epochs, encoder not frozen, encoder LR 2.5e-5, head LR 1e-4. Full settings: [training configuration](training/README.md#recorded-training-configuration-v1-v4). |
+| **Evaluation metrics** | Per-head accuracy, per-head macro-F1 over the labels present in the evaluated set, exact match (all ten heads right), and a majority-class baseline taken from the training labels and scored by the same code. Missing or invalid answers count as wrong. Code: [`score()`](training/evaluate.py#L24) and [`majority_predictions()`](training/evaluate.py#L57). |
+| **Data** | v1-v4: synthetic bilingual rows (400 base rows in 169 families; family-grouped splits; up to 720 training rows). v5: v4 rows plus 75 reviewed real requests (private). Sealed holdout: 30 real requests, frozen with a SHA-256 manifest before v5 training and scored once. |
+| **Serving** | Advice only; PugPort's policy layer always wins. Median 37 ms on short requests (Apple silicon, MPS, FP32); RTX 4060 laptop: median 82 ms, p95 107 ms. One inference at a time, queue of 8, waits over 2.5 s dropped, 30 requests per minute per client. |
+| **In production** | v4. v5 is evaluated, not yet rolled out, and its weights are not published. |
+
+Per head. The synthetic test has 60 rows; the sealed real set has 30 (one item = 3.3 points per head).
+
+| Head | Labels | Synthetic test, majority: acc / macro-F1 | Synthetic test, v4: acc / macro-F1 | Sealed real, majority: acc | Sealed real, v4: acc | Sealed real, v5: acc |
+|---|---:|---:|---:|---:|---:|---:|
+| `task_type` | 10 | 30.0% / 0.05 | 98.3% / 0.96 | 86.7% | 86.7% | 93.3% |
+| `difficulty` | 4 | 33.3% / 0.12 | 90.0% / 0.93 | 23.3% | 33.3% | 80.0% |
+| `web_search` | 3 | 80.0% / 0.30 | 100.0% / 1.00 | 90.0% | 96.7% | 96.7% |
+| `input_modality` | 6 | 76.7% / 0.14 | 100.0% / 1.00 | 96.7% | 96.7% | 96.7% |
+| `document_read` | 3 | 86.7% / 0.31 | 100.0% / 1.00 | 66.7% | 70.0% | 73.3% |
+| `media_output` | 9 | 66.7% / 0.09 | 100.0% / 1.00 | 100.0% | 100.0% | 100.0% |
+| `project_access` | 4 | 70.0% / 0.21 | 96.7% / 0.93 | 10.0% | 26.7% | 96.7% |
+| `run_commands` | 3 | 80.0% / 0.30 | 100.0% / 1.00 | 26.7% | 40.0% | 96.7% |
+| `browser_use` | 3 | 86.7% / 0.31 | 100.0% / 1.00 | 96.7% | 96.7% | 96.7% |
+| `executor_intent` | 6 | 86.7% / 0.19 | 93.3% / 0.59 | 80.0% | 73.3% | 80.0% |
+| **Mean of ten** | | **69.7% / 0.20** | **97.8% / 0.94** | **67.7%** | **72.0%** | **91.0%** |
+| **Exact (all ten right)** | | | **78.3%** | | **3.3%** | **40.0%** |
+
+How to read it:
+
+- **Accuracy alone hides rare labels.** `executor_intent` is 93.3% accurate on the synthetic test but its macro-F1 is 0.59: the rare labels (`assign`, `exclude`, `reassign`, `mention_only`, two rows each) carry the errors.
+- **The synthetic test is a regression number.** It was reused across rounds; v4's 72.0% on real requests is the honest score for v4.
+- **v5 fixed the heads that failed on real traffic** (`difficulty`, `project_access`, `run_commands`) with 75 reviewed real rows, and kept the synthetic scores (97.8% on the same test).
+- **Not known from this repository:** macro-F1 on the sealed real set (only accuracy aggregates are published; per-item results stay private), human-label agreement, and end-to-end routing outcomes against an LLM judge or PugPort's rule-based router.
 
 ## Try it in two minutes
 
@@ -89,16 +127,22 @@ Deployment, limits and privacy: [`service/README.md`](service/README.md). Contra
 
 </details>
 
-## Repository map
+## Code map
 
-| Path | What is there |
+| Question | Where to look |
 |---|---|
-| [`MODEL_CARD.md`](MODEL_CARD.md) | Architecture, all labels, training data and procedure, evaluation, limitations. |
-| [`data/`](data/) | The synthetic bilingual dataset: splits for every round, questions, hashes, provenance, label guide. |
-| [`training/`](training/) | Dataset builder, evaluator and the Colab notebook for one training round. |
-| [`eval/`](eval/) | Per-round synthetic reports, and the [real-traffic results](eval/REAL_TRAFFIC.md) with the open-model comparison. |
-| [`service/`](service/) | The inference API: app, request contract, OpenAPI spec, [API reference](service/API.md), deploy examples. |
-| [`tests/`](tests/) | Standard-library tests for all of the above. |
+| What are the ten questions and their labels? | [`data/questions.json`](data/questions.json) (wording and criteria the model reads); [`CHOICES` in `service/contract.py`](service/contract.py#L9) (the label sets the API accepts) |
+| What reaches the model, and how is long input cut to fit? | [`valid_state()`](service/contract.py#L27) checks the five-part state; [`pack_state()`](service/contract.py#L44) fits it into the token budget and keeps both ends of the message |
+| How is the model served without blocking the caller? | [`TaskRouterApp`](service/app.py#L187): [`_admit()`](service/app.py#L276) (one running plus a queue of 8, else 503), [`_run_queue()`](service/app.py#L237) (drops jobs that waited more than [`MAX_QUEUE_WAIT_SECONDS`](service/app.py#L43)), [`_rate_check()`](service/app.py#L296) (30 per rolling minute per client) |
+| Which model version answered? | [`MODEL_VERSION`](service/app.py#L40), returned in every response with the weights' SHA-256 so the client can pin both |
+| What is the training loss and configuration? | [`training/task_router_colab.ipynb`](training/task_router_colab.ipynb) (training cell: `loss="soft-ce"`); recorded values in [`training/README.md`](training/README.md#recorded-training-configuration-v1-v4) |
+| How is a checkpoint scored? | [`score()`](training/evaluate.py#L24): per-head accuracy, macro-F1, exact match, per-language; [`majority_predictions()`](training/evaluate.py#L57): the baseline |
+| How are evaluation rows kept out of training? | [`split_records()`](training/build_dataset.py#L74) splits by scenario family; [`test_no_family_group_or_message_crosses_from_training_into_evaluation`](tests/test_dataset.py#L60) checks every published file |
+| Where are the published numbers? | [`eval/synthetic/`](eval/synthetic/) (per-round reports and mistake files), [`eval/REAL_TRAFFIC.md`](eval/REAL_TRAFFIC.md) (sealed real set and open-model comparison) |
+| How does PugPort use the answers? | In the PugPort repository: [`laya-runtime.ts`](https://github.com/pugport/pugport/blob/main/src/server/laya-runtime.ts) (calls with a deadline, falls back to rules on any miss or error, 30 s cooldown, pins the model version and weight hash), [`laya-policy.ts`](https://github.com/pugport/pugport/blob/main/src/server/laya-policy.ts) (`layaPolicy()`: advice can never widen a permission; conflicts are recorded and the advice dropped), [`LAYA-ROUTING.md`](https://github.com/pugport/pugport/blob/main/docs/LAYA-ROUTING.md) |
+| Tests | [`tests/`](tests/): 50 standard-library tests for the dataset, scoring, contract, service and docs (`python -m unittest discover -s tests`) |
+
+Folders: [`MODEL_CARD.md`](MODEL_CARD.md) (architecture, labels, training, evaluation, limits) · [`data/`](data/) (synthetic dataset, splits, hashes, provenance, [label guide](data/LABEL_GUIDE.md)) · [`training/`](training/) · [`eval/`](eval/) · [`service/`](service/) ([API reference](service/API.md), [OpenAPI](service/openapi.yaml), deploy examples) · [`tests/`](tests/)
 
 ## Limits
 
