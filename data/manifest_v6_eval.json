@@ -1,0 +1,130 @@
+{
+  "dataset_version": "pugport-routing-v6-eval-slices",
+  "frozen_before_v6_training": true,
+  "rows": 160,
+  "families": 106,
+  "slices": {
+    "everyday_general": 40,
+    "french_codeswitch": 40,
+    "pug_pack_vs_direct": 40,
+    "bot_routine_intent": 40
+  },
+  "languages": {
+    "zh": 42,
+    "en": 42,
+    "fr": 60,
+    "cs": 16
+  },
+  "heads": [
+    "task_type",
+    "difficulty",
+    "web_search",
+    "input_modality",
+    "document_read",
+    "media_output",
+    "project_access",
+    "run_commands",
+    "browser_use",
+    "executor_intent",
+    "orchestration",
+    "schedule_intent"
+  ],
+  "core_heads": [
+    "task_type",
+    "difficulty",
+    "web_search",
+    "input_modality",
+    "document_read",
+    "media_output",
+    "project_access",
+    "run_commands",
+    "browser_use",
+    "executor_intent"
+  ],
+  "optional_heads": [
+    "orchestration",
+    "schedule_intent"
+  ],
+  "head_distributions": {
+    "task_type": {
+      "research": 20,
+      "conversation": 27,
+      "data_analysis": 6,
+      "writing": 15,
+      "media": 14,
+      "translation": 8,
+      "unclear": 4,
+      "automation": 41,
+      "mixed": 5,
+      "coding": 20
+    },
+    "difficulty": {
+      "standard": 67,
+      "simple": 64,
+      "unclear": 5,
+      "complex": 24
+    },
+    "web_search": {
+      "yes": 34,
+      "no": 122,
+      "unclear": 4
+    },
+    "input_modality": {
+      "text": 150,
+      "image": 5,
+      "audio": 3,
+      "video": 2
+    },
+    "document_read": {
+      "no": 143,
+      "yes": 16,
+      "unclear": 1
+    },
+    "media_output": {
+      "none": 143,
+      "image_edit": 5,
+      "unclear": 4,
+      "image_create": 4,
+      "music": 1,
+      "speech": 1,
+      "video_render": 2
+    },
+    "project_access": {
+      "none": 126,
+      "unclear": 5,
+      "write": 16,
+      "read": 13
+    },
+    "run_commands": {
+      "no": 133,
+      "unclear": 5,
+      "yes": 22
+    },
+    "browser_use": {
+      "no": 150,
+      "unclear": 4,
+      "yes": 6
+    },
+    "executor_intent": {
+      "none": 140,
+      "assign": 8,
+      "exclude": 4,
+      "mention_only": 4,
+      "reassign": 4
+    },
+    "orchestration": {
+      "single_agent": 90,
+      "direct": 45,
+      "swarm": 25
+    },
+    "schedule_intent": {
+      "none": 126,
+      "recurring": 21,
+      "once": 13
+    }
+  },
+  "sha256": {
+    "data/eval_v6_slices.jsonl": "613ba816fa2eb254d484b475f3e37f1d2c443c72f3e455b90c239d07e5276372",
+    "data/questions_v6.json": "f59761c312006fc7ca933326cfb5958bc610dfcd22e9a89ade0d05168821add9"
+  }
+}

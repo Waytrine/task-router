@@ -1,0 +1,65 @@
+{
+  "finished_at_utc": "2026-12-10T00:26:51.164253+00:00",
+  "device": "cuda",
+  "train_seconds": 1039.13,
+  "train_items": 13668,
+  "epoch_loss": [
+    0.336867,
+    0.111777,
+    0.030531,
+    0.004098
+  ],
+  "calib_items": 1680,
+  "calib_skipped": {},
+  "temperature": [
+    3.141249418258667,
+    1.0,
+    1.0
+  ],
+  "temperature_by_options": {},
+  "before_calibration": {
+    "items": 1680,
+    "loss": 0.5774,
+    "accuracy": 0.9214,
+    "mean_confidence": 0.9941,
+    "ece": 0.0736,
+    "brier": 0.1487,
+    "brier_top1": 0.0731,
+    "by_type": {
+      "choice": {
+        "items": 1680,
+        "loss": 0.5774,
+        "accuracy": 0.9214,
+        "mean_confidence": 0.9941,
+        "ece": 0.0736,
+        "brier": 0.1487,
+        "brier_top1": 0.0731
+      }
+    }
+  },
+  "after_calibration": {
+    "items": 1680,
+    "loss": 0.2464,
+    "accuracy": 0.9214,
+    "mean_confidence": 0.9419,
+    "ece": 0.0249,
+    "brier": 0.1241,
+    "brier_top1": 0.0584,
+    "by_type": {
+      "choice": {
+        "items": 1680,
+        "loss": 0.2464,
+        "accuracy": 0.9214,
+        "mean_confidence": 0.9419,
+        "ece": 0.0249,
+        "brier": 0.1241,
+        "brier_top1": 0.0584
+      }
+    }
+  },
+  "abstention_thresholds": {
+    "choice:6-10": 0.2285,
+    "choice:3-5": 0.4605
+  },
+  "model_safetensors_sha256": "a8d2094d9ea54f1a124c65f741826782d2eb97570a0c69d71c84476e709204d0"
+}

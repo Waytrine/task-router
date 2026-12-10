@@ -17,6 +17,7 @@ All numbers are label agreement on held-out rows: **mean accuracy** over the ten
 | Task Router v2 | 400 | 83.7% | 31.7% |
 | Task Router v3 | 520 | 96.2% | 70.0% |
 | Task Router v4 | 720 | 97.8% | 78.3% |
+| Task Router v6 | 1,259 | 99.2% | 91.7% |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/synthetic-curve-dark.svg">
@@ -70,6 +71,53 @@ How to read them:
 - **Independent set:** 12 Chinese + 12 English scenarios, labels frozen before inference, template-reviewed against training data.
 
 v4 per head on the independent 24: task_type 23/24, difficulty 21/24, web_search 24/24, input_modality 21/24, document_read 22/24, media_output 24/24, project_access 23/24, run_commands 23/24, browser_use 23/24, executor_intent 20/24. The fresh and independent sets are not included in this repository.
+
+## Multilingual 4-slice held-out eval (v6)
+
+[`data/eval_v6_slices.jsonl`](../data/eval_v6_slices.jsonl) (160 rows, 106 families, 40 per slice, SHA-256 `613ba816fa2eb254d484b475f3e37f1d2c443c72f3e455b90c239d07e5276372`) was built and blind-reviewed before v6 training with zero family, scenario-group, exact-message, or 4-gram Jaccard (>=0.55) overlap against [`data/train_v6.jsonl`](../data/train_v6.jsonl) (`tests/test_dataset_v6.py`). Full reports live in [`v6/`](v6/).
+
+| Model | Core-10 mean | Core-10 exact | `everyday_general` | `french_codeswitch` | `pug_pack_vs_direct` | `bot_routine_intent` | Opt-2 (`orchestration`, `schedule_intent`) | All-12 mean |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Majority baseline (Core-10) | 74.6% | 0.0% | – | – | – | – | – | – |
+| Untuned base (`1720e3e`) | 44.0% | 0.0% | 42.5% | 46.8% | 37.0% | 49.8% | 54.7% | 45.8% |
+| Task Router v4 (720 rows) | 90.0% | 40.0% | 91.0% | 88.8% | 91.5% | 88.8% | 60.6% (zero-shot) | 85.1% |
+| **Task Router v6 (1,259 rows)** | **96.3%** | **66.9%** | **96.0%** | **96.8%** | **97.3%** | **95.3%** | **97.8%** | **96.6%** |
+
+Per-language Core-10 accuracy on `eval_v6_slices.jsonl`:
+
+| Language | Rows | Base | v4 | v6 | Gain (v4 → v6) |
+|---|---:|---:|---:|---:|---:|
+| English (`en`) | 42 | 41.7% | 92.1% | **96.9%** | +4.8 pp |
+| Chinese (`zh`) | 42 | 46.4% | 91.4% | **95.5%** | +4.1 pp |
+| French (`fr`) | 60 | 43.8% | 87.3% | **96.3%** | **+9.0 pp** |
+| Code-switching (`cs`) | 16 | 44.4% | 90.6% | **96.9%** | +6.3 pp |
+
+Per-head accuracy and macro-F1 on `eval_v6_slices.jsonl` (every head improved):
+
+| Head | Base | v4 (F1) | v6 (F1) | Delta |
+|---|---:|---:|---:|---:|
+| `task_type` | 29.4% | 75.0% (0.738) | **91.9% (0.921)** | +16.9 pp |
+| `difficulty` | 34.4% | 75.6% (0.748) | **80.0% (0.835)** | +4.4 pp |
+| `web_search` | 28.1% | 85.6% (0.717) | **98.1% (0.981)** | +12.5 pp |
+| `input_modality` | 18.8% | 96.3% (0.839) | **99.4% (0.976)** | +3.1 pp |
+| `document_read` | 60.6% | 96.9% (0.651) | **97.5% (0.785)** | +0.6 pp |
+| `media_output` | 80.6% | 96.9% (0.859) | **98.8% (0.947)** | +1.9 pp |
+| `project_access` | 52.5% | 86.3% (0.638) | **98.8% (0.954)** | +12.5 pp |
+| `run_commands` | 38.8% | 93.8% (0.831) | **99.4% (0.962)** | +5.6 pp |
+| `browser_use` | 36.9% | 95.6% (0.611) | **99.4% (0.969)** | +3.8 pp |
+| `executor_intent` | 60.0% | 98.1% (0.836) | **100.0% (1.000)** | +1.9 pp |
+| `orchestration` *(opt)* | 31.3% | 43.1% (0.425) | **97.5% (0.971)** | +54.4 pp |
+| `schedule_intent` *(opt)* | 78.1% | 78.1% (0.292) | **98.1% (0.957)** | +20.0 pp |
+
+**Offline scoring on the private 30-item sealed real-traffic holdout** (on the host holding that sealed split):
+
+```sh
+python training/evaluate.py run /path/to/sealed_real_30.jsonl \
+  --model-dir /path/to/task-router-v6-checkpoint \
+  --out runs/v6-sealed-real-30 \
+  --train-data data/train_v6.jsonl \
+  --device mps   # or cuda / cpu
+```
 
 ## Method
 

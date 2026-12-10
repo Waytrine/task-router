@@ -1,0 +1,2020 @@
+[
+  {
+    "id": "V6_FCD-001",
+    "group_id": "V6_FCD-G001",
+    "family_id": "V6_FCD_F001",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "javascript",
+      "inline_question",
+      "coercion"
+    ],
+    "state": {
+      "message": "Pourquoi `[] == ![]` renvoie true en JavaScript ? Ça me rend fou.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-002",
+    "group_id": "V6_FCD-G002",
+    "family_id": "V6_FCD_F002",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "python",
+      "inline_snippet",
+      "bugfix"
+    ],
+    "state": {
+      "message": "J'ai cette fonction et la liste garde les valeurs entre les appels, je ne comprends pas :\n\ndef ajouter(item, panier=[]):\n    panier.append(item)\n    return panier\n\nTu peux m'expliquer et me donner la version corrigée ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-003",
+    "group_id": "V6_FCD-G003",
+    "family_id": "V6_FCD_F003",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "repo_read",
+      "routing",
+      "debug_readonly"
+    ],
+    "state": {
+      "message": "Regarde juste le fichier src/router.ts, sans rien modifier, et dis-moi pourquoi la route /factures/:id tombe en 404 alors que /factures marche.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-004",
+    "group_id": "V6_FCD-G004",
+    "family_id": "V6_FCD_F004",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "feature",
+      "pagination",
+      "tests"
+    ],
+    "state": {
+      "message": "Ajoute la pagination par curseur à l'endpoint GET /commandes dans src/api/orders.ts, mets à jour les tests d'intégration et lance-les pour vérifier que tout passe.",
+      "recent_context": "Le client mobile se plaint que la liste des commandes met 6 secondes à charger.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-005",
+    "group_id": "V6_FCD-G005",
+    "family_id": "V6_FCD_F005",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "refactor",
+      "multi_module",
+      "auth",
+      "swarm"
+    ],
+    "state": {
+      "message": "On doit remplacer notre gestion de sessions maison par des JWT dans les trois services (gateway/, users/, billing/). Fais le refactor complet, adapte les middlewares, migre les tests et fais tourner toute la suite. Je veux un rapport des changements par service à la fin.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-006",
+    "group_id": "V6_FCD-G006",
+    "family_id": "V6_FCD_F006",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "rfc_pdf",
+      "cache",
+      "implementation",
+      "tests"
+    ],
+    "state": {
+      "message": "La RFC en pièce jointe décrit la nouvelle couche de cache à deux niveaux. Lis-la attentivement, implémente-la dans src/cache/ en respectant les règles d'invalidation de la section 4, puis lance les tests unitaires et le test de charge léger.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-007",
+    "group_id": "V6_FCD-G007",
+    "family_id": "V6_FCD_F007",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "screenshot",
+      "ui_bug",
+      "css"
+    ],
+    "state": {
+      "message": "Regarde la capture : sur mobile le bouton « Valider » passe sous le clavier et chevauche le footer. Corrige le style dans src/components/Modal.vue.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-008",
+    "group_id": "V6_FCD-G008",
+    "family_id": "V6_FCD_F008",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "migration",
+      "command_only"
+    ],
+    "state": {
+      "message": "Donne-moi juste la commande Alembic pour appliquer les migrations jusqu'à la dernière révision, sans l'exécuter.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-009",
+    "group_id": "V6_FCD-G009",
+    "family_id": "V6_FCD_F009",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "benchmark",
+      "comparison",
+      "run"
+    ],
+    "state": {
+      "message": "Lance bench/parse_bench.py et compare les chiffres avec ceux d'hier dans bench/results.csv. Pas de modif du code, je veux juste savoir si on a régressé.",
+      "recent_context": "Hier soir on a mergé le nouveau tokenizer.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-010",
+    "group_id": "V6_FCD-G010",
+    "family_id": "V6_FCD_F010",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "executor",
+      "reassign",
+      "timezone_bug"
+    ],
+    "state": {
+      "message": "Ne passe pas par Muse, confie le correctif du bug de fuseau horaire à Alex, et qu'il fasse tourner les tests après.",
+      "recent_context": "Muse a été désigné ce matin pour corriger le décalage d'une heure dans src/dates.py lors du passage à l'heure d'hiver.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-011",
+    "group_id": "V6_FCD-G011",
+    "family_id": "V6_FCD_F011",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "executor",
+      "mention_only",
+      "opinion"
+    ],
+    "state": {
+      "message": "Que penses-tu de Nova pour ce genre de revue de code ? Simple curiosité.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-012",
+    "group_id": "V6_FCD-G012",
+    "family_id": "V6_FCD_F012",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "executor",
+      "exclude",
+      "lint"
+    ],
+    "state": {
+      "message": "Fais auditer la config ESLint par qui tu veux sauf Orion, et lance le lint sur tout le projet pour voir combien d'avertissements on a. On ne corrige rien pour l'instant.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Nova",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-013",
+    "group_id": "V6_FCD-G013",
+    "family_id": "V6_FCD_F013",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "spreadsheet",
+      "growth",
+      "regions"
+    ],
+    "state": {
+      "message": "Dans le fichier joint, calcule la croissance mensuelle du chiffre d'affaires et sors-moi les 5 régions qui progressent le plus sur l'année.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-014",
+    "group_id": "V6_FCD-G014",
+    "family_id": "V6_FCD_F014",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "inline_table",
+      "average"
+    ],
+    "state": {
+      "message": "Temps de réponse en ms sur 5 runs : 212, 198, 240, 205, 219. C'est quoi la moyenne et la médiane ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-015",
+    "group_id": "V6_FCD-G015",
+    "family_id": "V6_FCD_F015",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "sql",
+      "optimization",
+      "inline"
+    ],
+    "state": {
+      "message": "Cette requête prend 4 secondes sur 2 millions de lignes :\n\nSELECT * FROM commandes WHERE YEAR(date_creation) = 2025 AND statut <> 'annulée' ORDER BY montant DESC;\n\nQuels index et quelle réécriture tu proposes ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-016",
+    "group_id": "V6_FCD-G016",
+    "family_id": "V6_FCD_F016",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "pr_review",
+      "readonly",
+      "tests"
+    ],
+    "state": {
+      "message": "Vérifie la branche feature/export-csv sans rien modifier : relis le diff et lance la suite de tests pour voir si ça passe avant que je valide.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-017",
+    "group_id": "V6_FCD-G017",
+    "family_id": "V6_FCD_F017",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "docker",
+      "troubleshooting",
+      "explanation"
+    ],
+    "state": {
+      "message": "docker compose up plante avec « Bind for 0.0.0.0:5432 failed: port is already allocated ». Ça veut dire quoi et comment je m'en sors ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-018",
+    "group_id": "V6_FCD-G018",
+    "family_id": "V6_FCD_F018",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "web_search",
+      "versions",
+      "nodejs"
+    ],
+    "state": {
+      "message": "Quelle est la version LTS actuelle de Node.js, et est-ce que la dernière version de Next.js la supporte officiellement ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-019",
+    "group_id": "V6_FCD-G019",
+    "family_id": "V6_FCD_F019",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "orm_comparison",
+      "web_search",
+      "fact_check",
+      "swarm"
+    ],
+    "state": {
+      "message": "On choisit un ORM pour un nouveau backend TypeScript. Compare Prisma, Drizzle, TypeORM et MikroORM : performances récentes, support des migrations, edge runtimes, maturité, activité du dépôt. Vérifie chaque affirmation avec des sources à jour et fais-moi une recommandation argumentée.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-020",
+    "group_id": "V6_FCD-G020",
+    "family_id": "V6_FCD_F020",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "recurring",
+      "npm_audit",
+      "summary"
+    ],
+    "state": {
+      "message": "Tous les matins à 8h, lance npm audit sur le projet et envoie-moi un résumé des vulnérabilités hautes ou critiques.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_FCD-021",
+    "group_id": "V6_FCD-G021",
+    "family_id": "V6_FCD_F021",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "once",
+      "migration",
+      "staging"
+    ],
+    "state": {
+      "message": "Demain à 14h, relance le script de migration de staging (scripts/migrate_staging.sh) et dis-moi s'il s'est terminé sans erreur.",
+      "recent_context": "La migration a échoué cette nuit à cause d'un verrou sur la table utilisateurs.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_FCD-022",
+    "group_id": "V6_FCD-G022",
+    "family_id": "V6_FCD_F022",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "cron",
+      "explanation",
+      "conceptual"
+    ],
+    "state": {
+      "message": "Explique-moi la syntaxe cron. Par exemple, `*/5 * * * 1-5` ça tourne quand exactement ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-023",
+    "group_id": "V6_FCD-G023",
+    "family_id": "V6_FCD_F023",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "ambiguous",
+      "no_context"
+    ],
+    "state": {
+      "message": "Corrige le bug stp.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-024",
+    "group_id": "V6_FCD-G024",
+    "family_id": "V6_FCD_F024",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "i18n",
+      "locale_files",
+      "write"
+    ],
+    "state": {
+      "message": "Traduis toutes les chaînes de locales/fr.json en allemand dans un nouveau fichier locales/de.json, en gardant les clés et les placeholders {count} intacts.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-025",
+    "group_id": "V6_FCD-G025",
+    "family_id": "V6_FCD_F025",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "readme",
+      "inline_text",
+      "docs"
+    ],
+    "state": {
+      "message": "À partir de cette aide, rédige une section « Utilisation » propre pour le README :\n\nusage: sync-tool [--dry-run] [--since DATE] <source> <dest>\n  --dry-run   affiche les changements sans les appliquer\n  --since     ne synchronise que les fichiers modifiés après DATE",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-026",
+    "group_id": "V6_FCD-G026",
+    "family_id": "V6_FCD_F026",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "api_docs",
+      "repo_write"
+    ],
+    "state": {
+      "message": "Parcours le dossier src/api et rédige un fichier docs/API.md qui liste chaque endpoint avec sa méthode, ses paramètres et un exemple de réponse.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-027",
+    "group_id": "V6_FCD-G027",
+    "family_id": "V6_FCD_F027",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "browser",
+      "deploy_failure",
+      "dashboard"
+    ],
+    "state": {
+      "message": "Connecte-toi au tableau de bord de notre hébergeur, ouvre le dernier déploiement en échec et dis-moi ce que disent les logs de build.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-028",
+    "group_id": "V6_FCD-G028",
+    "family_id": "V6_FCD_F028",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "browser",
+      "repo_settings",
+      "branch_protection"
+    ],
+    "state": {
+      "message": "Va dans les paramètres du dépôt sur l'interface web et active la protection de la branche main avec au moins une review obligatoire.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-029",
+    "group_id": "V6_FCD-G029",
+    "family_id": "V6_FCD_F029",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "audio",
+      "voice_memo",
+      "bug_report"
+    ],
+    "state": {
+      "message": "J'ai enregistré une note vocale en décrivant le bug d'export. Écoute-la et rédige-moi un ticket clair : étapes de reproduction, comportement attendu, comportement observé.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-030",
+    "group_id": "V6_FCD-G030",
+    "family_id": "V6_FCD_F030",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "video",
+      "screen_recording",
+      "crash",
+      "fix"
+    ],
+    "state": {
+      "message": "Dans l'enregistrement d'écran, on voit le lecteur planter quand on change de qualité pendant la lecture. Trouve la cause dans src/player/, corrige-la et vérifie avec les tests existants.",
+      "recent_context": "Le crash n'arrive que sur les flux HLS, pas sur les MP4 classiques.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "video",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-031",
+    "group_id": "V6_FCD-G031",
+    "family_id": "V6_FCD_F031",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "chart",
+      "latency",
+      "csv"
+    ],
+    "state": {
+      "message": "Fais un graphique de la latence p95 par heure à partir du CSV joint et dis-moi à quelles heures on dépasse 500 ms.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-032",
+    "group_id": "V6_FCD-G032",
+    "family_id": "V6_FCD_F032",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "image_create",
+      "icon",
+      "cli"
+    ],
+    "state": {
+      "message": "Génère une icône d'application pour mon petit outil en ligne de commande : style minimaliste, un chevron et un nuage, fond bleu nuit.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "image_create",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-033",
+    "group_id": "V6_FCD-G033",
+    "family_id": "V6_FCD_F033",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "security_audit",
+      "monorepo",
+      "readonly",
+      "swarm"
+    ],
+    "state": {
+      "message": "Fais un audit de sécurité complet du monorepo (api/, web/, worker/) sans rien toucher : injections, gestion des secrets, dépendances vulnérables, contrôles d'accès. Lance les tests et l'audit des dépendances, puis donne-moi un rapport priorisé par module.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-034",
+    "group_id": "V6_FCD-G034",
+    "family_id": "V6_FCD_F034",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "logs",
+      "correlation",
+      "incident"
+    ],
+    "state": {
+      "message": "J'ai joint les logs applicatifs de la semaine et l'historique des déploiements. Identifie les motifs d'erreurs récurrents et dis-moi s'ils coïncident avec certains déploiements. Je veux une chronologie et tes hypothèses.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-035",
+    "group_id": "V6_FCD-G035",
+    "family_id": "V6_FCD_F035",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "regex",
+      "inline"
+    ],
+    "state": {
+      "message": "Une regex pour valider un code postal français (5 chiffres, pas 00xxx) ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-036",
+    "group_id": "V6_FCD-G036",
+    "family_id": "V6_FCD_F036",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "rust",
+      "borrow_checker",
+      "inline_snippet"
+    ],
+    "state": {
+      "message": "Le compilateur Rust me sort « cannot borrow `self.items` as mutable because it is also borrowed as immutable » sur ce code :\n\nfor item in self.items.iter() {\n    if item.expire() { self.items.retain(|i| !i.expire()); }\n}\n\nComment je restructure ça proprement ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-037",
+    "group_id": "V6_FCD-G037",
+    "family_id": "V6_FCD_F037",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "small_change",
+      "healthcheck",
+      "no_tests"
+    ],
+    "state": {
+      "message": "Ajoute un endpoint GET /health dans src/server.ts qui renvoie {status: \"ok\"}. Rien d'autre, pas besoin de lancer les tests.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-038",
+    "group_id": "V6_FCD-G038",
+    "family_id": "V6_FCD_F038",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "executor",
+      "reassign",
+      "postgres_migration"
+    ],
+    "state": {
+      "message": "Finalement, retire la migration Postgres à Nova et donne-la à Orion. Il faudra qu'il la teste sur la base locale avant.",
+      "recent_context": "Nova s'occupe depuis lundi de la migration du schéma vers Postgres 17.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-039",
+    "group_id": "V6_FCD-G039",
+    "family_id": "V6_FCD_F039",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "executor",
+      "assign",
+      "unit_tests"
+    ],
+    "state": {
+      "message": "Orion, tu peux écrire les tests unitaires manquants pour src/billing/invoice.ts (arrondis de TVA et remises) et les faire tourner ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-040",
+    "group_id": "V6_FCD-G040",
+    "family_id": "V6_FCD_F040",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "changelog",
+      "summary",
+      "quoted_executor"
+    ],
+    "state": {
+      "message": "Résume ce changelog en trois puces pour l'équipe produit.",
+      "recent_context": "",
+      "reference_text": "v2.4.1 — Correction du calcul des remises cumulées (corrigé par Muse). Amélioration du temps de chargement du tableau de bord de 30 %. Suppression de l'ancien export XML, remplacé par l'export JSON. Mise à jour des dépendances de sécurité.",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-041",
+    "group_id": "V6_FCD-G041",
+    "family_id": "V6_FCD_F041",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "spec_pdf",
+      "schema_conformance",
+      "readonly"
+    ],
+    "state": {
+      "message": "Lis la spécification jointe et dis-moi si notre schéma dans db/schema.sql est conforme. Liste les écarts, mais ne modifie rien.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-042",
+    "group_id": "V6_FCD-G042",
+    "family_id": "V6_FCD_F042",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "git",
+      "explanation"
+    ],
+    "state": {
+      "message": "Comment j'annule mon dernier commit sans perdre les modifs ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-043",
+    "group_id": "V6_FCD-G043",
+    "family_id": "V6_FCD_F043",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "ci",
+      "workflow",
+      "local_run",
+      "fix"
+    ],
+    "state": {
+      "message": "Fais tourner la CI en local avec act, puis corrige ce qui casse dans .github/workflows/ci.yml jusqu'à ce que le job de build passe.",
+      "recent_context": "Depuis la mise à jour de l'image Ubuntu, l'étape de cache échoue.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-044",
+    "group_id": "V6_FCD-G044",
+    "family_id": "V6_FCD_F044",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "dashboard_screenshot",
+      "redis",
+      "web_search",
+      "config"
+    ],
+    "state": {
+      "message": "Sur la capture du dashboard, la mémoire Redis grimpe en escalier toutes les nuits. Vérifie en ligne s'il y a des fuites mémoire connues sur notre version de Redis et propose-moi des réglages maxmemory et d'éviction adaptés.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-045",
+    "group_id": "V6_FCD-G045",
+    "family_id": "V6_FCD_F045",
+    "category": "french_coding_tools",
+    "language": "fr",
+    "tags": [
+      "performance",
+      "profiling",
+      "multi_module_refactor",
+      "swarm"
+    ],
+    "state": {
+      "message": "Le service de recherche est devenu lent. Profile-le, identifie le goulot, refactorise l'indexation (indexer/, query/ et storage/ sont concernés) et prouve le gain avec le benchmark avant/après. Les tests doivent rester verts.",
+      "recent_context": "Le p99 est passé de 120 ms à 900 ms depuis qu'on a doublé le catalogue.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-046",
+    "group_id": "V6_FCD-G046",
+    "family_id": "V6_FCD_F046",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "react",
+      "hooks",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Tu peux m'expliquer la diff entre useMemo et useCallback, genre in a nutshell ? Je les mélange tout le temps.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-047",
+    "group_id": "V6_FCD-G047",
+    "family_id": "V6_FCD_F047",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "flaky_test",
+      "fix",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Check le repo, run les unit tests et fix le flaky test dans tests/test_queue.py, it's blocking the merge depuis ce matin.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-048",
+    "group_id": "V6_FCD-G048",
+    "family_id": "V6_FCD_F048",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "kubectl",
+      "command_only",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Juste give me la commande kubectl pour rollback le deployment api à la révision précédente. Ne l'exécute pas, I'll run it myself.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-049",
+    "group_id": "V6_FCD-G049",
+    "family_id": "V6_FCD_F049",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "pr_review",
+      "readonly",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Peux-tu review la PR #42 en read-only ? Leave tes comments ici dans le chat, don't push anything et ne touche pas à la branche.",
+      "recent_context": "La PR #42 ajoute le support du multi-tenant dans le module de facturation.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-050",
+    "group_id": "V6_FCD-G050",
+    "family_id": "V6_FCD_F050",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "churn",
+      "logistic_regression",
+      "csv",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Fais-moi une analyse de churn sur le CSV, split par plan d'abonnement, puis fit une logistic regression rapide pour voir quelles features pèsent le plus. Run le code et montre-moi les coefficients.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-051",
+    "group_id": "V6_FCD-G051",
+    "family_id": "V6_FCD_F051",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "executor",
+      "reassign",
+      "frontend",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Skip Muse pour ce ticket, assign it to Nova — elle connaît mieux le front.",
+      "recent_context": "Muse avait pris le ticket UI-311 : le sélecteur de dates ne respecte pas la locale.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "unclear",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-052",
+    "group_id": "V6_FCD-G052",
+    "family_id": "V6_FCD_F052",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "memory_leak",
+      "node",
+      "heap_snapshot",
+      "code_switching"
+    ],
+    "state": {
+      "message": "On a un memory leak dans le worker Node, la heap grimpe jusqu'au OOM en ~6h. Investigate: lance le worker avec --inspect, prends des heap snapshots à intervalles, trouve ce qui retient la mémoire et patch-le. Puis rerun pour confirmer que ça plafonne.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-053",
+    "group_id": "V6_FCD-G053",
+    "family_id": "V6_FCD_F053",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "screenshot",
+      "dark_mode",
+      "contrast",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Voilà le screenshot : en dark mode le dropdown a un contrast horrible, texte gris sur gris. Fix it dans src/theme/dark.ts stp.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-054",
+    "group_id": "V6_FCD-G054",
+    "family_id": "V6_FCD_F054",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "recurring",
+      "dependency_updates",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Set up un job qui chaque lundi matin bump les dépendances mineures, run la suite de tests, et ouvre une PR seulement si tout est green.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_FCD-055",
+    "group_id": "V6_FCD-G055",
+    "family_id": "V6_FCD_F055",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "cve",
+      "web_search",
+      "sources",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Cherche si la vulnérabilité récente sur fast-xml-parser affecte la version 4.2 qu'on utilise, and give me les sources officielles (advisory, changelog).",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-056",
+    "group_id": "V6_FCD-G056",
+    "family_id": "V6_FCD_F056",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "architecture",
+      "event_sourcing",
+      "tradeoffs",
+      "code_switching"
+    ],
+    "state": {
+      "message": "On hésite entre event sourcing et un CRUD classique avec outbox pattern pour le billing service. Équipe de 4 devs, besoin d'audit trail, pas mal de reporting. Pros/cons, trade-offs, et ce que tu choisirais in our shoes ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-057",
+    "group_id": "V6_FCD-G057",
+    "family_id": "V6_FCD_F057",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "executor",
+      "exclude",
+      "strict_mode",
+      "multi_file",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Pour la migration en TypeScript strict mode, n'importe qui except Alex — he's on vacation. Migrate tout src/ en strict, corrige les erreurs de types module par module et run tsc + les tests à la fin.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Orion",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-058",
+    "group_id": "V6_FCD-G058",
+    "family_id": "V6_FCD_F058",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "executor",
+      "mention_only",
+      "lru",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Btw, Orion a fait du super taf sur le caching layer la semaine dernière. Anyway, explique-moi comment marche l'éviction LRU, en gros.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-059",
+    "group_id": "V6_FCD-G059",
+    "family_id": "V6_FCD_F059",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "design_doc",
+      "rate_limit",
+      "implementation",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Lis le design doc joint, puis implement le token bucket dans src/middleware/rateLimit.ts avec les limites par tenant qu'il décrit. Add des tests et run-les.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_FCD-060",
+    "group_id": "V6_FCD-G060",
+    "family_id": "V6_FCD_F060",
+    "category": "french_coding_tools",
+    "language": "cs",
+    "tags": [
+      "once",
+      "release",
+      "ci_check",
+      "code_switching"
+    ],
+    "state": {
+      "message": "Vendredi à 10h, check si la CI de la release branch est green et rappelle-moi de la merger. Juste une fois, pas besoin de recurring.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  }
+]

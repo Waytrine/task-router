@@ -1,0 +1,2121 @@
+[
+  {
+    "id": "V6_PPC-001",
+    "group_id": "V6_PPC-G001",
+    "family_id": "V6_PPC_F001",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "complex",
+      "swarm",
+      "refactor",
+      "multi_module",
+      "run_commands"
+    ],
+    "state": {
+      "message": "我们 services/ 下面的 order、inventory、billing 三个模块还是老的回调写法，嵌套很深，出错也不好追。请把这三个模块都迁移到 async/await，对外导出的函数签名保持不变（其他团队在调用）。每改完一个模块就跑一次 npm test -- services/<模块名>，全部改完后再跑 pnpm typecheck 和 pnpm lint，必须全绿。最后给我一份每个模块改了哪些文件的清单。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-002",
+    "group_id": "V6_PPC-G002",
+    "family_id": "V6_PPC_F002",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "complex",
+      "swarm",
+      "security_audit",
+      "read_only",
+      "web_search"
+    ],
+    "state": {
+      "message": "下周要过安全评审。请对仓库里的 auth/、api/、uploads/ 三个模块做一次只读安全审计：跑 npm audit 和项目里现成的 semgrep 规则，重点看鉴权绕过、路径穿越和文件上传类型校验。依赖里有问题的版本请对照公开的 CVE 公告确认是否真的受影响。只出报告，不要改任何文件，按严重程度排序。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-003",
+    "group_id": "V6_PPC-G003",
+    "family_id": "V6_PPC_F003",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "complex",
+      "swarm",
+      "spec_pdf",
+      "implementation",
+      "verification"
+    ],
+    "state": {
+      "message": "附件是支付组最新的 payment-spec-v3.pdf，第 4 章定义了退款状态机（部分退款、退款失败重试、人工介入）。我们 src/payment/ 里目前只实现了全额退款。请对照规范把状态机补齐，同时改 webhook/ 下的回调处理，让新状态能正确落库。改完跑 go test ./... 和 go vet ./...。最好另外安排一个人独立对照 PDF 逐条复核实现，别让写代码的人自己验收自己。",
+      "recent_context": "上次全额退款上线时漏了一个幂等检查，被财务追着查了两天。",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "payment-spec-v3.pdf",
+          "kind": "document"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-004",
+    "group_id": "V6_PPC-G004",
+    "family_id": "V6_PPC_F004",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "complex",
+      "swarm",
+      "executor_assign",
+      "fullstack"
+    ],
+    "state": {
+      "message": "会员积分功能要从前到后重做：web/ 的积分页、api/points 接口、以及 jobs/ 里每日结算任务。前端交给 Orion，后端接口和结算任务交给 Nova，两边对齐好接口字段。改完前端跑 pnpm test 和 pnpm build，后端跑 pytest 和 alembic 的迁移检查。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Nova",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-005",
+    "group_id": "V6_PPC-G005",
+    "family_id": "V6_PPC_F005",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "complex",
+      "swarm",
+      "static_review",
+      "monorepo",
+      "read_only"
+    ],
+    "state": {
+      "message": "monorepo 里 packages/ui、packages/core、packages/cli 三个包越来越乱，我怀疑有循环依赖，还有 core 反向引用 ui 的情况。请只读代码帮我梳理三个包之间的依赖图，标出所有循环依赖和越层引用，给出拆分建议。不要跑任何命令，也不要改文件，纯静态阅读就行。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-006",
+    "group_id": "V6_PPC-G006",
+    "family_id": "V6_PPC_F006",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "complex",
+      "single_agent",
+      "debugging",
+      "concurrency",
+      "log_file"
+    ],
+    "state": {
+      "message": "线上每隔一两天会出现一次数据库连接池死锁，所有请求卡住直到重启。附件 deadlock.log 是上次出事时的 goroutine dump。问题应该在 db/pool.go 的借还逻辑里。请先读日志定位，再写一个能稳定复现的压力测试，然后修复，最后跑 go test -race -count=20 ./db/... 证明修好了。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "deadlock.log",
+          "kind": "log"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-007",
+    "group_id": "V6_PPC-G007",
+    "family_id": "V6_PPC_F007",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "complex",
+      "single_agent",
+      "memory_leak",
+      "read_only",
+      "diagnostics"
+    ],
+    "state": {
+      "message": "worker/ 下的图片处理进程跑几个小时内存就涨到 3G。先别改代码，只做排查：用 node --inspect 跑一下 scripts/load-worker.js，前后各抓一次 heap snapshot 对比，找出到底是哪些对象没释放、被谁引用着。给我根因分析和修复思路就好。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-008",
+    "group_id": "V6_PPC-G008",
+    "family_id": "V6_PPC_F008",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "complex",
+      "single_agent",
+      "architecture",
+      "cache"
+    ],
+    "state": {
+      "message": "src/cache/ 现在是简单的 TTL 过期，导致商品价格改了以后最多 10 分钟才生效。想改成写入时主动失效 + 版本号的方案，还要防缓存击穿（同一个 key 并发回源只放一个）。请重新设计这一层，改代码，补测试，跑 npm run test:cache 和 npm run typecheck。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-009",
+    "group_id": "V6_PPC-G009",
+    "family_id": "V6_PPC_F009",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "complex",
+      "single_agent",
+      "screenshot",
+      "rendering_bug"
+    ],
+    "state": {
+      "message": "截图里是白板画布在缩放到 300% 以上时连线错位的样子。相关代码在 src/canvas/ 里，坐标变换应该是 transform.ts 和 hit-test.ts。请看截图判断问题，找到坐标换算的根因并修复，补一个缩放比例的回归测试，跑 pnpm vitest run src/canvas。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "zoom-misaligned.png",
+          "kind": "image"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-010",
+    "group_id": "V6_PPC-G010",
+    "family_id": "V6_PPC_F010",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "complex",
+      "single_agent",
+      "timezone",
+      "design_doc",
+      "data_pipeline"
+    ],
+    "state": {
+      "message": "附件 pipeline-schema.docx 是数据管道的字段设计说明，里面规定所有时间戳都存 UTC。但报表里跨天的订单总是错一天。请读设计文档，然后排查 etl/transform/ 里时间处理的地方，找出哪里混用了本地时间，修好并补测试，跑 pytest tests/etl -q。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "pipeline-schema.docx",
+          "kind": "document"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-011",
+    "group_id": "V6_PPC-G011",
+    "family_id": "V6_PPC_F011",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "standard",
+      "unit_tests"
+    ],
+    "state": {
+      "message": "utils/date.ts 一个测试都没有，帮我补上单元测试，覆盖闰年、月末和时区边界，写完跑 npx vitest run utils。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-012",
+    "group_id": "V6_PPC-G012",
+    "family_id": "V6_PPC_F012",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "standard",
+      "code_explanation",
+      "read_only"
+    ],
+    "state": {
+      "message": "我刚接手这个项目，看看 README 和 src/router.ts，给我讲讲路由是怎么注册和匹配的，中间件按什么顺序执行。只看不改。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-013",
+    "group_id": "V6_PPC-G013",
+    "family_id": "V6_PPC_F013",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "standard",
+      "config_migration",
+      "web_search"
+    ],
+    "state": {
+      "message": "把项目的 .eslintrc 迁到新的 flat config（eslint.config.js），先查一下官方迁移指南里有没有我们用到的插件的特殊写法，迁完跑 npm run lint 确认规则没丢。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-014",
+    "group_id": "V6_PPC-G014",
+    "family_id": "V6_PPC_F014",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "standard",
+      "recurring",
+      "e2e",
+      "automation"
+    ],
+    "state": {
+      "message": "以后每天晚上 11 点在这个仓库里跑一遍 npm run e2e，把失败的用例按模块汇总成几行发给我，全过就只说一句「全过」。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_PPC-015",
+    "group_id": "V6_PPC-G015",
+    "family_id": "V6_PPC_F015",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "standard",
+      "spreadsheet",
+      "openapi"
+    ],
+    "state": {
+      "message": "产品把这次接口变更整理在 api-changes.xlsx 里了（新增字段、废弃字段、类型变化）。请按表格更新 docs/openapi.yaml，废弃的字段加 deprecated 标记，不用跑命令。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "api-changes.xlsx",
+          "kind": "spreadsheet"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-016",
+    "group_id": "V6_PPC-G016",
+    "family_id": "V6_PPC_F016",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "standard",
+      "ci_failure",
+      "browser"
+    ],
+    "state": {
+      "message": "CI 又红了。你登录一下我们内部 Jenkins 的网页，点进最近那次失败的构建看完整日志，然后在本地复现并修掉那个失败的单测，跑 make test 确认通过。",
+      "recent_context": "Jenkins 已经在浏览器里保持登录。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-017",
+    "group_id": "V6_PPC-G017",
+    "family_id": "V6_PPC_F017",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "simple",
+      "contrast",
+      "inline_code",
+      "direct"
+    ],
+    "state": {
+      "message": "这段为什么报 IndexError？\n\nnums = [1, 2, 3]\nfor i in range(len(nums) + 1):\n    print(nums[i])",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-018",
+    "group_id": "V6_PPC-G018",
+    "family_id": "V6_PPC_F018",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "simple",
+      "contrast",
+      "explanation",
+      "direct"
+    ],
+    "state": {
+      "message": "git rebase 和 git merge 到底有什么区别？什么时候该用哪个？简单说说。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-019",
+    "group_id": "V6_PPC-G019",
+    "family_id": "V6_PPC_F019",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "unclear",
+      "contrast",
+      "underspecified_bug"
+    ],
+    "state": {
+      "message": "又崩了，帮我修一下。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-020",
+    "group_id": "V6_PPC-G020",
+    "family_id": "V6_PPC_F020",
+    "category": "pug_pack_coding_complex",
+    "language": "zh",
+    "tags": [
+      "unclear",
+      "contrast",
+      "underspecified_bug",
+      "reference_mention"
+    ],
+    "state": {
+      "message": "登录那块好像有问题，你改改吧。",
+      "recent_context": "",
+      "reference_text": "Nova 上周在群里说：「登录偶尔会跳回首页。」",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-021",
+    "group_id": "V6_PPC-G021",
+    "family_id": "V6_PPC_F021",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "complex",
+      "swarm",
+      "django",
+      "refactor",
+      "typecheck"
+    ],
+    "state": {
+      "message": "Our Django monolith has users/, billing/ and notifications/ all importing each other's models directly, and migrations keep conflicting. Please extract the shared pieces into a new core/ app, replace cross-app model imports with service functions, and keep the existing DB tables (use db_table, no data migrations). After each app is done run pytest for that app, and at the end run the full pytest suite plus mypy --strict on the three apps. Report anything you had to leave as a TODO.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-022",
+    "group_id": "V6_PPC-G022",
+    "family_id": "V6_PPC_F022",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "complex",
+      "swarm",
+      "terraform",
+      "read_only",
+      "security_audit"
+    ],
+    "state": {
+      "message": "Before the compliance review, audit the Terraform under infra/modules/network, infra/modules/iam and infra/modules/storage. Run tflint and checkov locally, look for public buckets, wildcard IAM actions and open security groups. Inspect only — do not edit any .tf file and absolutely do not run terraform apply or plan against real accounts. Give me findings grouped by module with severity.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-023",
+    "group_id": "V6_PPC-G023",
+    "family_id": "V6_PPC_F023",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "complex",
+      "swarm",
+      "spec_pdf",
+      "rust",
+      "sync_protocol"
+    ],
+    "state": {
+      "message": "Attached is rfc-sync-protocol.pdf, the spec for our offline sync protocol. Section 6 describes three-way conflict resolution, which neither client/ nor server/ implements yet — right now last-write-wins silently drops edits. Implement section 6 on both sides, keep the wire format backward compatible with v2 clients, and add property tests. Run cargo test --workspace and cargo clippy -- -D warnings. I'd like a separate reviewer to check the implementation against the PDF line by line once it's done.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "rfc-sync-protocol.pdf",
+          "kind": "document"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-024",
+    "group_id": "V6_PPC-G024",
+    "family_id": "V6_PPC_F024",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "complex",
+      "swarm",
+      "i18n",
+      "executor_reassign"
+    ],
+    "state": {
+      "message": "Alex started the i18n cleanup but got pulled onto the release, so please hand it to Muse instead. Scope: find every hard-coded user-facing string in web/, mobile/ and emails/, move them into the locale files, and make sure fr and cs have keys (English fallback is fine for now). Run npm run i18n:check and the snapshot tests in all three packages when done.",
+      "recent_context": "Alex: I got through about a third of web/ before switching.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Muse",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-025",
+    "group_id": "V6_PPC-G025",
+    "family_id": "V6_PPC_F025",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "complex",
+      "swarm",
+      "performance",
+      "benchmark",
+      "spreadsheet"
+    ],
+    "state": {
+      "message": "Latency regressed after the last release. Please run the benchmark harness (make bench) for search-svc, cart-svc and profile-svc, compare each against the numbers in bench-baseline.xlsx, and profile whichever endpoints regressed more than 15%. Don't change code yet — I want a ranked list of regressions with the likely cause for each, backed by the flamegraphs.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "bench-baseline.xlsx",
+          "kind": "spreadsheet"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-026",
+    "group_id": "V6_PPC-G026",
+    "family_id": "V6_PPC_F026",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "complex",
+      "single_agent",
+      "kafka",
+      "debugging"
+    ],
+    "state": {
+      "message": "During consumer group rebalances, our consumer/ module processes some messages twice, which double-charges loyalty points. I think offsets are committed after the partition is already revoked. Please reproduce it with the docker compose integration setup in tests/integration, fix the commit/revoke handling, and add a test that triggers a rebalance mid-batch. Run go test ./consumer/... and the integration suite.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-027",
+    "group_id": "V6_PPC-G027",
+    "family_id": "V6_PPC_F027",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "complex",
+      "single_agent",
+      "ios",
+      "crash_log"
+    ],
+    "state": {
+      "message": "Attached crash-report.ips is from a TestFlight user; the app dies when returning from background during a photo upload. Symbolicate what you can, trace it to the upload code in Sources/Upload/, fix the race, and run xcodebuild test for the UploadTests scheme.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "crash-report.ips",
+          "kind": "log"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-028",
+    "group_id": "V6_PPC-G028",
+    "family_id": "V6_PPC_F028",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "complex",
+      "single_agent",
+      "flaky_test",
+      "read_only"
+    ],
+    "state": {
+      "message": "tests/scheduler_test.py::test_retry_backoff fails maybe 1 in 50 runs in CI. Investigate only, don't edit anything: run it a few hundred times with pytest --count, capture the failing seeds and timings, and tell me the root cause. Muse wrote the original scheduler, in case the history helps.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-029",
+    "group_id": "V6_PPC-G029",
+    "family_id": "V6_PPC_F029",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "complex",
+      "single_agent",
+      "architecture",
+      "plugin_system"
+    ],
+    "state": {
+      "message": "Design a plugin system for src/editor/: plugins should register commands, toolbar items and keybindings, be sandboxed from each other, and be unloadable without a reload. Write the design as docs/plugins.md in the repo, then build a minimal working version with one sample plugin, and make sure npx tsc --noEmit and npm test pass.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-030",
+    "group_id": "V6_PPC-G030",
+    "family_id": "V6_PPC_F030",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "complex",
+      "single_agent",
+      "graphql",
+      "n_plus_one",
+      "mixed_input"
+    ],
+    "state": {
+      "message": "The screenshot is from our tracing dashboard for the orders query, and slow-queries.log is the DB log from the same window. Looks like an N+1 in resolvers/order.ts. Confirm it from both, add a DataLoader-based fix, and run npm run test:resolvers plus the query count assertions.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "orders-trace.png",
+          "kind": "image"
+        },
+        {
+          "name": "slow-queries.log",
+          "kind": "log"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "mixed",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-031",
+    "group_id": "V6_PPC-G031",
+    "family_id": "V6_PPC_F031",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "standard",
+      "endpoint",
+      "go"
+    ],
+    "state": {
+      "message": "Add cursor-based pagination to GET /api/orders in handlers/orders.go (limit max 100, opaque cursor), update the handler tests and run go test ./handlers/...",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-032",
+    "group_id": "V6_PPC-G032",
+    "family_id": "V6_PPC_F032",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "standard",
+      "code_explanation",
+      "read_only"
+    ],
+    "state": {
+      "message": "Can you read src/auth/session.ts and explain how session refresh works and when tokens get rotated? Just reading, no changes.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-033",
+    "group_id": "V6_PPC-G033",
+    "family_id": "V6_PPC_F033",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "standard",
+      "rename",
+      "build"
+    ],
+    "state": {
+      "message": "We're renaming the config key MAX_UPLOAD_MB to UPLOAD_LIMIT_MB everywhere — code, .env.example, docs and tests. Keep reading the old key as a fallback with a deprecation warning. Run npm run build and npm test after.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-034",
+    "group_id": "V6_PPC-G034",
+    "family_id": "V6_PPC_F034",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "standard",
+      "dependency",
+      "web_search"
+    ],
+    "state": {
+      "message": "Check whether the lodash version pinned in package.json has any published vulnerabilities right now. If it does, bump to the nearest safe version, reinstall and run the test suite.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-035",
+    "group_id": "V6_PPC-G035",
+    "family_id": "V6_PPC_F035",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "standard",
+      "changelog",
+      "git"
+    ],
+    "state": {
+      "message": "Write the CHANGELOG.md entry for the upcoming release from the git log since the last tag. Group by feat/fix/chore, skip merge commits, and keep the existing format.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-036",
+    "group_id": "V6_PPC-G036",
+    "family_id": "V6_PPC_F036",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "standard",
+      "once",
+      "dry_run"
+    ],
+    "state": {
+      "message": "Tomorrow at 9am, rerun the migration dry-run (make migrate-dry) in this repo and send me the output summary — the staging snapshot refreshes overnight.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_PPC-037",
+    "group_id": "V6_PPC-G037",
+    "family_id": "V6_PPC_F037",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "simple",
+      "contrast",
+      "inline_code",
+      "direct"
+    ],
+    "state": {
+      "message": "why does this give me undefined?\n\nconst double = (x) => { x * 2 };\nconsole.log(double(4));",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-038",
+    "group_id": "V6_PPC-G038",
+    "family_id": "V6_PPC_F038",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "simple",
+      "contrast",
+      "regex",
+      "direct"
+    ],
+    "state": {
+      "message": "Give me a regex that matches ISO dates like 2026-12-09 but not 2026-13-40.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-039",
+    "group_id": "V6_PPC-G039",
+    "family_id": "V6_PPC_F039",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "simple",
+      "contrast",
+      "refactor_snippet",
+      "direct"
+    ],
+    "state": {
+      "message": "Turn this into a list comprehension:\n\nresult = []\nfor u in users:\n    if u.active:\n        result.append(u.email.lower())",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-040",
+    "group_id": "V6_PPC-G040",
+    "family_id": "V6_PPC_F040",
+    "category": "pug_pack_coding_complex",
+    "language": "en",
+    "tags": [
+      "unclear",
+      "contrast",
+      "underspecified_bug"
+    ],
+    "state": {
+      "message": "the app crashes on startup. fix it pls",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-041",
+    "group_id": "V6_PPC-G041",
+    "family_id": "V6_PPC_F041",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "complex",
+      "swarm",
+      "laravel",
+      "refactor"
+    ],
+    "state": {
+      "message": "Dans notre projet Laravel, le module de facturation, l'export PDF des factures et l'API REST partagent une énorme classe InvoiceService de 2 000 lignes. Merci de la découper : calcul des montants, génération PDF et sérialisation API dans des services séparés, sans changer les routes ni le format JSON. Lancez php artisan test après chaque partie, puis vendor/bin/phpstan analyse au niveau 8 à la fin.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-042",
+    "group_id": "V6_PPC-G042",
+    "family_id": "V6_PPC_F042",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "complex",
+      "swarm",
+      "rgpd",
+      "read_only",
+      "audit"
+    ],
+    "state": {
+      "message": "Audit RGPD du code, en lecture seule : vérifiez si des données personnelles (e-mails, téléphones, adresses IP) fuient dans logs/, analytics/ et exports/. Lancez gitleaks et le script scripts/pii-scan.sh, mais ne modifiez aucun fichier. Je veux un rapport par module avec les lignes concernées et une priorité.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-043",
+    "group_id": "V6_PPC-G043",
+    "family_id": "V6_PPC_F043",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "complex",
+      "swarm",
+      "spec_pdf",
+      "fullstack"
+    ],
+    "state": {
+      "message": "Le client a validé le cahier-des-charges-v2.pdf ci-joint. Il faut implémenter le module de réservation décrit au chapitre 3 : front Vue dans front/src/booking/ et back Node dans api/booking/, avec les règles d'annulation du §3.4. Écrivez les tests, lancez npm run test dans les deux dossiers et npm run build côté front. Prévoyez une relecture indépendante qui confronte le résultat au PDF.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "cahier-des-charges-v2.pdf",
+          "kind": "document"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-044",
+    "group_id": "V6_PPC-G044",
+    "family_id": "V6_PPC_F044",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "complex",
+      "swarm",
+      "java_migration",
+      "executor_exclude"
+    ],
+    "state": {
+      "message": "On passe de Java 11 à Java 21 sur les quatre modules Maven (common, catalog, checkout, reporting) : records là où c'est pertinent, suppression des API dépréciées, mise à jour des plugins. mvn verify doit passer sur chaque module. Ne confiez pas ça à Nova, elle est en congé jusqu'à lundi.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Orion",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-045",
+    "group_id": "V6_PPC-G045",
+    "family_id": "V6_PPC_F045",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "complex",
+      "swarm",
+      "code_review",
+      "read_only"
+    ],
+    "state": {
+      "message": "Revue croisée de la branche locale feature/checkout avant merge : un relecteur pour le front (web/checkout), un autre pour le back (services/payment), et un vérificateur qui lance toute la suite de tests et e2e. Ne touchez pas au code, je veux seulement les remarques classées bloquant / à corriger / suggestion.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-046",
+    "group_id": "V6_PPC-G046",
+    "family_id": "V6_PPC_F046",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "complex",
+      "single_agent",
+      "goroutine_leak",
+      "pprof"
+    ],
+    "state": {
+      "message": "Le service websocket/ accumule des goroutines : on passe de 200 à 40 000 en une journée. Lancez le serveur en local avec pprof, simulez des déconnexions brutales de clients, trouvez ce qui ne se ferme pas, corrigez, puis go test -race ./websocket/... et un test qui vérifie que le nombre de goroutines revient à la normale.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-047",
+    "group_id": "V6_PPC-G047",
+    "family_id": "V6_PPC_F047",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "complex",
+      "single_agent",
+      "rounding",
+      "spreadsheet"
+    ],
+    "state": {
+      "message": "Les totaux TTC calculés par pricing/ diffèrent de quelques centimes de ceux du fichier tarifs.xlsx fourni par la compta, surtout avec les remises en cascade. Lisez le tableur pour comprendre leur méthode d'arrondi, trouvez l'écart dans le code (je soupçonne des floats), passez en calcul décimal, et ajoutez des tests à partir des lignes du tableur. Lancez pytest tests/pricing.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "tarifs.xlsx",
+          "kind": "spreadsheet"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-048",
+    "group_id": "V6_PPC-G048",
+    "family_id": "V6_PPC_F048",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "complex",
+      "single_agent",
+      "build_perf",
+      "read_only"
+    ],
+    "state": {
+      "message": "Le build Webpack de production prend 9 minutes alors qu'il en prenait 2 il y a trois mois. Enquête uniquement : lancez le build avec --profile et le speed-measure-plugin, analysez les loaders et les chunks, et dites-moi d'où vient la régression. Ne modifiez rien dans la config.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-049",
+    "group_id": "V6_PPC-G049",
+    "family_id": "V6_PPC_F049",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "complex",
+      "single_agent",
+      "architecture",
+      "flutter",
+      "offline"
+    ],
+    "state": {
+      "message": "Concevez la couche de synchronisation hors ligne de l'appli Flutter dans lib/sync/ : file d'opérations persistée, reprise après crash, résolution de conflits par horodatage serveur. Implémentez-la, branchez-la sur le dépôt des notes, et faites passer flutter test et flutter analyze.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-050",
+    "group_id": "V6_PPC-G050",
+    "family_id": "V6_PPC_F050",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "complex",
+      "single_agent",
+      "encoding",
+      "csv_import"
+    ],
+    "state": {
+      "message": "L'import client casse les accents (« Hélène » devient « HÃ©lÃ¨ne ») avec le fichier export-clients.csv ci-joint, exporté depuis un vieux logiciel. Examinez le fichier pour identifier l'encodage et le séparateur, corrigez importers/csv_importer.py pour détecter l'encodage proprement, ajoutez un test avec un extrait anonymisé et lancez pytest tests/importers.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "export-clients.csv",
+          "kind": "spreadsheet"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-051",
+    "group_id": "V6_PPC-G051",
+    "family_id": "V6_PPC_F051",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "standard",
+      "healthcheck",
+      "endpoint"
+    ],
+    "state": {
+      "message": "Ajoutez un endpoint /healthz qui vérifie la connexion à la base et à Redis, avec un test, puis lancez npm test.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-052",
+    "group_id": "V6_PPC-G052",
+    "family_id": "V6_PPC_F052",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "standard",
+      "docker",
+      "read_only"
+    ],
+    "state": {
+      "message": "Lis le Dockerfile et le docker-compose.yml du projet et explique-moi pourquoi le conteneur worker redémarre en boucle. Juste une lecture, ne change rien.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-053",
+    "group_id": "V6_PPC-G053",
+    "family_id": "V6_PPC_F053",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "standard",
+      "dependencies",
+      "python"
+    ],
+    "state": {
+      "message": "Mets à jour toutes les dépendances Python en versions mineures dans requirements.txt, réinstalle dans le venv et relance pytest. Si un test casse, reviens sur la dépendance fautive.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-054",
+    "group_id": "V6_PPC-G054",
+    "family_id": "V6_PPC_F054",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "standard",
+      "recurring",
+      "load_tests",
+      "automation"
+    ],
+    "state": {
+      "message": "Chaque lundi à 8 h, lance la suite de tests de charge (make loadtest) sur ce dépôt et envoie-moi un résumé : p95, taux d'erreur, et comparaison avec la semaine précédente.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_PPC-055",
+    "group_id": "V6_PPC-G055",
+    "family_id": "V6_PPC_F055",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "standard",
+      "sphinx",
+      "docs"
+    ],
+    "state": {
+      "message": "Génère la doc API avec sphinx (make html dans docs/) et corrige les warnings dus aux docstrings mal formatées dans le package core.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-056",
+    "group_id": "V6_PPC-G056",
+    "family_id": "V6_PPC_F056",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "standard",
+      "migration_plan",
+      "sql"
+    ],
+    "state": {
+      "message": "D'après le migration-plan.pdf joint, écris le script SQL de migration dans migrations/ (nouvelle table abonnements, renommage de colonne, index). Pas besoin de l'exécuter, je le relirai avant.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [
+        {
+          "name": "migration-plan.pdf",
+          "kind": "document"
+        }
+      ],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-057",
+    "group_id": "V6_PPC-G057",
+    "family_id": "V6_PPC_F057",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "simple",
+      "contrast",
+      "typescript_error",
+      "direct"
+    ],
+    "state": {
+      "message": "Ça veut dire quoi cette erreur ? « Type 'string | undefined' is not assignable to type 'string'. » Sur la ligne : const nom: string = user.name;",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-058",
+    "group_id": "V6_PPC-G058",
+    "family_id": "V6_PPC_F058",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "simple",
+      "contrast",
+      "sql",
+      "direct"
+    ],
+    "state": {
+      "message": "Corrige cette requête : SELECT client_id, COUNT(*), ville FROM commandes GROUP BY client_id;",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-059",
+    "group_id": "V6_PPC-G059",
+    "family_id": "V6_PPC_F059",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "unclear",
+      "contrast",
+      "underspecified_bug"
+    ],
+    "state": {
+      "message": "Ça plante. Répare.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPC-060",
+    "group_id": "V6_PPC-G060",
+    "family_id": "V6_PPC_F060",
+    "category": "pug_pack_coding_complex",
+    "language": "fr",
+    "tags": [
+      "unclear",
+      "contrast",
+      "underspecified_bug"
+    ],
+    "state": {
+      "message": "Le truc du paiement ne marche plus depuis hier, tu peux regarder ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  }
+]

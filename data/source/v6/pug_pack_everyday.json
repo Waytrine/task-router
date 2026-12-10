@@ -1,0 +1,1965 @@
+[
+  {
+    "id": "V6_PPE-001",
+    "group_id": "V6_PPE-G001",
+    "family_id": "V6_PPE_F001",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "swarm",
+      "health_research",
+      "fact_check"
+    ],
+    "state": {
+      "message": "我爸刚确诊2型糖尿病，医生提了一句可以试试间歇性断食。帮我深入查一下近两三年的临床研究证据：对血糖、体重、用药的影响，有哪些风险人群不适合。每个结论都要附上可点开的来源，并且请另外安排一轮独立核查，把站不住脚的说法标出来。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-002",
+    "group_id": "V6_PPE-G002",
+    "family_id": "V6_PPE_F002",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "swarm",
+      "buying_comparison",
+      "ev"
+    ],
+    "state": {
+      "message": "家里想换一台30万以内的纯电或增程SUV，候选是理想L6、小鹏G6、比亚迪唐DM-i、问界M5。按当前官方售价和优惠、冬季真实续航、智驾能力、保值率、售后网点分别对比，最后给一个适合北方三口之家的推荐排序。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-003",
+    "group_id": "V6_PPE-G003",
+    "family_id": "V6_PPE_F003",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "swarm",
+      "travel_planning",
+      "budget"
+    ],
+    "state": {
+      "message": "明年4月中旬带两个孩子（6岁和9岁）从杭州去京都+大阪玩7天，总预算2万人民币。帮我查往返机票、适合亲子的酒店、樱花季还剩哪些景点要提前预约，排出每天的行程，再做一张预算明细表，超支的地方给替代方案。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-004",
+    "group_id": "V6_PPE-G004",
+    "family_id": "V6_PPE_F004",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "swarm",
+      "business_plan",
+      "review_pass"
+    ],
+    "state": {
+      "message": "附件是我调研社区咖啡馆攒的笔记。请据此写一份完整的商业计划书（市场、选址、菜单定价、三年财务预测、风险），里面引用的行业数据请上网核实最新数字。写完后另找一位专门做审校的，逐条检查数字和逻辑是否自洽。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-005",
+    "group_id": "V6_PPE-G005",
+    "family_id": "V6_PPE_F005",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "swarm",
+      "relocation",
+      "city_comparison"
+    ],
+    "state": {
+      "message": "我们一家在考虑明年搬去上海、深圳或成都中的一个。我做产品经理，老婆做会计，孩子明年上小学。请分别查三个城市的两居室房租、主要就业区通勤时间、公办小学入学政策、空气质量和医疗资源，做成对比表并给出结论。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-006",
+    "group_id": "V6_PPE-G006",
+    "family_id": "V6_PPE_F006",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "swarm",
+      "event_planning",
+      "executor_assign"
+    ],
+    "state": {
+      "message": "公司年会定在1月18-19日，100人左右，地点在苏州周边。帮我找3-4个能容纳百人晚宴加住宿的场地，比较报价和交通，排两天的流程，整体预算控制在25万。预算核算那块让Nova负责。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-007",
+    "group_id": "V6_PPE-G007",
+    "family_id": "V6_PPE_F007",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "swarm",
+      "policy_monitor",
+      "recurring"
+    ],
+    "state": {
+      "message": "以后每周一早上8点，帮我汇总上周国内新能源汽车和储能相关的政策动态（部委文件、地方补贴、行业标准），每条都要核实原始出处，转载来源不算数，最后给一段对我们充电桩业务的影响判断。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_PPE-008",
+    "group_id": "V6_PPE-G008",
+    "family_id": "V6_PPE_F008",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "swarm",
+      "saas_comparison",
+      "lightweight"
+    ],
+    "state": {
+      "message": "15人的设计工作室，想选个项目管理工具。帮我快速对比一下Notion、Asana和飞书项目：按人头的月费、看板和甘特图支持、中文体验，列个表就行。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-009",
+    "group_id": "V6_PPE-G009",
+    "family_id": "V6_PPE_F009",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "swarm",
+      "whitepaper",
+      "fact_check"
+    ],
+    "state": {
+      "message": "写一篇5000字左右的白皮书：《中小企业AI客服落地指南》。要有行业渗透率、成本对比、三个真实案例，所有数据都要引用公开来源。初稿出来以后，请另一路独立核对每个数字和案例是否属实。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-010",
+    "group_id": "V6_PPE-G010",
+    "family_id": "V6_PPE_F010",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "swarm",
+      "school_choice"
+    ],
+    "state": {
+      "message": "孩子明年升初中，我们在北京朝阳和顺义看了四所国际学校。请帮忙查每所学校的学费、课程体系（IB/AP/A-Level）、近三年升学去向、家长论坛的口碑和校车覆盖范围，最后做个加权打分。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-011",
+    "group_id": "V6_PPE-G011",
+    "family_id": "V6_PPE_F011",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "swarm",
+      "wedding_planning",
+      "budget"
+    ],
+    "state": {
+      "message": "我们打算明年10月在大理办一场60人的户外婚礼，三天两夜，预算15万。需要：洱海边场地选项和报价、10月天气风险和备用方案、宾客从各地飞大理的航班和接驳、三天详细流程，以及按项目拆分的预算表。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-012",
+    "group_id": "V6_PPE-G012",
+    "family_id": "V6_PPE_F012",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "single_agent",
+      "flight_check"
+    ],
+    "state": {
+      "message": "查一下下周五广州飞成都最便宜的直飞航班是多少钱？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-013",
+    "group_id": "V6_PPE-G013",
+    "family_id": "V6_PPE_F013",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "single_agent",
+      "pdf_review"
+    ],
+    "state": {
+      "message": "房东发来的租房合同，帮我看看有没有对租客不利的条款，比如押金、提前退租、维修责任这几块。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-014",
+    "group_id": "V6_PPE-G014",
+    "family_id": "V6_PPE_F014",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "single_agent",
+      "image_edit"
+    ],
+    "state": {
+      "message": "把这张照片背景换成纯白，裁成两寸证件照尺寸。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "image_edit",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-015",
+    "group_id": "V6_PPE-G015",
+    "family_id": "V6_PPE_F015",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "single_agent",
+      "reminder_once"
+    ],
+    "state": {
+      "message": "明天下午三点提醒我交物业费，别忘了。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_PPE-016",
+    "group_id": "V6_PPE-G016",
+    "family_id": "V6_PPE_F016",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "single_agent",
+      "browser_form"
+    ],
+    "state": {
+      "message": "帮我在少年宫的报名网站上给孩子报寒假的围棋班，周六上午那个时段，登录后把表单填好，提交前先截图给我确认。",
+      "recent_context": "孩子姓名、年龄、联系电话上次已经告诉过你了。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-017",
+    "group_id": "V6_PPE-G017",
+    "family_id": "V6_PPE_F017",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "direct",
+      "pasted_summary"
+    ],
+    "state": {
+      "message": "下面是我保险合同里重疾险那一段，太绕了。不用查别的资料，就用大白话给我讲清楚：什么情况赔、赔多少、等待期是怎么回事。",
+      "recent_context": "",
+      "reference_text": "第七条 保险责任：在本合同保险期间内，被保险人于本合同生效（或最后复效）之日起90日内（含第90日）因疾病原因被确诊初次发生本合同所定义的重大疾病，本公司按本合同已交保险费给付重大疾病保险金，本合同终止；被保险人因意外伤害或于上述90日后因疾病原因被确诊初次发生本合同所定义的重大疾病，本公司按基本保险金额给付重大疾病保险金，本合同终止……",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-018",
+    "group_id": "V6_PPE-G018",
+    "family_id": "V6_PPE_F018",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "direct",
+      "concept_explain"
+    ],
+    "state": {
+      "message": "随便聊聊：买房时为什么大家都说要把学区、通勤、保值三件事放一起比较？背后的逻辑是什么？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-019",
+    "group_id": "V6_PPE-G019",
+    "family_id": "V6_PPE_F019",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "direct",
+      "speech_draft"
+    ],
+    "state": {
+      "message": "我是新郎的大学室友，下周婚礼要上台讲3分钟。素材：我们大一在宿舍楼顶一起看流星雨、他为了追新娘学了半年吉他、两人在图书馆借同一本书认识的。帮我写一篇温馨又带点幽默的致辞，结尾祝福要有力。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-020",
+    "group_id": "V6_PPE-G020",
+    "family_id": "V6_PPE_F020",
+    "category": "pug_pack_everyday",
+    "language": "zh",
+    "tags": [
+      "direct",
+      "follow_up",
+      "mention_only"
+    ],
+    "state": {
+      "message": "上次Orion做的那份三城对比挺清楚的。就根据你刚才说的三个方案，用一句话告诉我哪个最适合预算紧的人？",
+      "recent_context": "助手刚列出三个装修方案：A 全包18万、B 半包12万加自购主材、C 清包8万自己监工，并说明了各自的时间成本和风险。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-021",
+    "group_id": "V6_PPE-G021",
+    "family_id": "V6_PPE_F021",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "swarm",
+      "health_research",
+      "fact_check"
+    ],
+    "state": {
+      "message": "I keep seeing scary headlines about microplastics in bottled and tap water. Can you dig into what the actual peer-reviewed research says as of now — exposure levels, known health effects vs. speculation, and whether home filters help? Cite everything, and have a separate pass fact-check the claims before you hand it to me.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-022",
+    "group_id": "V6_PPE-G022",
+    "family_id": "V6_PPE_F022",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "swarm",
+      "saas_comparison",
+      "vendor_selection"
+    ],
+    "state": {
+      "message": "We're a 20-person creative agency moving off spreadsheets for sales tracking. Compare HubSpot, Pipedrive, Zoho CRM and Salesforce Essentials on current per-seat pricing, email integration, reporting, onboarding effort and contract lock-in. I want a recommendation with a clear runner-up.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-023",
+    "group_id": "V6_PPE-G023",
+    "family_id": "V6_PPE_F023",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "swarm",
+      "travel_planning",
+      "budget"
+    ],
+    "state": {
+      "message": "Plan a 10-day trip through Portugal and southern Spain for my partner and me in late May. We fly into Lisbon, want Porto, Seville and Granada, prefer trains, boutique hotels under $200/night, total budget $6,000 including flights from Chicago. Give me a day-by-day plan, live prices where you can, and a budget breakdown.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-024",
+    "group_id": "V6_PPE-G024",
+    "family_id": "V6_PPE_F024",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "swarm",
+      "grant_proposal",
+      "review_pass"
+    ],
+    "state": {
+      "message": "Using the program overview and the budget sheet attached, draft our full 15-page foundation grant proposal: need statement, program design, evaluation plan, sustainability, and budget justification. Then have someone independently review it against the funder's rubric I pasted and flag every gap.",
+      "recent_context": "",
+      "reference_text": "Rubric: Clarity of need (20 pts), Evidence-based design (25 pts), Measurable outcomes (25 pts), Organizational capacity (15 pts), Budget reasonableness (15 pts).",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-025",
+    "group_id": "V6_PPE-G025",
+    "family_id": "V6_PPE_F025",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "swarm",
+      "relocation"
+    ],
+    "state": {
+      "message": "I work remotely and I'm choosing between Denver, Raleigh and Minneapolis. Compare state + local tax burden on a $140k salary, median 2BR rent, winter severity, airport connectivity, and outdoor stuff within an hour. Use current numbers and tell me where the data is shaky.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-026",
+    "group_id": "V6_PPE-G026",
+    "family_id": "V6_PPE_F026",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "swarm",
+      "offsite_planning",
+      "executor_exclude"
+    ],
+    "state": {
+      "message": "Need a 3-day team offsite plan for 25 people in the Pacific Northwest in June: shortlist lodges that can host a group, compare quotes, figure out flights from SF and Austin, add a couple of team activities, and keep it under $45k all-in. Please don't route this one to Orion, he's out that week.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-027",
+    "group_id": "V6_PPE-G027",
+    "family_id": "V6_PPE_F027",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "swarm",
+      "market_research",
+      "citations"
+    ],
+    "state": {
+      "message": "Write me a market research brief on residential battery storage heading into 2027: installed base growth, price per kWh trends, the main players, incentive changes, and what analysts disagree on. Live citations please, and verify the numbers against at least two sources each.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-028",
+    "group_id": "V6_PPE-G028",
+    "family_id": "V6_PPE_F028",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "swarm",
+      "buying_comparison",
+      "lightweight"
+    ],
+    "state": {
+      "message": "Quick comparison: MacBook Pro 14, Dell XPS 16, and ASUS ProArt for 4K video editing, under $2,500. Current price, GPU, battery, screen. Table plus a one-line pick.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-029",
+    "group_id": "V6_PPE-G029",
+    "family_id": "V6_PPE_F029",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "swarm",
+      "competitor_monitor",
+      "recurring"
+    ],
+    "state": {
+      "message": "Every Friday afternoon, put together a digest of pricing and promo changes from the five big meal-kit brands, verify each change on their actual site rather than coupon blogs, and summarize what it means for our subscription pricing.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_PPE-030",
+    "group_id": "V6_PPE-G030",
+    "family_id": "V6_PPE_F030",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "swarm",
+      "whitepaper",
+      "fact_check"
+    ],
+    "state": {
+      "message": "Draft a ~4,000-word whitepaper for HR leaders on the four-day workweek: what the major pilots actually measured, productivity and retention outcomes, failure cases, and an implementation playbook. Every stat needs a source, and I want a separate reviewer to check the stats and tone before I see it.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-031",
+    "group_id": "V6_PPE-G031",
+    "family_id": "V6_PPE_F031",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "swarm",
+      "senior_care",
+      "document_input"
+    ],
+    "state": {
+      "message": "My mom needs assisted living near Columbus, Ohio. I've listed her care needs in the attached doc. Please find three or four facilities that fit, compare monthly cost, memory-care options, staffing ratios and recent inspection results, and flag anything from state reports that worries you.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-032",
+    "group_id": "V6_PPE-G032",
+    "family_id": "V6_PPE_F032",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "single_agent",
+      "fact_lookup"
+    ],
+    "state": {
+      "message": "Is the Louvre open on December 26 this year?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-033",
+    "group_id": "V6_PPE-G033",
+    "family_id": "V6_PPE_F033",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "single_agent",
+      "pdf_read"
+    ],
+    "state": {
+      "message": "My dishwasher leaked and warped the floor. Does this warranty cover water damage to the surrounding area or just the appliance?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-034",
+    "group_id": "V6_PPE-G034",
+    "family_id": "V6_PPE_F034",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "single_agent",
+      "image_create"
+    ],
+    "state": {
+      "message": "Make me a cozy watercolor-style illustration for our holiday card: a pug in a knit scarf by a fireplace, warm colors, space at the bottom for text.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "image_create",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-035",
+    "group_id": "V6_PPE-G035",
+    "family_id": "V6_PPE_F035",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "single_agent",
+      "audio_input"
+    ],
+    "state": {
+      "message": "I rambled into my phone on the drive home. Transcribe it and turn it into a clean to-do list grouped by home vs. work.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-036",
+    "group_id": "V6_PPE-G036",
+    "family_id": "V6_PPE_F036",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "direct",
+      "pasted_summary"
+    ],
+    "state": {
+      "message": "I pasted the article below. No need to look anything else up — just give me three bullet takeaways for someone with a variable-rate mortgage.",
+      "recent_context": "",
+      "reference_text": "The central bank held its benchmark rate steady at its December meeting, citing cooling but still above-target core inflation. Officials signaled that two cuts remain possible next year, though several members dissented in favor of an immediate reduction. Markets had priced a 40% chance of a cut... Lenders indicated variable-rate products would likely remain unchanged through the first quarter.",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-037",
+    "group_id": "V6_PPE-G037",
+    "family_id": "V6_PPE_F037",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "direct",
+      "concept_explain"
+    ],
+    "state": {
+      "message": "In plain words, what's the real difference between a Roth IRA and a traditional IRA?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-038",
+    "group_id": "V6_PPE-G038",
+    "family_id": "V6_PPE_F038",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "direct",
+      "email_draft"
+    ],
+    "state": {
+      "message": "Draft a polite email declining a catering vendor's proposal for our spring gala. Their menu was great but they came in 30% over our budget and couldn't do the vegan options we need. Leave the door open for smaller events later.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-039",
+    "group_id": "V6_PPE-G039",
+    "family_id": "V6_PPE_F039",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "direct",
+      "meta_discussion"
+    ],
+    "state": {
+      "message": "Out of curiosity, why would an assistant split a neighborhood comparison like this across several researchers plus a fact-checker instead of just answering? Just explain the idea, don't actually run anything.",
+      "recent_context": "Earlier the user asked about choosing between three neighborhoods and the assistant offered a full multi-source comparison.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-040",
+    "group_id": "V6_PPE-G040",
+    "family_id": "V6_PPE_F040",
+    "category": "pug_pack_everyday",
+    "language": "en",
+    "tags": [
+      "direct",
+      "brainstorm",
+      "executor_assign"
+    ],
+    "state": {
+      "message": "Nova, quick one: brainstorm 10 fun names for a neighborhood book club that mostly reads mysteries.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-041",
+    "group_id": "V6_PPE-G041",
+    "family_id": "V6_PPE_F041",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "swarm",
+      "energy_research",
+      "fact_check"
+    ],
+    "state": {
+      "message": "On hésite à installer une pompe à chaleur air-eau dans notre maison en Haute-Savoie. Peux-tu faire une recherche approfondie sur leurs performances réelles par grand froid (COP mesuré, pas celui des brochures), les aides actuelles et les retours d'expérience ? Chaque chiffre doit être sourcé, et je veux une vérification indépendante des affirmations avant la synthèse.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-042",
+    "group_id": "V6_PPE-G042",
+    "family_id": "V6_PPE_F042",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "swarm",
+      "insurance_comparison",
+      "lightweight"
+    ],
+    "state": {
+      "message": "Compare rapidement trois mutuelles santé pour une famille de quatre (deux enfants avec appareil dentaire) : cotisation mensuelle, remboursement orthodontie et optique. Un tableau suffit.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-043",
+    "group_id": "V6_PPE-G043",
+    "family_id": "V6_PPE_F043",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "swarm",
+      "travel_planning",
+      "budget"
+    ],
+    "state": {
+      "message": "Organise-nous un voyage de 8 jours au Maroc pendant les vacances de février : départ de Lyon, Marrakech, une nuit dans le désert, puis Essaouira. Budget 3 000 € pour deux, vols compris. Je veux les prix actuels des vols et riads, un programme jour par jour et un tableau de budget.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-044",
+    "group_id": "V6_PPE-G044",
+    "family_id": "V6_PPE_F044",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "swarm",
+      "policy_report",
+      "review_pass"
+    ],
+    "state": {
+      "message": "Rédige un rapport d'une quinzaine de pages sur les effets de la dernière réforme des retraites : âge effectif de départ, emploi des seniors, finances du régime, positions des économistes. Cite des sources récentes, puis fais relire le tout par un vérificateur indépendant qui contrôle chaque chiffre et signale les biais.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-045",
+    "group_id": "V6_PPE-G045",
+    "family_id": "V6_PPE_F045",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "swarm",
+      "relocation"
+    ],
+    "state": {
+      "message": "Nous quittons Paris l'été prochain. Entre Bordeaux, Nantes et Montpellier, compare les loyers pour un T4, les collèges publics bien notés, les transports, le marché de l'emploi en santé (je suis infirmière) et le climat. Données à jour et conclusion argumentée.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-046",
+    "group_id": "V6_PPE-G046",
+    "family_id": "V6_PPE_F046",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "swarm",
+      "offsite_planning",
+      "executor_assign"
+    ],
+    "state": {
+      "message": "Séminaire d'entreprise de 40 personnes en Bretagne, deux jours fin mars. Il faut des lieux avec salle plénière et hébergement, les horaires de TGV depuis Paris, deux activités d'équipe et un budget total sous 30 000 €. Confie la recherche de lieux à Muse, Alex peut s'occuper du budget.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-047",
+    "group_id": "V6_PPE-G047",
+    "family_id": "V6_PPE_F047",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "swarm",
+      "market_monitor",
+      "recurring"
+    ],
+    "state": {
+      "message": "Chaque dimanche soir, fais-moi une veille sur les prix immobiliers à Lyon et Grenoble et l'évolution des taux de crédit sur 20 et 25 ans. Vérifie chaque donnée auprès de deux sources fiables et dis-moi si c'est le bon moment pour emprunter.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_PPE-048",
+    "group_id": "V6_PPE-G048",
+    "family_id": "V6_PPE_F048",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "swarm",
+      "saas_comparison"
+    ],
+    "state": {
+      "message": "Je me lance en auto-entrepreneur (graphisme). Compare quatre logiciels de facturation et comptabilité : tarifs actuels, facturation électronique obligatoire, lien bancaire, déclaration URSSAF, avis utilisateurs. Je veux un classement justifié et les pièges à éviter.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-049",
+    "group_id": "V6_PPE-G049",
+    "family_id": "V6_PPE_F049",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "swarm",
+      "whitepaper",
+      "document_input"
+    ],
+    "state": {
+      "message": "À partir des notes de notre atelier client ci-jointes, écris un livre blanc sur l'adoption du vélo cargo par les artisans en ville. Complète avec des chiffres de marché récents trouvés en ligne, puis fais vérifier les faits et la cohérence par une relecture séparée.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-050",
+    "group_id": "V6_PPE-G050",
+    "family_id": "V6_PPE_F050",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "swarm",
+      "school_choice"
+    ],
+    "state": {
+      "message": "Ma fille a trois admissions en école de commerce post-bac. Aide-nous à comparer : frais de scolarité sur 4 ans, classements récents, taux d'insertion, salaires de sortie, possibilités d'alternance et coût de la vie dans chaque ville. Avec sources, s'il te plaît.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-051",
+    "group_id": "V6_PPE-G051",
+    "family_id": "V6_PPE_F051",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "single_agent",
+      "price_check"
+    ],
+    "state": {
+      "message": "Combien coûte en ce moment un aller simple TGV Paris–Marseille samedi matin ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-052",
+    "group_id": "V6_PPE-G052",
+    "family_id": "V6_PPE_F052",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "single_agent",
+      "invoice_extract"
+    ],
+    "state": {
+      "message": "Donne-moi le montant TTC et la date d'échéance de cette facture.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-053",
+    "group_id": "V6_PPE-G053",
+    "family_id": "V6_PPE_F053",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "single_agent",
+      "image_edit"
+    ],
+    "state": {
+      "message": "Enlève les yeux rouges sur cette photo de famille et éclaircis un peu le visage de mamie à gauche.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "image_edit",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-054",
+    "group_id": "V6_PPE-G054",
+    "family_id": "V6_PPE_F054",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "single_agent",
+      "reminder_once"
+    ],
+    "state": {
+      "message": "Rappelle-moi dans deux semaines de prendre rendez-vous en mairie pour renouveler mon passeport.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_PPE-055",
+    "group_id": "V6_PPE-G055",
+    "family_id": "V6_PPE_F055",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "single_agent",
+      "spreadsheet_analysis"
+    ],
+    "state": {
+      "message": "Voici nos dépenses des six derniers mois. Regroupe-les par catégorie, montre l'évolution mois par mois et dis-moi où on dérape le plus.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-056",
+    "group_id": "V6_PPE-G056",
+    "family_id": "V6_PPE_F056",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "direct",
+      "pasted_summary"
+    ],
+    "state": {
+      "message": "J'ai collé le compte-rendu de la réunion du conseil syndical. Résume-le en cinq points, avec les décisions et qui doit faire quoi. Pas besoin de chercher ailleurs.",
+      "recent_context": "",
+      "reference_text": "Présents : 6 membres sur 7. Point 1 : devis ravalement façade, trois entreprises consultées, le conseil retient l'offre médiane sous réserve de vote en AG. Point 2 : fuite parking niveau -1, le syndic relance l'assureur. Point 3 : local vélos saturé, M. Martin propose un second local, étude chiffrée demandée. Point 4 : charges en hausse de 8 %, explication attendue du syndic avant le 15. Point 5 : prochaine réunion le 3 février.",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-057",
+    "group_id": "V6_PPE-G057",
+    "family_id": "V6_PPE_F057",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "direct",
+      "concept_explain"
+    ],
+    "state": {
+      "message": "Explique-moi simplement la différence entre louer en meublé (LMNP) et en location nue, dans les grandes lignes.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-058",
+    "group_id": "V6_PPE-G058",
+    "family_id": "V6_PPE_F058",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "direct",
+      "speech_draft"
+    ],
+    "state": {
+      "message": "Mon père fête ses 60 ans samedi. Il a été instituteur pendant 35 ans, adore la pêche à la mouche et a appris le piano à 55 ans. Écris-moi un discours de deux minutes, émouvant mais avec une ou deux touches d'humour.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-059",
+    "group_id": "V6_PPE-G059",
+    "family_id": "V6_PPE_F059",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "direct",
+      "translation"
+    ],
+    "state": {
+      "message": "Traduis ce paragraphe en anglais, ton professionnel, pour notre partenaire de Toronto.",
+      "recent_context": "",
+      "reference_text": "Suite à notre échange de mardi, nous confirmons notre intérêt pour une collaboration sur la saison printemps-été. Nous vous ferons parvenir les échantillons d'ici fin janvier et restons disponibles pour un appel la semaine prochaine.",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_PPE-060",
+    "group_id": "V6_PPE-G060",
+    "family_id": "V6_PPE_F060",
+    "category": "pug_pack_everyday",
+    "language": "fr",
+    "tags": [
+      "direct",
+      "opinion_no_search"
+    ],
+    "state": {
+      "message": "Ne lance pas de recherche ni de comparatif complet : donne-moi juste ton avis général, Lisbonne ou Porto pour un week-end en amoureux ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "dataset_version": "pugport-routing-synthetic-v6",
+  "base_v4_train_rows": 720,
+  "new_v6_train_rows": 539,
+  "total_train_v6_rows": 1259,
+  "base_v4_calib_rows": 60,
+  "new_v6_calib_rows": 90,
+  "total_calib_v6_rows": 150,
+  "eval_v6_slices_rows": 160,
+  "dropped_near_duplicates": [
+    [
+      "V6_BTN-053",
+      "eval_v6_slices.jsonl:EV6_BT-034",
+      0.853
+    ]
+  ],
+  "train_v6_languages": {
+    "zh": 490,
+    "en": 490,
+    "fr": 204,
+    "cs": 75
+  },
+  "calib_v6_languages": {
+    "zh": 58,
+    "en": 54,
+    "fr": 26,
+    "cs": 12
+  },
+  "new_train_head_distributions": {
+    "task_type": {
+      "conversation": 43,
+      "writing": 60,
+      "research": 77,
+      "data_analysis": 29,
+      "media": 36,
+      "automation": 109,
+      "translation": 22,
+      "mixed": 25,
+      "unclear": 14,
+      "coding": 124
+    },
+    "difficulty": {
+      "standard": 209,
+      "simple": 204,
+      "complex": 100,
+      "unclear": 26
+    },
+    "web_search": {
+      "no": 417,
+      "yes": 112,
+      "unclear": 10
+    },
+    "input_modality": {
+      "text": 494,
+      "image": 22,
+      "audio": 11,
+      "video": 7,
+      "mixed": 4,
+      "unclear": 1
+    },
+    "document_read": {
+      "no": 443,
+      "yes": 84,
+      "unclear": 12
+    },
+    "media_output": {
+      "none": 496,
+      "image_create": 10,
+      "image_edit": 7,
+      "speech": 5,
+      "music": 3,
+      "video_render": 6,
+      "unclear": 9,
+      "mixed": 2,
+      "video_generate": 1
+    },
+    "project_access": {
+      "none": 393,
+      "unclear": 20,
+      "write": 80,
+      "read": 46
+    },
+    "run_commands": {
+      "no": 420,
+      "unclear": 20,
+      "yes": 99
+    },
+    "browser_use": {
+      "no": 511,
+      "yes": 19,
+      "unclear": 9
+    },
+    "executor_intent": {
+      "none": 472,
+      "assign": 20,
+      "exclude": 15,
+      "reassign": 14,
+      "mention_only": 13,
+      "unclear": 5
+    },
+    "orchestration": {
+      "direct": 136,
+      "single_agent": 325,
+      "swarm": 78
+    },
+    "schedule_intent": {
+      "none": 422,
+      "once": 41,
+      "recurring": 76
+    }
+  },
+  "sha256": {
+    "data/questions_v6.json": "f59761c312006fc7ca933326cfb5958bc610dfcd22e9a89ade0d05168821add9",
+    "data/eval_v6_slices.jsonl": "613ba816fa2eb254d484b475f3e37f1d2c443c72f3e455b90c239d07e5276372",
+    "data/train_v6.jsonl": "96cfd978f1259d00af21b1eb3204bdf838d7d91de8dd5ab1045cfe6a9fe3f7f4",
+    "data/calibration_v6.jsonl": "e6a0c9870ff337ee8a17404e43758cf124b0c1124f445febda989b61707ffaeb"
+  }
+}

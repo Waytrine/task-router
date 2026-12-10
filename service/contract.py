@@ -52,35 +52,41 @@ def pack_state(state, tokenizer, budget):
 
     original_size = size(state)
     packed = dict(state)
-    text_ids = {key: encode(state[key])
-                for key in ("message", "recent_context", "reference_text")}
-    limits = {key: len(ids) for key, ids in text_ids.items()}
     changed = set()
     packed_size = original_size
-    while packed_size > budget:
-        # The current instruction gets most room; context and metadata still get a share.
+    if packed_size > budget:
         weights = {"message": 6, "recent_context": 1, "reference_text": 2,
                    "attachments": 2, "candidate_executors": 1}
-        candidates = [key for key, value in packed.items() if value]
-        if not candidates:
-            raise ValueError("state_budget_too_small")
-        key = max(candidates, key=lambda name: size(packed[name]) / weights[name])
-        if key in text_ids:
-            limit = limits[key] = max(0, limits[key] // 2)
-            ids = text_ids[key]
-            if limit < 16:
-                packed[key] = ""
-            elif key == "recent_context":
-                packed[key] = tokenizer.decode(ids[-limit:], clean_up_tokenization_spaces=False)
+        text_keys = {"message", "recent_context", "reference_text"}
+        text_ids = {}
+        limits = {}
+        field_sizes = {key: size(value) if value else 0 for key, value in packed.items()}
+        while packed_size > budget:
+            # The current instruction gets most room; context and metadata still get a share.
+            candidates = [key for key, value in packed.items() if value]
+            if not candidates:
+                raise ValueError("state_budget_too_small")
+            key = max(candidates, key=lambda name: field_sizes[name] / weights[name])
+            if key in text_keys:
+                if key not in text_ids:
+                    ids = text_ids[key] = encode(state[key])
+                    limits[key] = len(ids)
+                limit = limits[key] = max(0, limits[key] // 2)
+                ids = text_ids[key]
+                if limit < 16:
+                    packed[key] = ""
+                elif key == "recent_context":
+                    packed[key] = tokenizer.decode(ids[-limit:], clean_up_tokenization_spaces=False)
+                else:
+                    head = limit // 3
+                    packed[key] = (tokenizer.decode(ids[:head], clean_up_tokenization_spaces=False)
+                                   + "\n[... omitted ...]\n"
+                                   + tokenizer.decode(ids[-(limit - head):], clean_up_tokenization_spaces=False))
             else:
-                head = limit // 3
-                packed[key] = (tokenizer.decode(ids[:head], clean_up_tokenization_spaces=False)
-                               + "\n[... omitted ...]\n"
-                               + tokenizer.decode(ids[-(limit - head):], clean_up_tokenization_spaces=False))
-        else:
-            packed[key] = packed[key][:len(packed[key]) // 2]
-        changed.add(key)
-        packed_size = size(packed)
+                packed[key] = packed[key][:len(packed[key]) // 2]
+            field_sizes[key] = size(packed[key]) if packed[key] else 0
+            changed.add(key)
+            packed_size = size(packed)
     return packed, {
         "input_compacted": bool(changed),
         "original_state_tokens": original_size,

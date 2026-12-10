@@ -1,0 +1,2010 @@
+[
+  {
+    "id": "V6_BTN-001",
+    "group_id": "V6_BTN-G001",
+    "family_id": "V6_BTN_F001",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "reminder",
+      "once",
+      "rent"
+    ],
+    "state": {
+      "message": "明天早上九点半提醒我交房租",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-002",
+    "group_id": "V6_BTN-G002",
+    "family_id": "V6_BTN_F002",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "deferred_run",
+      "script",
+      "backup",
+      "once"
+    ],
+    "state": {
+      "message": "今晚十一点帮我跑一次 scripts/backup.sh，只跑这一次，跑完把输出结果告诉我。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-003",
+    "group_id": "V6_BTN-G003",
+    "family_id": "V6_BTN_F003",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "deferred_summary",
+      "pdf",
+      "once"
+    ],
+    "state": {
+      "message": "明早八点给我发一份这个附件的要点摘要，就发一次，不用每天发。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-004",
+    "group_id": "V6_BTN-G004",
+    "family_id": "V6_BTN_F004",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "deferred_check",
+      "flight",
+      "web",
+      "once"
+    ],
+    "state": {
+      "message": "下周三下午三点帮我查一下 MU5123 航班的实时状态，有延误的话告诉我。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-005",
+    "group_id": "V6_BTN-G005",
+    "family_id": "V6_BTN_F005",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "reminder",
+      "executor_assign",
+      "once"
+    ],
+    "state": {
+      "message": "让 Nova 周五晚上七点提醒我把合同扫描件发给房东。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-006",
+    "group_id": "V6_BTN-G006",
+    "family_id": "V6_BTN_F006",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "reminder",
+      "exam",
+      "relative_date",
+      "once"
+    ],
+    "state": {
+      "message": "考试前一天晚上九点提醒我带准考证和身份证。",
+      "recent_context": "用户刚才说：我的资格证考试定在12月20号上午。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-007",
+    "group_id": "V6_BTN-G007",
+    "family_id": "V6_BTN_F007",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "deferred_check",
+      "tickets",
+      "web",
+      "once"
+    ],
+    "state": {
+      "message": "后天中午12点去演唱会售票页面看一眼有没有回流票，看一次就行，有的话马上告诉我。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-008",
+    "group_id": "V6_BTN-G008",
+    "family_id": "V6_BTN_F008",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "deferred_analysis",
+      "spreadsheet",
+      "once"
+    ],
+    "state": {
+      "message": "下个月1号上午十点，帮我把 budget.xlsx 里12月的支出按类别汇总成一张表发我，顺便标出超预算的项目。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-009",
+    "group_id": "V6_BTN-G009",
+    "family_id": "V6_BTN_F009",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "reminder",
+      "short",
+      "relative_time",
+      "once"
+    ],
+    "state": {
+      "message": "20分钟后提醒我关火",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-010",
+    "group_id": "V6_BTN-G010",
+    "family_id": "V6_BTN_F010",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "reminder",
+      "image_input",
+      "medicine",
+      "once"
+    ],
+    "state": {
+      "message": "看下这张药盒照片上的服用说明，今晚睡前按说明提醒我吃药，写清楚吃几粒。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-011",
+    "group_id": "V6_BTN-G011",
+    "family_id": "V6_BTN_F011",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "cron_concept",
+      "negative"
+    ],
+    "state": {
+      "message": "cron 表达式里的 */5 到底是什么意思？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-012",
+    "group_id": "V6_BTN-G012",
+    "family_id": "V6_BTN_F012",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "bots_concept",
+      "negative"
+    ],
+    "state": {
+      "message": "PugPort 的 Bots 定时触发是怎么工作的？跟电脑自带的计划任务比，有什么区别和优缺点？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-013",
+    "group_id": "V6_BTN-G013",
+    "family_id": "V6_BTN_F013",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "immediate",
+      "organize_files",
+      "negative"
+    ],
+    "state": {
+      "message": "现在就帮我整理一下下载文件夹，按图片、文档、安装包分成三个子文件夹。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-014",
+    "group_id": "V6_BTN-G014",
+    "family_id": "V6_BTN_F014",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "translate_invite",
+      "recurring_text",
+      "negative"
+    ],
+    "state": {
+      "message": "把这段会议邀请翻译成中文，语气正式一点。",
+      "recent_context": "",
+      "reference_text": "Weekly Product Sync — every Tuesday, 10:00–10:45 AM, starting Jan 6. Agenda: roadmap updates, blockers, release checklist. Please decline if you cannot attend.",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-015",
+    "group_id": "V6_BTN-G015",
+    "family_id": "V6_BTN_F015",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "cron_debug",
+      "inline",
+      "negative"
+    ],
+    "state": {
+      "message": "这个 cron 为什么一直报错：`0 25 * * *`？我想每天凌晨跑。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-016",
+    "group_id": "V6_BTN-G016",
+    "family_id": "V6_BTN_F016",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "immediate",
+      "tests",
+      "negative"
+    ],
+    "state": {
+      "message": "立刻跑一下项目的单元测试，看看哪些挂了。",
+      "recent_context": "用户刚合并了 src/router.ts 的改动。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-017",
+    "group_id": "V6_BTN-G017",
+    "family_id": "V6_BTN_F017",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "immediate",
+      "news",
+      "web",
+      "negative"
+    ],
+    "state": {
+      "message": "现在帮我查一下今天的科技新闻，挑五条最重要的说说。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-018",
+    "group_id": "V6_BTN-G018",
+    "family_id": "V6_BTN_F018",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "rewrite_schedule",
+      "recurring_text",
+      "negative"
+    ],
+    "state": {
+      "message": "帮我把这个值班表改写得清楚一点，按人列出每个人哪天值班。",
+      "recent_context": "",
+      "reference_text": "每周值班：周一 小王 周二小李 周三 小王（下午换小赵）周四小赵 周五 小李，周末轮流，单周小王双周小赵",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-019",
+    "group_id": "V6_BTN-G019",
+    "family_id": "V6_BTN_F019",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "immediate",
+      "summary",
+      "docx",
+      "negative"
+    ],
+    "state": {
+      "message": "现在就把昨天的会议纪要总结成三条行动项。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-020",
+    "group_id": "V6_BTN-G020",
+    "family_id": "V6_BTN_F020",
+    "category": "bots_once_and_negatives",
+    "language": "zh",
+    "tags": [
+      "systemd_vs_cron",
+      "concept",
+      "negative"
+    ],
+    "state": {
+      "message": "在服务器上做每日备份，systemd timer 和 crontab 哪个更合适？我只是想先了解一下原理，暂时不用帮我配。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-021",
+    "group_id": "V6_BTN-G021",
+    "family_id": "V6_BTN_F021",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "reminder",
+      "medicine",
+      "once"
+    ],
+    "state": {
+      "message": "Remind me tonight at 8pm to take my medicine.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-022",
+    "group_id": "V6_BTN-G022",
+    "family_id": "V6_BTN_F022",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "deferred_run",
+      "backup",
+      "script",
+      "once"
+    ],
+    "state": {
+      "message": "Run the full backup script once at 2 AM tonight (scripts/full_backup.sh) and leave me a note in the morning with how long it took.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-023",
+    "group_id": "V6_BTN-G023",
+    "family_id": "V6_BTN_F023",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "deferred_check",
+      "tickets",
+      "web",
+      "once"
+    ],
+    "state": {
+      "message": "Check the concert ticket page once tomorrow at 10 AM and tell me if any floor seats came back.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-024",
+    "group_id": "V6_BTN-G024",
+    "family_id": "V6_BTN_F024",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "deferred_summary",
+      "pdf",
+      "once"
+    ],
+    "state": {
+      "message": "Send me a one-time summary of this attached report tomorrow morning — just the key numbers and risks.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-025",
+    "group_id": "V6_BTN-G025",
+    "family_id": "V6_BTN_F025",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "reminder",
+      "executor_assign",
+      "once"
+    ],
+    "state": {
+      "message": "Have Orion remind me Thursday at 4pm to submit the expense claim.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-026",
+    "group_id": "V6_BTN-G026",
+    "family_id": "V6_BTN_F026",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "reminder",
+      "relative_time",
+      "once"
+    ],
+    "state": {
+      "message": "in 45 min ping me to pull the bread out",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-027",
+    "group_id": "V6_BTN-G027",
+    "family_id": "V6_BTN_F027",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "deferred_check",
+      "web",
+      "library",
+      "once"
+    ],
+    "state": {
+      "message": "Next Monday at 9, look up whether the city library has posted its holiday opening hours yet and let me know what they are.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-028",
+    "group_id": "V6_BTN-G028",
+    "family_id": "V6_BTN_F028",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "deferred_build",
+      "coding",
+      "once"
+    ],
+    "state": {
+      "message": "At 6pm today, after everyone has pushed, run the production build in this repo one time and tell me whether it fails.",
+      "recent_context": "Team is merging the last feature branches this afternoon.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-029",
+    "group_id": "V6_BTN-G029",
+    "family_id": "V6_BTN_F029",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "reminder",
+      "meeting_prep",
+      "once"
+    ],
+    "state": {
+      "message": "Remind me 15 minutes before the 3pm call to have pricing.xlsx open.",
+      "recent_context": "User mentioned a supplier negotiation call at 3pm today.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-030",
+    "group_id": "V6_BTN-G030",
+    "family_id": "V6_BTN_F030",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "reminder",
+      "audio_input",
+      "once"
+    ],
+    "state": {
+      "message": "Listen to this voice memo and remind me Saturday morning about whatever errand I mentioned in it.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-031",
+    "group_id": "V6_BTN-G031",
+    "family_id": "V6_BTN_F031",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "cron_concept",
+      "negative"
+    ],
+    "state": {
+      "message": "How does cron decide what to run when both day-of-month and day-of-week fields are set? I always get confused by that.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-032",
+    "group_id": "V6_BTN-G032",
+    "family_id": "V6_BTN_F032",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "bots_concept",
+      "negative"
+    ],
+    "state": {
+      "message": "What's the difference between a PugPort Bot and a one-off reminder? Just explain, don't set anything up.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-033",
+    "group_id": "V6_BTN-G033",
+    "family_id": "V6_BTN_F033",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "immediate",
+      "tests",
+      "negative"
+    ],
+    "state": {
+      "message": "Run the test suite now and paste me just the failures.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-034",
+    "group_id": "V6_BTN-G034",
+    "family_id": "V6_BTN_F034",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "immediate",
+      "news",
+      "web",
+      "negative"
+    ],
+    "state": {
+      "message": "Check today's news now — anything big on the EU AI Act?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-035",
+    "group_id": "V6_BTN-G035",
+    "family_id": "V6_BTN_F035",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "translate_invite",
+      "recurring_text",
+      "negative"
+    ],
+    "state": {
+      "message": "Translate this invite into Spanish for the Madrid team.",
+      "recent_context": "",
+      "reference_text": "Daily Standup — recurring every weekday at 9:15 AM until further notice. 15 minutes max. Bring yesterday's progress, today's plan, and blockers.",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-036",
+    "group_id": "V6_BTN-G036",
+    "family_id": "V6_BTN_F036",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "cron_debug",
+      "inline",
+      "negative"
+    ],
+    "state": {
+      "message": "Why doesn't `*/90 * * * *` actually fire every 90 minutes?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-037",
+    "group_id": "V6_BTN-G037",
+    "family_id": "V6_BTN_F037",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "immediate",
+      "organize_files",
+      "negative"
+    ],
+    "state": {
+      "message": "Organize my Downloads folder right now — PDFs into docs/, images into pics/, and delete nothing.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-038",
+    "group_id": "V6_BTN-G038",
+    "family_id": "V6_BTN_F038",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "immediate",
+      "summary",
+      "notes",
+      "negative"
+    ],
+    "state": {
+      "message": "Summarize yesterday's notes right now, I'm walking into the meeting.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-039",
+    "group_id": "V6_BTN-G039",
+    "family_id": "V6_BTN_F039",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "explain_crontab",
+      "recurring_text",
+      "negative"
+    ],
+    "state": {
+      "message": "Tell me in plain English what each of these lines does. I inherited this server and have no idea.",
+      "recent_context": "",
+      "reference_text": "0 3 * * * ./scripts/rotate_logs.sh\n*/15 * * * * ./scripts/healthcheck.sh\n30 6 * * 1 ./scripts/weekly_report.sh\n0 0 1 * * ./scripts/archive.sh\n@reboot ./scripts/start_worker.sh",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-040",
+    "group_id": "V6_BTN-G040",
+    "family_id": "V6_BTN_F040",
+    "category": "bots_once_and_negatives",
+    "language": "en",
+    "tags": [
+      "scheduled_task_concept",
+      "executor_assign",
+      "negative"
+    ],
+    "state": {
+      "message": "Nova, quick one: how do I disable a Windows scheduled task without deleting it? Just tell me the steps.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-041",
+    "group_id": "V6_BTN-G041",
+    "family_id": "V6_BTN_F041",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "reminder",
+      "bank",
+      "once"
+    ],
+    "state": {
+      "message": "Rappelle-moi lundi à 9h d'appeler la banque.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-042",
+    "group_id": "V6_BTN-G042",
+    "family_id": "V6_BTN_F042",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "deferred_run",
+      "script",
+      "once"
+    ],
+    "state": {
+      "message": "Ce soir à 23h, lance une seule fois le script scripts/export_db.sh et dis-moi demain s'il a réussi.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-043",
+    "group_id": "V6_BTN-G043",
+    "family_id": "V6_BTN_F043",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "deferred_check",
+      "tickets",
+      "web",
+      "once"
+    ],
+    "state": {
+      "message": "Demain à 10h, vérifie une fois la page de billetterie du festival pour voir s'il reste des pass week-end.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-044",
+    "group_id": "V6_BTN-G044",
+    "family_id": "V6_BTN_F044",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "deferred_summary",
+      "pdf",
+      "once"
+    ],
+    "state": {
+      "message": "Envoie-moi demain matin un résumé unique de ce rapport joint, une demi-page maximum.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-045",
+    "group_id": "V6_BTN-G045",
+    "family_id": "V6_BTN_F045",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "reminder",
+      "relative_time",
+      "once"
+    ],
+    "state": {
+      "message": "Dans 30 minutes, rappelle-moi de sortir le linge de la machine.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-046",
+    "group_id": "V6_BTN-G046",
+    "family_id": "V6_BTN_F046",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "reminder",
+      "executor_exclude",
+      "once"
+    ],
+    "state": {
+      "message": "Ne confie pas ça à Muse : rappelle-moi vendredi à 18h de réserver le restaurant pour samedi.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-047",
+    "group_id": "V6_BTN-G047",
+    "family_id": "V6_BTN_F047",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "deferred_analysis",
+      "csv",
+      "once"
+    ],
+    "state": {
+      "message": "Le 2 janvier au matin, analyse ventes.csv et envoie-moi les trois tendances principales de décembre, avec les chiffres.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-048",
+    "group_id": "V6_BTN-G048",
+    "family_id": "V6_BTN_F048",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "reminder",
+      "image_input",
+      "pharmacy",
+      "once"
+    ],
+    "state": {
+      "message": "Lis cette ordonnance et rappelle-moi demain à 8h de passer à la pharmacie, en me listant ce que je dois récupérer.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-049",
+    "group_id": "V6_BTN-G049",
+    "family_id": "V6_BTN_F049",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "deferred_check",
+      "parcel",
+      "web",
+      "once"
+    ],
+    "state": {
+      "message": "Vérifie une seule fois jeudi midi le suivi public du colis XY123456FR et préviens-moi s'il est en livraison.",
+      "recent_context": "L'utilisateur attend un colis commandé la semaine dernière.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-050",
+    "group_id": "V6_BTN-G050",
+    "family_id": "V6_BTN_F050",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "reminder",
+      "executor_mention",
+      "once"
+    ],
+    "state": {
+      "message": "Avant ma réunion de 14h demain, rappelle-moi de relire les notes que Nova m'a partagées.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_BTN-051",
+    "group_id": "V6_BTN-G051",
+    "family_id": "V6_BTN_F051",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "systemd_vs_cron",
+      "concept",
+      "negative"
+    ],
+    "state": {
+      "message": "Comment fonctionne un timer systemd par rapport à cron ? Lequel rattrape les exécutions manquées si la machine était éteinte ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-052",
+    "group_id": "V6_BTN-G052",
+    "family_id": "V6_BTN_F052",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "immediate",
+      "tests",
+      "negative"
+    ],
+    "state": {
+      "message": "Lance la suite de tests maintenant, s'il te plaît, et dis-moi combien échouent.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-053",
+    "group_id": "V6_BTN-G053",
+    "family_id": "V6_BTN_F053",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "translate_invite",
+      "recurring_text",
+      "negative"
+    ],
+    "state": {
+      "message": "Traduis cette invitation en anglais pour nos collègues de Londres.",
+      "recent_context": "",
+      "reference_text": "Point mensuel équipe — tous les premiers mardis du mois à 15h, salle Jupiter ou en visio. Ordre du jour : budget, recrutements, retours clients.",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-054",
+    "group_id": "V6_BTN-G054",
+    "family_id": "V6_BTN_F054",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "cron_debug",
+      "inline",
+      "negative"
+    ],
+    "state": {
+      "message": "Pourquoi l'expression cron `0 9 * * 8` est-elle refusée ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-055",
+    "group_id": "V6_BTN-G055",
+    "family_id": "V6_BTN_F055",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "immediate",
+      "organize_files",
+      "negative"
+    ],
+    "state": {
+      "message": "Range mon dossier Téléchargements tout de suite, par type de fichier.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-056",
+    "group_id": "V6_BTN-G056",
+    "family_id": "V6_BTN_F056",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "immediate",
+      "news",
+      "web",
+      "negative"
+    ],
+    "state": {
+      "message": "Fais-moi maintenant un point rapide sur l'actualité économique du jour.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-057",
+    "group_id": "V6_BTN-G057",
+    "family_id": "V6_BTN_F057",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "rewrite_schedule",
+      "recurring_text",
+      "negative"
+    ],
+    "state": {
+      "message": "Corrige les fautes de ce planning et rends-le plus lisible.",
+      "recent_context": "",
+      "reference_text": "Planing hebdo : lundi et mercredi piscine 18h pour les enfant, mardi cours de piano a 17h30, jeudi courses, vendredi soir ciné une semaine sur deux, samedi marché le matin.",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-058",
+    "group_id": "V6_BTN-G058",
+    "family_id": "V6_BTN_F058",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "bots_concept",
+      "disable_howto",
+      "negative"
+    ],
+    "state": {
+      "message": "Comment on désactive un Bot PugPort qui se déclenche chaque matin ? Explique-moi juste les étapes, je le ferai moi-même.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-059",
+    "group_id": "V6_BTN-G059",
+    "family_id": "V6_BTN_F059",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "immediate",
+      "summary",
+      "docx",
+      "negative"
+    ],
+    "state": {
+      "message": "Résume tout de suite le compte rendu d'hier en cinq puces.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_BTN-060",
+    "group_id": "V6_BTN-G060",
+    "family_id": "V6_BTN_F060",
+    "category": "bots_once_and_negatives",
+    "language": "fr",
+    "tags": [
+      "reminder_concept",
+      "negative"
+    ],
+    "state": {
+      "message": "C'est quoi la différence entre un rappel ponctuel et une tâche récurrente dans PugPort ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  }
+]
