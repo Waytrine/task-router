@@ -102,9 +102,11 @@ class Runtime:
     inference_context: object = nullcontext
     synchronize: object = lambda: None
     _lock: object = field(default_factory=threading.Lock, repr=False)
+    _tok_lock: object = field(default_factory=threading.Lock, repr=False)
 
     def predict(self, state):
-        packed, packing = contract.pack_state(state, self.agent.tok, self.state_budget)
+        with self._tok_lock, quiet_model():
+            packed, packing = contract.pack_state(state, self.agent.tok, self.state_budget)
         with self._lock, quiet_model(), self.inference_context():
             raw = self.agent.predict(packed, self.questions)
             raw.setdefault("usage", {}).update(packing)

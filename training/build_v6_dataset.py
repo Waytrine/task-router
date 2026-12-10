@@ -168,9 +168,14 @@ def main():
                 "expected": r["expected"],
             })
 
-    # Ingest calibration first so train cannot share any family/group/message with calibration
+    train_v4_fams = {r["family_id"] for r in train_v4}
+    train_v4_groups = {r["group_id"] for r in train_v4}
+    train_v4_msgs = {norm(r["state"]["message"]) for r in train_v4}
+
+    # Ingest calibration first so train cannot share any family/group/message with calibration,
+    # and new calibration rows cannot overlap with train_v4 either.
     for b in CALIB_BATCHES:
-        ingest(b, "calibration_v6", new_calib_rows, set(), set(), set())
+        ingest(b, "calibration_v6", new_calib_rows, train_v4_fams, train_v4_groups, train_v4_msgs)
 
     new_calib_fams = calib_v4_fams | {r["family_id"] for r in new_calib_rows}
     new_calib_groups = calib_v4_groups | {r["group_id"] for r in new_calib_rows}
@@ -182,6 +187,31 @@ def main():
     # Combine with v4 splits (preserving v4's 10-head rows untouched)
     train_v6 = train_v4 + new_train_rows
     calib_v6 = calib_v4 + new_calib_rows
+
+    # Enforce zero overlap across full merged train_v6 + calib_v6 against all eval splits
+    # and enforce zero train_v6 <-> calib_v6 family/group/message overlap.
+    eval_v6_rows = read_jsonl(DATA / "eval_v6_slices.jsonl")
+    eval_v6_fams = {r["family_id"] for r in eval_v6_rows}
+    eval_v6_groups = {r["group_id"] for r in eval_v6_rows}
+    eval_v6_msgs = {norm(r["state"]["message"]) for r in eval_v6_rows}
+    eval_v6_grams = [(r["id"], char_ngrams(norm(r["state"]["message"]))) for r in eval_v6_rows]
+    for label, subset in [("train_v6", train_v6), ("calibration_v6", calib_v6)]:
+        for r in subset:
+            m = norm(r["state"]["message"])
+            if r["family_id"] in eval_fams or r["group_id"] in eval_groups or m in eval_msgs:
+                raise ValueError(f"Merged {label} overlaps held-out eval at {r['id']}")
+            if r["family_id"] in eval_v6_fams or r["group_id"] in eval_v6_groups or m in eval_v6_msgs:
+                raise ValueError(f"Merged {label} overlaps eval_v6_slices at {r['id']}")
+            g = char_ngrams(m)
+            for eid, eg in eval_v6_grams:
+                if jaccard(g, eg) >= args.max_ngram_jaccard:
+                    raise ValueError(f"Merged {label}/{r['id']} exceeds Jaccard threshold vs eval_v6_slices/{eid}")
+    train_all_fams = {r["family_id"] for r in train_v6}
+    train_all_groups = {r["group_id"] for r in train_v6}
+    train_all_msgs = {norm(r["state"]["message"]) for r in train_v6}
+    for r in calib_v6:
+        if r["family_id"] in train_all_fams or r["group_id"] in train_all_groups or norm(r["state"]["message"]) in train_all_msgs:
+            raise ValueError(f"Merged calibration_v6/{r['id']} overlaps merged train_v6")
 
     out_dir = args.out_data
     out_dir.mkdir(parents=True, exist_ok=True)

@@ -172,7 +172,7 @@ def main():
     times = [p["predict_ms"] for p in predictions if not p["error"]]
     report.update(
         data_sha256=hashlib.sha256(Path(args.data).read_bytes()).hexdigest(),
-        model_dir=str(checkpoint),
+        model_dir=checkpoint.name,
         device=active_device,
         load_seconds=round(load_seconds, 3),
         failures=sum(bool(p["error"]) for p in predictions),

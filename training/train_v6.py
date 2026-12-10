@@ -252,6 +252,8 @@ def main():
     saved_cfg["temperature"] = fitted["temperature"]
     if fitted.get("temperature_by_options"):
         saved_cfg["temperature_by_options"] = fitted["temperature_by_options"]
+    else:
+        saved_cfg.pop("temperature_by_options", None)
     saved_cfg["fine_tuned"] = True
     saved_cfg["training"] = {
         "updates": total_updates,

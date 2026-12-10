@@ -11,7 +11,7 @@ Task Router is a 322M-parameter multi-head classifier that answers ten routing q
 - **Built with:** the [Laya framework](https://github.com/NandhaKishorM/laya) (commit `b9fe351ce81e2d974bca2bf219c1e4030c0a05ea`), fine-tuned from [`convaiinnovations/laya-multilingual`](https://huggingface.co/convaiinnovations/laya-multilingual) (revision `1720e3e3357cfe1e281542e223f8273b0890ca34`), whose encoder is [`jhu-clsp/mmBERT-base`](https://huggingface.co/jhu-clsp/mmBERT-base).
 - **Languages:** v1-v5: Chinese and English; v6: Chinese, English, French, and ZH/EN/FR code-switching.
 - **Developer:** Waytrine.
-- **Weights:** v4 on Hugging Face, [`Waytrine/task-router`](https://huggingface.co/Waytrine/task-router) (Apache-2.0). v5 is not published because its training data includes private real requests. v6 (`pugport-laya-v6`, `model.safetensors` SHA-256 `a8d2094d9ea54f1a124c65f741826782d2eb97570a0c69d71c84476e709204d0`) is trained strictly on synthetic data in [`data/`](data/) and is evaluated across the 4-slice multilingual benchmark and synthetic regression sets; offline scoring on the private 30-item sealed real-traffic holdout is pending before live rollout.
+- **Weights:** v4 on Hugging Face, [`Waytrine/task-router`](https://huggingface.co/Waytrine/task-router) (Apache-2.0). v5 is not published because its training data includes private real requests. v6 (`pugport-laya-v6`, `model.safetensors` SHA-256 `a8d2094d9ea54f1a124c65f741826782d2eb97570a0c69d71c84476e709204d0`) is trained strictly on synthetic data in [`data/`](data/) (unlike v5's 75 private real rows) and is evaluated across the 4-slice multilingual synthetic benchmark and synthetic regression sets; offline scoring on the private 30-item sealed real-traffic holdout is pending and v6 is not yet proven above v5 (`91.0%`) on real traffic.
 
 ## Intended use
 
@@ -80,7 +80,7 @@ Optional v6 advisory heads (queried via [`data/questions_v6.json`](data/question
 | Hardware | v1-v4: Google Colab GPU. v5 & v6: NVIDIA L4 (`bfloat16`; v6 1,039.1 s / ~17.3 min, seed `20261026`). |
 
 - v4 has post-hoc temperature scaling fitted on a separate 60-row calibration split (T = 3.51; expected calibration error 0.040 to 0.015, measured on that same split, so it is not an independent estimate).
-- v6 has post-hoc temperature scaling fitted on the 150-row family-disjoint `data/calibration_v6.jsonl` split (1,680 items; T = 3.141; calibration ECE reduced from `0.0736` to `0.0249`, NLL `0.5774` to `0.2464`, Brier `0.1487` to `0.1241`, accuracy unchanged at `92.14%`; measured on the calibration split).
+- v6 has post-hoc temperature scaling fitted on the 150-row family-disjoint `data/calibration_v6.jsonl` split (1,680 items; T = 3.141; in-sample calibration ECE reduced from `0.0736` to `0.0249`, NLL `0.5774` to `0.2464`, Brier `0.1487` to `0.1241`, accuracy unchanged at `92.14%`; measured on that same calibration split, so it is not an independent held-out calibration estimate).
 
 The notebook and scripts in [`training/`](training/) reproduce both v1-v4 rounds and v6 (`training/train_v6.py`, `training/evaluate_slices.py`).
 
