@@ -21,6 +21,11 @@ All numbers below come directly from the checked-in reports under [`eval/v6/`](e
     "parameters": 321908998,
     "laya_commit": "b9fe351ce81e2d974bca2bf219c1e4030c0a05ea",
     "model_safetensors_sha256": "a8d2094d9ea54f1a124c65f741826782d2eb97570a0c69d71c84476e709204d0",
+    "huggingface_repo": "Waytrine/task-router",
+    "huggingface_v6_revision": "a9814b527b7bd9f0f1fd082f9be36f7ba5fef3da",
+    "huggingface_v6_tag": "v6",
+    "huggingface_v4_tag": "v4",
+    "huggingface_onnx_subdir": "onnx-fp32",
     "languages": ["zh", "en", "fr", "zh/en/fr code-switching"],
     "core_heads": 10,
     "optional_advisory_heads": ["orchestration", "schedule_intent"]

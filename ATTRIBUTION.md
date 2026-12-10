@@ -28,7 +28,7 @@ Task Router is an independent project. It is fine-tuned with the Laya framework 
 
 ## Not included
 
-- No model weights in this repository. Task Router v4 weights are published on [Hugging Face](https://huggingface.co/Waytrine/task-router) under Apache-2.0, with this attribution in the model card. The base model and encoder are not redistributed.
+- No model weights in this repository. Task Router v4 (`revision="v4"`) and v6 (`main` / `revision="v6"`, PyTorch + `onnx-fp32/`) weights are published on [Hugging Face](https://huggingface.co/Waytrine/task-router) under Apache-2.0, with this attribution in the model card. The base model and encoder are not redistributed.
 - No real user requests or other private data.
 
 When redistributing the weights, keep the Apache-2.0 license and this attribution, and mark any changes.
