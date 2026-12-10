@@ -53,7 +53,7 @@ python training/evaluate.py compare eval/synthetic/v3_test_report.json \
   eval/synthetic/v4_test_report.json --out runs/v3-vs-v4.md   # per-head table from the published reports
 ```
 
-The service tests run the real ASGI app against a fake model, so they cover the queue, limits, error codes and log privacy without weights. Anything that runs the model needs a checkpoint. **Task Router v4 is on [Hugging Face](https://huggingface.co/Waytrine/task-router)** (v5 is not published: it was trained with private real requests):
+The service tests run the real ASGI app against a fake model, so they cover the queue, limits, error codes and log privacy without weights. Anything that runs the model needs a checkpoint. **Task Router v6 (PyTorch/safetensors + verified 100%-parity `onnx-fp32/`) is on [Hugging Face](https://huggingface.co/Waytrine/task-router)** (`main` / tag `v6`, revision `a9814b527b7bd9f0f1fd082f9be36f7ba5fef3da`; tag `v4` preserves the earlier v4 checkpoint at `1cb2b9a7cd56111ab9f8755454ab9c567fb867da`; v5 is not published because it was trained with private real requests):
 
 | To do this | You need |
 |---|---|
@@ -115,6 +115,6 @@ How the splits, baselines and sealed set were built: [`eval/README.md`](eval/REA
 
 ## Attribution and license
 
-Built on the [Laya framework](https://github.com/NandhaKishorM/laya) by Convai Innovations (Apache-2.0), the base model [`convaiinnovations/laya-multilingual`](https://huggingface.co/convaiinnovations/laya-multilingual) and the [`jhu-clsp/mmBERT-base`](https://huggingface.co/jhu-clsp/mmBERT-base) encoder. Task Router is an independent project, not a fork of Laya. The v4 weights are published on [Hugging Face](https://huggingface.co/Waytrine/task-router) under Apache-2.0, as a derivative of the Apache-2.0 base model; see [`ATTRIBUTION.md`](ATTRIBUTION.md).
+Built on the [Laya framework](https://github.com/NandhaKishorM/laya) by Convai Innovations (Apache-2.0), the base model [`convaiinnovations/laya-multilingual`](https://huggingface.co/convaiinnovations/laya-multilingual) and the [`jhu-clsp/mmBERT-base`](https://huggingface.co/jhu-clsp/mmBERT-base) encoder. Task Router is an independent project, not a fork of Laya. The v4 (`revision="v4"`) and v6 (`main` / `revision="v6"`, including `onnx-fp32/`) weights are published on [Hugging Face](https://huggingface.co/Waytrine/task-router) under Apache-2.0, as derivatives of the Apache-2.0 base model; see [`ATTRIBUTION.md`](ATTRIBUTION.md).
 
 The code in this repository is licensed under the [MIT License](LICENSE); the weights on Hugging Face under Apache-2.0.
