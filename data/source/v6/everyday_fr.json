@@ -1,0 +1,2019 @@
+[
+  {
+    "id": "V6_EFR-001",
+    "group_id": "V6_EFR-G001",
+    "family_id": "V6_EFR_F001",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "conversation",
+      "droit_travail",
+      "explication"
+    ],
+    "state": {
+      "message": "C'est quoi, en gros, la différence entre un CDD et un CDI ? Je mélange toujours.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-002",
+    "group_id": "V6_EFR-G002",
+    "family_id": "V6_EFR_F002",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "conversation",
+      "résumé",
+      "texte_collé",
+      "reference_mentions_executor"
+    ],
+    "state": {
+      "message": "Tu peux me résumer ce passage en trois phrases maximum ? C'est pour la newsletter du quartier.",
+      "recent_context": "",
+      "reference_text": "Depuis le 1er janvier, le tri des biodéchets est généralisé. Dans notre résidence, Nova, notre gardienne, a installé deux composteurs collectifs près du local à vélos. Les épluchures, le marc de café et les coquilles d'œufs y sont acceptés, mais pas la viande ni le poisson. Un atelier d'initiation aura lieu un samedi par mois dans la cour, et le compost mûr sera redistribué gratuitement aux habitants qui jardinent sur leur balcon.",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-003",
+    "group_id": "V6_EFR-G003",
+    "family_id": "V6_EFR_F003",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "conversation",
+      "science",
+      "vulgarisation"
+    ],
+    "state": {
+      "message": "Pourquoi le pain rassis devient dur alors que les biscuits, eux, ramollissent ? Explique-moi ça comme à mon fils de 8 ans.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-004",
+    "group_id": "V6_EFR-G004",
+    "family_id": "V6_EFR_F004",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "conversation",
+      "santé",
+      "sommeil",
+      "conseils"
+    ],
+    "state": {
+      "message": "Je me réveille tous les jours vers 4h du mat' et impossible de me rendormir. Je bosse en open space, je bois deux cafés le matin et je regarde des séries au lit. T'aurais des pistes concrètes à tester pendant deux semaines ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-005",
+    "group_id": "V6_EFR-G005",
+    "family_id": "V6_EFR_F005",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "conversation",
+      "suivi_contexte",
+      "animaux"
+    ],
+    "state": {
+      "message": "Du coup, je commence par quoi la première semaine ?",
+      "recent_context": "Utilisateur : On récupère un chiot berger australien samedi, il a 10 semaines. Assistant : Félicitations ! C'est une race très énergique qui a besoin de stimulation mentale et d'une socialisation précoce.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-006",
+    "group_id": "V6_EFR-G006",
+    "family_id": "V6_EFR_F006",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "conversation",
+      "cuisine",
+      "conversion"
+    ],
+    "state": {
+      "message": "Une « cup » de farine dans une recette américaine, ça fait combien de grammes ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-007",
+    "group_id": "V6_EFR-G007",
+    "family_id": "V6_EFR_F007",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "writing",
+      "lettre_de_motivation",
+      "emploi"
+    ],
+    "state": {
+      "message": "Peux-tu m'écrire une lettre de motivation pour un poste d'assistante comptable dans un cabinet à Nantes ? J'ai un BTS CG, deux ans d'alternance chez un expert-comptable et je maîtrise Sage. Ton sobre, pas trop « je suis passionnée par les chiffres » svp.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-008",
+    "group_id": "V6_EFR-G008",
+    "family_id": "V6_EFR_F008",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "writing",
+      "administratif",
+      "mairie",
+      "email"
+    ],
+    "state": {
+      "message": "Rédige-moi un mail poli à la mairie de ma commune de naissance pour demander une copie intégrale de mon acte de naissance, à envoyer par courrier.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-009",
+    "group_id": "V6_EFR-G009",
+    "family_id": "V6_EFR_F009",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "writing",
+      "message_pro",
+      "court"
+    ],
+    "state": {
+      "message": "Un petit message Teams pour dire à l'équipe que le point de jeudi 10h est décalé à vendredi 14h, sans que ça fasse trop sec.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-010",
+    "group_id": "V6_EFR-G010",
+    "family_id": "V6_EFR_F010",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "writing",
+      "compte_rendu",
+      "executor_mention_only"
+    ],
+    "state": {
+      "message": "Alex m'a rappelé que le compte rendu doit tenir sur une page. Voilà mes notes en vrac de la réunion de ce matin, tu me le mets au propre ?",
+      "recent_context": "",
+      "reference_text": "- budget salon pro : 12k validé\n- stand : prestataire à relancer (devis en retard)\n- goodies : on abandonne les tote bags\n- qui part ? 3 commerciaux + 1 technique\n- prochaine réunion : le 18",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-011",
+    "group_id": "V6_EFR-G011",
+    "family_id": "V6_EFR_F011",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "writing",
+      "résiliation",
+      "lettre"
+    ],
+    "state": {
+      "message": "Lettre de résiliation de mon abonnement à la salle de sport pour cause de déménagement, avec la mention recommandé avec AR.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-012",
+    "group_id": "V6_EFR-G012",
+    "family_id": "V6_EFR_F012",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "writing",
+      "discours",
+      "mariage"
+    ],
+    "state": {
+      "message": "Je suis témoin au mariage de mon meilleur pote samedi. J'aimerais un discours de 3 minutes environ, drôle mais touchant. Quelques anecdotes : on s'est rencontrés en colo à 12 ans, il a raté son permis trois fois, et il a demandé sa copine en mariage au sommet du Puy de Dôme sous la pluie.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-013",
+    "group_id": "V6_EFR-G013",
+    "family_id": "V6_EFR_F013",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "writing",
+      "document_long",
+      "relecture_indépendante",
+      "swarm"
+    ],
+    "state": {
+      "message": "On doit produire un livret d'accueil complet pour les nouveaux salariés (une quinzaine de pages) : présentation de la boîte, organigramme simplifié, règles de télétravail, mutuelle, tickets resto, outils internes, FAQ. Rédige l'ensemble, puis fais faire une relecture indépendante pour vérifier la cohérence et le ton avant de me le rendre.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-014",
+    "group_id": "V6_EFR-G014",
+    "family_id": "V6_EFR_F014",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "research",
+      "sncf",
+      "tarifs"
+    ],
+    "state": {
+      "message": "Combien coûte un TGV Paris–Lyon vendredi prochain en fin d'après-midi, en seconde ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-015",
+    "group_id": "V6_EFR-G015",
+    "family_id": "V6_EFR_F015",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "research",
+      "actualités",
+      "transports"
+    ],
+    "state": {
+      "message": "Il y a une grève RATP prévue cette semaine ? Je dois aller à Roissy jeudi.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-016",
+    "group_id": "V6_EFR-G016",
+    "family_id": "V6_EFR_F016",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "research",
+      "comparatif",
+      "électroménager",
+      "swarm"
+    ],
+    "state": {
+      "message": "Notre lave-linge vient de rendre l'âme. Budget max 550 €, 8 kg, silencieux, classe énergie A si possible, livraison rapide en Île-de-France. Compare-moi au moins quatre modèles actuels avec prix, avis fiables et fiabilité réelle (pas juste les étoiles Amazon), puis donne-moi ta reco.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-017",
+    "group_id": "V6_EFR-G017",
+    "family_id": "V6_EFR_F017",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "research",
+      "météo"
+    ],
+    "state": {
+      "message": "Quel temps il va faire à Brest ce week-end ? On hésite à faire le GR34.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-018",
+    "group_id": "V6_EFR-G018",
+    "family_id": "V6_EFR_F018",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "research",
+      "démarches",
+      "passeport"
+    ],
+    "state": {
+      "message": "Mon passeport expire en mars et on part au Canada en avril. Quels sont les délais actuels pour obtenir un rendez-vous et le titre à Lyon, et quels papiers faut-il préparer ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-019",
+    "group_id": "V6_EFR-G019",
+    "family_id": "V6_EFR_F019",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "research",
+      "mutuelle",
+      "comparatif",
+      "executor_assign",
+      "swarm"
+    ],
+    "state": {
+      "message": "Nova, tu prends ce dossier : mes parents (68 et 71 ans) veulent changer de mutuelle. Compare au moins quatre offres seniors du moment — garanties optique, dentaire, hospitalisation, tarifs pour le Var — et vérifie les chiffres sur les sites officiels avant de me faire un tableau récapitulatif.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-020",
+    "group_id": "V6_EFR-G020",
+    "family_id": "V6_EFR_F020",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "research",
+      "veille_prix",
+      "recurring"
+    ],
+    "state": {
+      "message": "Tous les lundis matin, fais-moi un petit point sur le prix moyen du fioul domestique en Bourgogne, histoire que je commande au bon moment.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_EFR-021",
+    "group_id": "V6_EFR-G021",
+    "family_id": "V6_EFR_F021",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "research",
+      "étude_approfondie",
+      "fact_check",
+      "swarm"
+    ],
+    "state": {
+      "message": "Je dois présenter à mon CODIR un dossier sur la semaine de quatre jours. J'ai besoin d'une synthèse sérieuse : expérimentations en France et à l'étranger, effets mesurés sur la productivité et l'absentéisme, limites méthodologiques. Chaque chiffre doit être recoupé avec la source d'origine, je ne veux pas me faire piéger par un article de blog.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-022",
+    "group_id": "V6_EFR-G022",
+    "family_id": "V6_EFR_F022",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "document_read",
+      "bail",
+      "logement"
+    ],
+    "state": {
+      "message": "Voici mon bail. Est-ce que je peux partir avec seulement un mois de préavis ? L'appart est à Rennes, je ne sais pas si c'est en zone tendue.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-023",
+    "group_id": "V6_EFR-G023",
+    "family_id": "V6_EFR_F023",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "document_read",
+      "relevé_bancaire",
+      "catégorisation"
+    ],
+    "state": {
+      "message": "Je t'envoie mon relevé de novembre. Classe-moi les dépenses par catégorie (courses, transport, loisirs, abonnements…) et dis-moi où je pourrais économiser.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-024",
+    "group_id": "V6_EFR-G024",
+    "family_id": "V6_EFR_F024",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "document_read",
+      "facture_edf",
+      "comparaison"
+    ],
+    "state": {
+      "message": "Ma facture EDF a pris 40 € par rapport à l'an dernier à la même période. Je t'ai mis les deux, tu peux m'expliquer d'où vient la différence (consommation, abonnement, taxes) ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-025",
+    "group_id": "V6_EFR-G025",
+    "family_id": "V6_EFR_F025",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "document_read",
+      "tableur",
+      "budget",
+      "graphique"
+    ],
+    "state": {
+      "message": "Dans budget.xlsx, calcule la moyenne mensuelle de chaque poste sur l'année et fais-moi un graphique en barres pour voir ce qui pèse le plus.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-026",
+    "group_id": "V6_EFR-G026",
+    "family_id": "V6_EFR_F026",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "document_read",
+      "csv",
+      "ventes"
+    ],
+    "state": {
+      "message": "Top 5 des produits les plus vendus en octobre d'après ce fichier ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-027",
+    "group_id": "V6_EFR-G027",
+    "family_id": "V6_EFR_F027",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "document_read",
+      "contrat_travail",
+      "clauses"
+    ],
+    "state": {
+      "message": "On me propose ce contrat, je signe lundi. Tu peux me relever les clauses qui méritent attention : non-concurrence, période d'essai, mobilité, forfait jours ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-028",
+    "group_id": "V6_EFR-G028",
+    "family_id": "V6_EFR_F028",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "data_analysis",
+      "calcul",
+      "texte_collé"
+    ],
+    "state": {
+      "message": "Loyer 780, courses 340, essence 120, Navigo 86,40, resto 95, Netflix 13,49, cadeau Lucie 45. Ça me fait combien au total, et quelle part pour le loyer ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-029",
+    "group_id": "V6_EFR-G029",
+    "family_id": "V6_EFR_F029",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "translation",
+      "fr_en",
+      "email"
+    ],
+    "state": {
+      "message": "Traduis en anglais pro, s'il te plaît :",
+      "recent_context": "",
+      "reference_text": "Bonjour Mme Carter, je me permets de revenir vers vous concernant notre échange de la semaine dernière. Vous trouverez ci-joint le devis révisé, qui intègre la remise de 8 % évoquée. Je reste à votre disposition pour en discuter de vive voix. Bien cordialement.",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-030",
+    "group_id": "V6_EFR-G030",
+    "family_id": "V6_EFR_F030",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "translation",
+      "en_fr",
+      "notice",
+      "document_read"
+    ],
+    "state": {
+      "message": "La notice de mon robot pâtissier est uniquement en anglais. Traduis-moi les sections installation, sécurité et entretien en français.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-031",
+    "group_id": "V6_EFR-G031",
+    "family_id": "V6_EFR_F031",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "translation",
+      "fr_zh",
+      "restauration"
+    ],
+    "state": {
+      "message": "On accueille un groupe de touristes chinois au restaurant ce soir, tu me traduis le menu en chinois simplifié ? « Velouté de potimarron, Confit de canard et pommes sarladaises, Tarte Tatin et crème fraîche. »",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-032",
+    "group_id": "V6_EFR-G032",
+    "family_id": "V6_EFR_F032",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "translation",
+      "fr_es",
+      "voisinage"
+    ],
+    "state": {
+      "message": "Mes nouveaux voisins sont espagnols. Comment je leur dis en espagnol, gentiment, qu'on organise une fête samedi soir et qu'ils sont les bienvenus, mais qu'il risque d'y avoir un peu de bruit jusqu'à minuit ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-033",
+    "group_id": "V6_EFR-G033",
+    "family_id": "V6_EFR_F033",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "translation",
+      "sous-titres",
+      "fichier_srt"
+    ],
+    "state": {
+      "message": "Voici les sous-titres de mon court-métrage. Traduis-les en anglais en gardant exactement les mêmes timecodes, et rends-moi un fichier .srt propre.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-034",
+    "group_id": "V6_EFR-G034",
+    "family_id": "V6_EFR_F034",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "media",
+      "image_create",
+      "affiche",
+      "executor_assign"
+    ],
+    "state": {
+      "message": "Demande à Muse de me créer l'affiche du vide-grenier de dimanche : place de l'église, 8h–17h, buvette et crêpes, style joyeux et coloré, format A4.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "image_create",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-035",
+    "group_id": "V6_EFR-G035",
+    "family_id": "V6_EFR_F035",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "media",
+      "image_edit",
+      "retouche_photo"
+    ],
+    "state": {
+      "message": "Sur cette photo de plage, tu peux effacer le monsieur en maillot rouge à l'arrière-plan et rendre le ciel un peu plus bleu ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "image_edit",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-036",
+    "group_id": "V6_EFR-G036",
+    "family_id": "V6_EFR_F036",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "media",
+      "transcription",
+      "audio"
+    ],
+    "state": {
+      "message": "J'ai enregistré la réunion de copro sur mon téléphone. Transcris-la et sors-moi les décisions votées à la fin.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-037",
+    "group_id": "V6_EFR-G037",
+    "family_id": "V6_EFR_F037",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "media",
+      "synthèse_vocale",
+      "enfants"
+    ],
+    "state": {
+      "message": "Lis cette petite histoire à voix haute avec une voix douce, je voudrais un fichier audio pour endormir ma fille.",
+      "recent_context": "",
+      "reference_text": "Il était une fois un petit hérisson nommé Pic qui avait peur du noir. Chaque soir, la lune descendait un peu plus bas dans le ciel pour lui tenir compagnie…",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "speech",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-038",
+    "group_id": "V6_EFR-G038",
+    "family_id": "V6_EFR_F038",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "media",
+      "musique",
+      "ambiance"
+    ],
+    "state": {
+      "message": "Il me faut une musique d'ambiance calme, sans paroles, d'environ 10 minutes pour ma vidéo de yoga du matin. Plutôt piano et sons de nature.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "music",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-039",
+    "group_id": "V6_EFR-G039",
+    "family_id": "V6_EFR_F039",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "media",
+      "montage_vidéo",
+      "executor_exclude"
+    ],
+    "state": {
+      "message": "Monte-moi un petit film de 2 minutes avec ces rushes des vacances en Corse, transitions douces, musique libre de droits. Par contre pas Orion cette fois, le dernier montage était raté.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "video",
+      "document_read": "no",
+      "media_output": "video_render",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-040",
+    "group_id": "V6_EFR-G040",
+    "family_id": "V6_EFR_F040",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "media",
+      "prompt_only",
+      "pas_de_génération"
+    ],
+    "state": {
+      "message": "Écris-moi juste un prompt en anglais pour un générateur d'images : un café parisien sous la neige, ambiance années 50, lumière chaude. Je le lancerai moi-même.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-041",
+    "group_id": "V6_EFR-G041",
+    "family_id": "V6_EFR_F041",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "writing",
+      "script_vidéo",
+      "youtube"
+    ],
+    "state": {
+      "message": "Écris le script d'une vidéo YouTube de 5 minutes : « 5 erreurs à éviter quand on rénove une salle de bain ». Ton détendu, avec une intro accrocheuse et un appel à s'abonner à la fin.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-042",
+    "group_id": "V6_EFR-G042",
+    "family_id": "V6_EFR_F042",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "conversation",
+      "vision",
+      "jardinage"
+    ],
+    "state": {
+      "message": "Les feuilles de mon monstera jaunissent avec des taches brunes, regarde la photo. C'est grave docteur ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-043",
+    "group_id": "V6_EFR-G043",
+    "family_id": "V6_EFR_F043",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "automation",
+      "browser",
+      "espace_client",
+      "ameli"
+    ],
+    "state": {
+      "message": "Connecte-toi à mon compte Ameli et télécharge-moi l'attestation de droits, la crèche me la réclame.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-044",
+    "group_id": "V6_EFR-G044",
+    "family_id": "V6_EFR_F044",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "automation",
+      "browser",
+      "prise_rdv"
+    ],
+    "state": {
+      "message": "Prends-moi un rendez-vous chez un dentiste près de chez moi sur Doctolib, mardi ou mercredi après 18h, en évitant les dépassements d'honoraires.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-045",
+    "group_id": "V6_EFR-G045",
+    "family_id": "V6_EFR_F045",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "automation",
+      "browser",
+      "formulaire_en_ligne",
+      "déménagement"
+    ],
+    "state": {
+      "message": "On a déménagé le 1er décembre. Remplis le formulaire de déclaration de changement de coordonnées sur service-public pour qu'il parte à la CAF, aux impôts et à la caisse de retraite. La nouvelle adresse est dans mes notes d'hier.",
+      "recent_context": "Utilisateur (hier) : Note la nouvelle adresse : 14 rue des Tilleuls, 31000 Toulouse.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-046",
+    "group_id": "V6_EFR-G046",
+    "family_id": "V6_EFR_F046",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "conversation",
+      "explication_site",
+      "pas_de_browser"
+    ],
+    "state": {
+      "message": "Comment on fait, en général, pour signaler un changement d'adresse sur le site des impôts ? Je le ferai moi-même ce soir.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-047",
+    "group_id": "V6_EFR-G047",
+    "family_id": "V6_EFR_F047",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "automation",
+      "rangement",
+      "téléchargements"
+    ],
+    "state": {
+      "message": "Mon dossier Téléchargements est un vrai bazar. Range tout par type dans des sous-dossiers (PDF, Images, Vidéos, Installateurs, Divers) et ne supprime rien.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-048",
+    "group_id": "V6_EFR-G048",
+    "family_id": "V6_EFR_F048",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "automation",
+      "renommage",
+      "script"
+    ],
+    "state": {
+      "message": "Dans le dossier photos_mariage, renomme les 600 photos au format AAAA-MM-JJ_HHMMSS d'après la date EXIF. Écris un petit script, lance-le d'abord en mode simulation pour que je vérifie, puis pour de vrai.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-049",
+    "group_id": "V6_EFR-G049",
+    "family_id": "V6_EFR_F049",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "automation",
+      "archivage",
+      "recurring"
+    ],
+    "state": {
+      "message": "Chaque vendredi soir, déplace les factures de la semaine du dossier Factures vers Archives/AAAA-MM, en créant le sous-dossier du mois s'il n'existe pas.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_EFR-050",
+    "group_id": "V6_EFR-G050",
+    "family_id": "V6_EFR_F050",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "automation",
+      "rappel",
+      "once"
+    ],
+    "state": {
+      "message": "Rappelle-moi demain à 9h d'appeler la banque pour le prêt travaux.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_EFR-051",
+    "group_id": "V6_EFR-G051",
+    "family_id": "V6_EFR_F051",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "coding",
+      "bugfix",
+      "tests",
+      "executor_reassign"
+    ],
+    "state": {
+      "message": "Finalement, laisse tomber pour Alex et file ça à Muse : il faut corriger l'arrondi de la TVA dans src/panier.ts et relancer les tests jusqu'à ce que tout passe.",
+      "recent_context": "Utilisateur (ce matin) : Alex, tu peux regarder pourquoi le total TTC du panier est faux d'un centime sur certaines commandes ?",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-052",
+    "group_id": "V6_EFR-G052",
+    "family_id": "V6_EFR_F052",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "coding",
+      "explication",
+      "regex"
+    ],
+    "state": {
+      "message": "Elle fait quoi exactement, cette regex ? ^(?:0|\\+33)[1-9](?:[ .-]?\\d{2}){4}$",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-053",
+    "group_id": "V6_EFR-G053",
+    "family_id": "V6_EFR_F053",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "coding",
+      "audit",
+      "multi_modules",
+      "swarm"
+    ],
+    "state": {
+      "message": "Avant la mise en prod, fais un audit complet du dépôt : modules paiement, authentification et export comptable. Je veux les failles de sécurité, le code mort, les dépendances obsolètes et la couverture de tests (lance la suite pour avoir les vrais chiffres). Ne modifie rien, rapport seulement.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-054",
+    "group_id": "V6_EFR-G054",
+    "family_id": "V6_EFR_F054",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "unclear",
+      "référence_vague"
+    ],
+    "state": {
+      "message": "Tu peux t'occuper du truc de la dernière fois ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "unclear",
+      "input_modality": "text",
+      "document_read": "unclear",
+      "media_output": "unclear",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "unclear",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-055",
+    "group_id": "V6_EFR-G055",
+    "family_id": "V6_EFR_F055",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "unclear",
+      "consigne_minimale"
+    ],
+    "state": {
+      "message": "Fais-moi le dossier, c'est pour lundi.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "unclear",
+      "input_modality": "text",
+      "document_read": "unclear",
+      "media_output": "unclear",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "unclear",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-056",
+    "group_id": "V6_EFR-G056",
+    "family_id": "V6_EFR_F056",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "unclear",
+      "sans_contexte"
+    ],
+    "state": {
+      "message": "Bof, il faut refaire ça en mieux.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "unclear",
+      "input_modality": "text",
+      "document_read": "unclear",
+      "media_output": "unclear",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "unclear",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-057",
+    "group_id": "V6_EFR-G057",
+    "family_id": "V6_EFR_F057",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "mixed",
+      "résumé",
+      "traduction",
+      "image_create"
+    ],
+    "state": {
+      "message": "À partir du compte rendu de l'AG de l'asso, fais-moi trois choses : un résumé d'une demi-page, sa traduction en anglais pour nos partenaires allemands, et une illustration sympa pour la page d'accueil du site.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "image_create",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-058",
+    "group_id": "V6_EFR-G058",
+    "family_id": "V6_EFR_F058",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "mixed",
+      "organisation_événement",
+      "budget",
+      "swarm",
+      "executor_exclude"
+    ],
+    "state": {
+      "message": "J'organise les 40 ans de ma femme en mars à Bordeaux : une soixantaine d'invités, budget 3 500 € tout compris. Trouve-moi trois ou quatre salles disponibles avec traiteur, fais un budget détaillé, et rédige le texte de l'invitation surprise. Ne mets pas Nova dessus, elle connaît ma femme et risque de vendre la mèche.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Orion",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-059",
+    "group_id": "V6_EFR-G059",
+    "family_id": "V6_EFR_F059",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "mixed",
+      "tableur",
+      "email_perso"
+    ],
+    "state": {
+      "message": "Regarde notre budget.xlsx, identifie les trois postes qui ont le plus dérapé depuis septembre, puis écris un mail à mon conjoint pour lui proposer un plan d'économies sans que ça sonne comme un reproche.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EFR-060",
+    "group_id": "V6_EFR-G060",
+    "family_id": "V6_EFR_F060",
+    "category": "everyday_fr",
+    "language": "fr",
+    "tags": [
+      "media",
+      "image_create",
+      "executor_unclear"
+    ],
+    "state": {
+      "message": "Bon, passe l'affiche à l'autre, celui qui fait les visuels d'habitude.",
+      "recent_context": "Utilisateur : Nova a commencé l'affiche du concert de jazz du 20 mais elle n'est plus dispo cette semaine.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Alex",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "image_create",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "unclear",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  }
+]

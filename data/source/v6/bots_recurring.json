@@ -1,0 +1,1995 @@
+[
+  {
+    "id": "V6_BTR-001",
+    "group_id": "V6_BTR-G001",
+    "family_id": "V6_BTR_F001",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "morning_brief",
+      "news",
+      "weather",
+      "chat_digest"
+    ],
+    "state": {
+      "message": "每个工作日早上8点给我发一份简报：本地天气、科技新闻前五条，再加上昨天团队群聊的要点摘要。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-002",
+    "group_id": "V6_BTR-G002",
+    "family_id": "V6_BTR_F002",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "file_organizer",
+      "downloads",
+      "duplicates"
+    ],
+    "state": {
+      "message": "每周日晚上十点帮我整理一下下载文件夹：按文件类型分到子文件夹里，内容完全重复的那份移到废纸篓。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-003",
+    "group_id": "V6_BTR-G003",
+    "family_id": "V6_BTR_F003",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "price_monitor",
+      "alert_on_change"
+    ],
+    "state": {
+      "message": "帮我盯着那款降噪耳机的价格，每小时查一次，跌破1299元再通知我，没变化别打扰我。",
+      "recent_context": "用户刚才提到想买某品牌的头戴式降噪耳机。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-004",
+    "group_id": "V6_BTR-G004",
+    "family_id": "V6_BTR_F004",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "group_qa_bot",
+      "always_on",
+      "faq"
+    ],
+    "state": {
+      "message": "在我们产品交流群里挂一个常驻机器人，有人@它的时候就按附件里的FAQ回答，FAQ里没有的就说会转给人工。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-005",
+    "group_id": "V6_BTR-G005",
+    "family_id": "V6_BTR_F005",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "nightly_tests",
+      "ci"
+    ],
+    "state": {
+      "message": "每天凌晨两点在这个仓库里跑一遍 npm test，有失败就把报错整理成摘要，第二天早上九点前发给我。",
+      "recent_context": "当前工作区是一个 TypeScript 项目，入口在 src/router.ts。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-006",
+    "group_id": "V6_BTR-G006",
+    "family_id": "V6_BTR_F006",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "flashcards",
+      "language_practice",
+      "japanese"
+    ],
+    "state": {
+      "message": "每天晚上九点用闪卡考我10个N2日语单词，答错的第二天再出一次。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-007",
+    "group_id": "V6_BTR-G007",
+    "family_id": "V6_BTR_F007",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "budget_recap",
+      "spreadsheet",
+      "weekly"
+    ],
+    "state": {
+      "message": "每周一早上读一下这个家庭预算表，告诉我上周哪几项超支了，超了多少。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-008",
+    "group_id": "V6_BTR-G008",
+    "family_id": "V6_BTR_F008",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "inbox_triage",
+      "draft_only"
+    ],
+    "state": {
+      "message": "每天早上帮我把收件箱里的客户来信分一下类，重要的先起草好回复放草稿箱，千万别直接发出去。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-009",
+    "group_id": "V6_BTR-G009",
+    "family_id": "V6_BTR_F009",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "portal_check",
+      "logged_in",
+      "browser"
+    ],
+    "state": {
+      "message": "每周五下午三点登录供应商门户后台，看一下待处理订单有多少、有没有超时未发货的，数字报给我就行。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-010",
+    "group_id": "V6_BTR-G010",
+    "family_id": "V6_BTR_F010",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "research_digest",
+      "regulation",
+      "fact_check",
+      "swarm"
+    ],
+    "state": {
+      "message": "每周一给我出一份全球AI监管动态周报：欧盟、美国、中国三地分别梳理本周新出的法规和执法案例，每一条都要交叉核实原始来源，最后写一段对我们出海业务的影响分析。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-011",
+    "group_id": "V6_BTR-G011",
+    "family_id": "V6_BTR_F011",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "competitor_monitor",
+      "executor_assign"
+    ],
+    "state": {
+      "message": "每日竞品动态监控交给Orion来跑吧：每天下午六点汇总三家竞品官网和博客的更新，没新东西就写“无更新”。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Orion",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-012",
+    "group_id": "V6_BTR-G012",
+    "family_id": "V6_BTR_F012",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "weekly_report_merge",
+      "executor_exclude"
+    ],
+    "state": {
+      "message": "每周三的周报汇总别再让Alex管了，他最近太忙，换谁都行。还是老规矩：把项目文件夹 reports/ 里大家交的周报合并成一份 weekly_summary.docx。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Muse",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-013",
+    "group_id": "V6_BTR-G013",
+    "family_id": "V6_BTR_F013",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "cert_expiry",
+      "executor_reassign"
+    ],
+    "state": {
+      "message": "证书到期检查改成Nova负责，还是每天查一次我们官网的证书，到期前30天开始提醒。",
+      "recent_context": "上周已把官网 SSL 证书到期检查交给了 Muse。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-014",
+    "group_id": "V6_BTR-G014",
+    "family_id": "V6_BTR_F014",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "release_monitor",
+      "screenshot_input"
+    ],
+    "state": {
+      "message": "就是截图里这个开源项目的发布页，每天帮我看一眼有没有发新版本，有的话把更新日志里的重点挑出来。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-015",
+    "group_id": "V6_BTR-G015",
+    "family_id": "V6_BTR_F015",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "regulatory_monitor",
+      "weekly"
+    ],
+    "state": {
+      "message": "每周查一次药监部门网站有没有关于医疗器械注册的新公告，有新的就用三句话摘要发我。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-016",
+    "group_id": "V6_BTR-G016",
+    "family_id": "V6_BTR_F016",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "industry_daily",
+      "multi_source",
+      "fact_check",
+      "swarm"
+    ],
+    "state": {
+      "message": "每天早上七点整理一份新能源汽车行业日报，分四块：销量数据、政策变化、供应链新闻、相关股票异动。数据要和官方发布核对，不同来源说法矛盾的地方单独标出来。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-017",
+    "group_id": "V6_BTR-G017",
+    "family_id": "V6_BTR_F017",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "desktop_cleanup",
+      "daily"
+    ],
+    "state": {
+      "message": "每天下班前把桌面上的截图都挪到“截图归档”文件夹里。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-018",
+    "group_id": "V6_BTR-G018",
+    "family_id": "V6_BTR_F018",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "ci_watcher",
+      "github",
+      "trigger"
+    ],
+    "state": {
+      "message": "一直盯着我们仓库的 GitHub Actions，只要 main 分支的 CI 挂了，就在研发群里发一条提醒，附上失败的 job 名和提交人。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-019",
+    "group_id": "V6_BTR-G019",
+    "family_id": "V6_BTR_F019",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "fitness_reminder",
+      "executor_mention"
+    ],
+    "state": {
+      "message": "每周二、四、六早上七点提醒我练腿。顺便说一句，这个训练计划是Nova之前帮我排的。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-020",
+    "group_id": "V6_BTR-G020",
+    "family_id": "V6_BTR_F020",
+    "category": "bots_recurring",
+    "language": "zh",
+    "tags": [
+      "voice_input",
+      "health_reminder"
+    ],
+    "state": {
+      "message": "按我这条语音里说的设一下。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-021",
+    "group_id": "V6_BTR-G021",
+    "family_id": "V6_BTR_F021",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "morning_brief",
+      "markets",
+      "channel_digest"
+    ],
+    "state": {
+      "message": "Every weekday at 7:30, send me tech and markets headlines, today's weather, and a 5-bullet digest of what happened in the #design channel yesterday.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-022",
+    "group_id": "V6_BTR-G022",
+    "family_id": "V6_BTR_F022",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "restock_monitor"
+    ],
+    "state": {
+      "message": "check if the trail runners are back in size 10 every 2 hrs. only ping me when they're in stock",
+      "recent_context": "User shared a product page for 'Trail Runner 4' from an online sports retailer earlier.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-023",
+    "group_id": "V6_BTR-G023",
+    "family_id": "V6_BTR_F023",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "slack_bot",
+      "always_on",
+      "oncall"
+    ],
+    "state": {
+      "message": "Set up an always-on bot in our team Slack that answers whenever someone @mentions it with questions about who's on call, using the attached rotation sheet as the source of truth.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-024",
+    "group_id": "V6_BTR-G024",
+    "family_id": "V6_BTR_F024",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "nightly_tests",
+      "monorepo",
+      "bisect"
+    ],
+    "state": {
+      "message": "Every night, run the full test suite plus lint and type-check across the api, web and worker packages in this monorepo. If anything fails, bisect against the last green commit and write up the most likely culprit with the relevant diff.",
+      "recent_context": "Workspace is a pnpm monorepo with packages/api, packages/web, packages/worker.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-025",
+    "group_id": "V6_BTR-G025",
+    "family_id": "V6_BTR_F025",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "downloads_organizer",
+      "duplicates",
+      "weekly"
+    ],
+    "state": {
+      "message": "Every Saturday morning, tidy my Downloads: installers older than a week go to Trash, duplicate files go to Trash, everything else gets sorted into folders by type.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-026",
+    "group_id": "V6_BTR-G026",
+    "family_id": "V6_BTR_F026",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "inbox_triage",
+      "draft_only"
+    ],
+    "state": {
+      "message": "Each morning go through my inbox, flag anything from clients as urgent, and draft replies for those. Never send anything without me looking first.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-027",
+    "group_id": "V6_BTR-G027",
+    "family_id": "V6_BTR_F027",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "portal_check",
+      "logged_in",
+      "spreadsheet_update"
+    ],
+    "state": {
+      "message": "Every Monday, log into our ad platform dashboard, grab last week's spend and CPC per campaign, and add a new row block to ad_report.xlsx in the reports folder.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-028",
+    "group_id": "V6_BTR-G028",
+    "family_id": "V6_BTR_F028",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "research_digest",
+      "science",
+      "fact_check",
+      "swarm"
+    ],
+    "state": {
+      "message": "I want a weekly digest on solid-state battery progress: new preprints, patent filings, and company announcements. Each claim should be independently fact-checked against the primary source, and the final list ranked by how close it is to commercial production.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-029",
+    "group_id": "V6_BTR-G029",
+    "family_id": "V6_BTR_F029",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "standup_summary",
+      "executor_assign"
+    ],
+    "state": {
+      "message": "Have Alex own the standup summary bot: every weekday at 9:45, summarize the standup thread and post it to the team channel.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-030",
+    "group_id": "V6_BTR-G030",
+    "family_id": "V6_BTR_F030",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "invoice_folder",
+      "rename",
+      "executor_exclude"
+    ],
+    "state": {
+      "message": "Set up the weekly cleanup of the invoices/ folder — rename each file to vendor_YYYY-MM-DD.pdf based on what's inside — but don't route it to Muse, she's out this month.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Orion",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-031",
+    "group_id": "V6_BTR-G031",
+    "family_id": "V6_BTR_F031",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "status_page_monitor",
+      "executor_reassign"
+    ],
+    "state": {
+      "message": "Move the status-page monitor over to Nova starting today. Same hourly cadence, same rule: alert only on incidents.",
+      "recent_context": "Orion has been running an hourly check of three vendors' public status pages.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-032",
+    "group_id": "V6_BTR-G032",
+    "family_id": "V6_BTR_F032",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "language_practice",
+      "spanish",
+      "streak"
+    ],
+    "state": {
+      "message": "Quiz me on 15 Spanish verbs every evening at 8 — conjugation drills, mix the tenses, and keep track of my streak.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-033",
+    "group_id": "V6_BTR-G033",
+    "family_id": "V6_BTR_F033",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "release_monitor",
+      "dependencies",
+      "breaking_changes"
+    ],
+    "state": {
+      "message": "Once a day, look at the release notes for react-router, zod and vite. Only tell me when there's a new major version or something explicitly marked as a breaking change.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-034",
+    "group_id": "V6_BTR-G034",
+    "family_id": "V6_BTR_F034",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "regulatory_briefing",
+      "privacy_law",
+      "multi_jurisdiction",
+      "swarm"
+    ],
+    "state": {
+      "message": "Every Friday, compile a privacy-law briefing across the EU, UK, California and Brazil: new court rulings, enforcement fines, and draft guidance. Verify every item against two independent sources, then finish with a table of what changes for a mid-size B2B SaaS product.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-035",
+    "group_id": "V6_BTR-G035",
+    "family_id": "V6_BTR_F035",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "budget_recap",
+      "spreadsheet"
+    ],
+    "state": {
+      "message": "Sunday nights: read the household budget sheet and tell me which categories we're over on this month compared to last month. Keep it short.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-036",
+    "group_id": "V6_BTR-G036",
+    "family_id": "V6_BTR_F036",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "uptime_monitor",
+      "screenshot_input"
+    ],
+    "state": {
+      "message": "These are the services we rely on (see screenshot). Check their public status every hour and alert me if any of them goes degraded or down.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-037",
+    "group_id": "V6_BTR-G037",
+    "family_id": "V6_BTR_F037",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "project_archive",
+      "monthly",
+      "zip"
+    ],
+    "state": {
+      "message": "On the 1st of every month, zip any folder under clients/ that hasn't been modified in 90 days and move the zip into archive/, then delete the original folder.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-038",
+    "group_id": "V6_BTR-G038",
+    "family_id": "V6_BTR_F038",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "pr_watcher",
+      "review_nudge"
+    ],
+    "state": {
+      "message": "Every morning, list the open PRs on our repo that have been waiting on review for more than two days, and leave a polite nudge comment tagging the requested reviewers.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-039",
+    "group_id": "V6_BTR-G039",
+    "family_id": "V6_BTR_F039",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "vague_reminder",
+      "underspecified"
+    ],
+    "state": {
+      "message": "remind me every so often about the thing",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-040",
+    "group_id": "V6_BTR-G040",
+    "family_id": "V6_BTR_F040",
+    "category": "bots_recurring",
+    "language": "en",
+    "tags": [
+      "market_wrap",
+      "executor_assign",
+      "reference_mention"
+    ],
+    "state": {
+      "message": "Assign the evening crypto-market wrap-up to Muse: every day at 6pm, top movers, the biggest news items, and current funding rates.",
+      "recent_context": "",
+      "reference_text": "Team handbook excerpt: \"Orion sends out all digests at 6pm sharp so they land before dinner.\"",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-041",
+    "group_id": "V6_BTR-G041",
+    "family_id": "V6_BTR_F041",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "brief_matinal",
+      "meteo",
+      "actus",
+      "resume_groupe"
+    ],
+    "state": {
+      "message": "Chaque matin de semaine à 8h, fais-moi un point : météo à Lyon, trois actus économie, et un résumé des messages d'hier dans le groupe de l'équipe.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-042",
+    "group_id": "V6_BTR-G042",
+    "family_id": "V6_BTR_F042",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "rangement_telechargements",
+      "doublons"
+    ],
+    "state": {
+      "message": "Tous les vendredis soir, range mon dossier Téléchargements : les PDF dans Documents/PDF, les images dans Images, et mets les doublons à la corbeille.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-043",
+    "group_id": "V6_BTR-G043",
+    "family_id": "V6_BTR_F043",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "surveillance_prix",
+      "vol"
+    ],
+    "state": {
+      "message": "Vérifie une fois par jour le prix du vol Paris–Lisbonne du 14 mars et préviens-moi seulement s'il baisse.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-044",
+    "group_id": "V6_BTR-G044",
+    "family_id": "V6_BTR_F044",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "bot_teams",
+      "toujours_actif",
+      "rh"
+    ],
+    "state": {
+      "message": "Mets en place un bot dans notre canal Teams qui répond dès qu'on le mentionne, en s'appuyant uniquement sur le guide RH en pièce jointe. S'il ne sait pas, il renvoie vers l'équipe RH.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-045",
+    "group_id": "V6_BTR-G045",
+    "family_id": "V6_BTR_F045",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "tests_nocturnes",
+      "e2e"
+    ],
+    "state": {
+      "message": "Toutes les nuits, lance les tests e2e du dossier tests/ et envoie-moi au réveil un récap des échecs, avec le nom du test et le message d'erreur.",
+      "recent_context": "Le projet ouvert contient tests/e2e et un fichier playwright.config.ts.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-046",
+    "group_id": "V6_BTR-G046",
+    "family_id": "V6_BTR_F046",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "veille_marche",
+      "hydrogene",
+      "verification_croisee",
+      "swarm"
+    ],
+    "state": {
+      "message": "Chaque lundi, prépare une veille complète sur le marché de l'hydrogène vert en Europe : projets annoncés, subventions publiques, évolution du coût de l'électrolyse. Chaque chiffre doit être vérifié par une deuxième source indépendante, et les écarts signalés.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-047",
+    "group_id": "V6_BTR-G047",
+    "family_id": "V6_BTR_F047",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "flashcards",
+      "anglais_affaires"
+    ],
+    "state": {
+      "message": "Tous les jours à midi, pose-moi 5 questions de vocabulaire anglais des affaires, façon flashcards.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-048",
+    "group_id": "V6_BTR-G048",
+    "family_id": "V6_BTR_F048",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "budget_hebdo",
+      "tableur"
+    ],
+    "state": {
+      "message": "Chaque dimanche, lis budget_2026.xlsx et dis-moi quelles catégories dépassent l'enveloppe prévue, et de combien.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-049",
+    "group_id": "V6_BTR-G049",
+    "family_id": "V6_BTR_F049",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "tri_mails",
+      "brouillons"
+    ],
+    "state": {
+      "message": "Tous les matins, trie mes mails en factures, rendez-vous et newsletters, et prépare des brouillons pour les demandes clients. N'envoie rien toi-même.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-050",
+    "group_id": "V6_BTR-G050",
+    "family_id": "V6_BTR_F050",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "portail_connecte",
+      "telechargement",
+      "rangement"
+    ],
+    "state": {
+      "message": "Chaque premier du mois, connecte-toi au portail de ma mutuelle, télécharge le relevé de remboursements et range-le dans Santé/2026.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-051",
+    "group_id": "V6_BTR-G051",
+    "family_id": "V6_BTR_F051",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "veille_appels_offres",
+      "executor_assign"
+    ],
+    "state": {
+      "message": "Confie à Nova la veille quotidienne des appels d'offres publics dans le BTP en Île-de-France, avec un récap chaque jour à 17h.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Alex",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-052",
+    "group_id": "V6_BTR-G052",
+    "family_id": "V6_BTR_F052",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "disponibilite_site",
+      "executor_exclude"
+    ],
+    "state": {
+      "message": "Le bot qui vérifie toutes les heures que le site de la boutique répond bien, ne le donne pas à Orion.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-053",
+    "group_id": "V6_BTR-G053",
+    "family_id": "V6_BTR_F053",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "rapport_tickets",
+      "executor_reassign"
+    ],
+    "state": {
+      "message": "À partir de maintenant c'est Muse qui fait le rapport hebdo des tickets support, toujours le vendredi à 16h, à partir de l'export tickets.csv.",
+      "recent_context": "Jusqu'ici, Alex s'occupait du rapport hebdomadaire des tickets support.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-054",
+    "group_id": "V6_BTR-G054",
+    "family_id": "V6_BTR_F054",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "revue_presse",
+      "verification_chiffres",
+      "swarm"
+    ],
+    "state": {
+      "message": "Tous les matins, compile une revue de presse sur la réforme des retraites : compare au moins quatre médias de sensibilités différentes, vérifie les chiffres cités auprès des sources officielles et signale les contradictions.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-055",
+    "group_id": "V6_BTR-G055",
+    "family_id": "V6_BTR_F055",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "suivi_colis",
+      "capture_ecran"
+    ],
+    "state": {
+      "message": "C'est le colis de la capture. Vérifie le suivi toutes les 3 heures et préviens-moi quand le statut change.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-056",
+    "group_id": "V6_BTR-G056",
+    "family_id": "V6_BTR_F056",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "issue_watcher",
+      "triage",
+      "diagnostic"
+    ],
+    "state": {
+      "message": "Surveille notre dépôt en continu : à chaque nouvelle issue étiquetée « bug », propose un niveau de priorité et un premier diagnostic en lisant le code concerné dans src/.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-057",
+    "group_id": "V6_BTR-G057",
+    "family_id": "V6_BTR_F057",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "veille_reglementaire",
+      "facturation_electronique"
+    ],
+    "state": {
+      "message": "Chaque semaine, regarde le Journal officiel pour les nouveaux textes sur la facturation électronique et résume-les en trois lignes chacun.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-058",
+    "group_id": "V6_BTR-G058",
+    "family_id": "V6_BTR_F058",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "memo_vocal",
+      "routine"
+    ],
+    "state": {
+      "message": "Configure la routine que je décris dans ce mémo vocal, à répéter comme je l'explique.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "unclear",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-059",
+    "group_id": "V6_BTR-G059",
+    "family_id": "V6_BTR_F059",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "audit_sauvegardes",
+      "script",
+      "seuil"
+    ],
+    "state": {
+      "message": "Chaque nuit, fais un audit de nos sauvegardes : lance le script check_backups.sh pour les trois serveurs, compare les tailles avec la veille, et ouvre un ticket si l'écart dépasse 20 % ou si un serveur ne répond pas.",
+      "recent_context": "Le dossier ops/ du projet contient check_backups.sh et un fichier servers.yaml.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_BTR-060",
+    "group_id": "V6_BTR-G060",
+    "family_id": "V6_BTR_F060",
+    "category": "bots_recurring",
+    "language": "fr",
+    "tags": [
+      "veille_concurrentielle",
+      "cinq_editeurs",
+      "relecture_independante",
+      "swarm"
+    ],
+    "state": {
+      "message": "Chaque vendredi, je veux un dossier de veille concurrentielle sur cinq éditeurs de logiciels RH : nouveautés produit, grilles tarifaires, recrutements clés et avis clients. Une section par thème, puis une relecture indépendante qui revérifie toutes les sources avant envoi.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "recurring"
+    }
+  }
+]

@@ -1,0 +1,1406 @@
+{
+  "rows": 160,
+  "heads": {
+    "task_type": {
+      "accuracy": 0.29375,
+      "macro_f1_supported": 0.31036750726587387,
+      "per_label": {
+        "conversation": {
+          "support": 27,
+          "recall": 0.07407407407407407,
+          "precision": 1.0,
+          "f1": 0.13793103448275862
+        },
+        "coding": {
+          "support": 20,
+          "recall": 0.15,
+          "precision": 0.75,
+          "f1": 0.25
+        },
+        "research": {
+          "support": 20,
+          "recall": 0.25,
+          "precision": 0.5555555555555556,
+          "f1": 0.3448275862068966
+        },
+        "writing": {
+          "support": 15,
+          "recall": 0.8666666666666667,
+          "precision": 0.35135135135135137,
+          "f1": 0.5
+        },
+        "translation": {
+          "support": 8,
+          "recall": 1.0,
+          "precision": 0.7272727272727273,
+          "f1": 0.8421052631578947
+        },
+        "data_analysis": {
+          "support": 6,
+          "recall": 0.0,
+          "precision": null,
+          "f1": 0.0
+        },
+        "media": {
+          "support": 14,
+          "recall": 0.5714285714285714,
+          "precision": 1.0,
+          "f1": 0.7272727272727273
+        },
+        "automation": {
+          "support": 41,
+          "recall": 0.14634146341463414,
+          "precision": 0.6666666666666666,
+          "f1": 0.24
+        },
+        "mixed": {
+          "support": 5,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "unclear": {
+          "support": 4,
+          "recall": 0.5,
+          "precision": 0.03278688524590164,
+          "f1": 0.06153846153846154
+        }
+      },
+      "invalid_or_abstained": 0
+    },
+    "difficulty": {
+      "accuracy": 0.34375,
+      "macro_f1_supported": 0.15043478260869564,
+      "per_label": {
+        "simple": {
+          "support": 64,
+          "recall": 0.84375,
+          "precision": 0.3776223776223776,
+          "f1": 0.5217391304347826
+        },
+        "standard": {
+          "support": 67,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "complex": {
+          "support": 24,
+          "recall": 0.041666666666666664,
+          "precision": 1.0,
+          "f1": 0.08
+        },
+        "unclear": {
+          "support": 5,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        }
+      },
+      "invalid_or_abstained": 0
+    },
+    "web_search": {
+      "accuracy": 0.28125,
+      "macro_f1_supported": 0.1964160332142748,
+      "per_label": {
+        "yes": {
+          "support": 34,
+          "recall": 0.11764705882352941,
+          "precision": 0.14814814814814814,
+          "f1": 0.13114754098360656
+        },
+        "no": {
+          "support": 122,
+          "recall": 0.3360655737704918,
+          "precision": 0.7192982456140351,
+          "f1": 0.4581005586592179
+        },
+        "unclear": {
+          "support": 4,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        }
+      },
+      "invalid_or_abstained": 0
+    },
+    "input_modality": {
+      "accuracy": 0.1875,
+      "macro_f1_supported": 0.7003819709702063,
+      "per_label": {
+        "text": {
+          "support": 150,
+          "recall": 0.13333333333333333,
+          "precision": 1.0,
+          "f1": 0.23529411764705882
+        },
+        "image": {
+          "support": 5,
+          "recall": 1.0,
+          "precision": 0.8333333333333334,
+          "f1": 0.9090909090909091
+        },
+        "audio": {
+          "support": 3,
+          "recall": 1.0,
+          "precision": 0.75,
+          "f1": 0.8571428571428571
+        },
+        "video": {
+          "support": 2,
+          "recall": 1.0,
+          "precision": 0.6666666666666666,
+          "f1": 0.8
+        },
+        "mixed": {
+          "support": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "unclear": {
+          "support": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0
+        }
+      },
+      "invalid_or_abstained": 0
+    },
+    "document_read": {
+      "accuracy": 0.60625,
+      "macro_f1_supported": 0.40979284369114877,
+      "per_label": {
+        "yes": {
+          "support": 16,
+          "recall": 0.4375,
+          "precision": 0.5,
+          "f1": 0.4666666666666667
+        },
+        "no": {
+          "support": 143,
+          "recall": 0.6293706293706294,
+          "precision": 0.967741935483871,
+          "f1": 0.7627118644067796
+        },
+        "unclear": {
+          "support": 1,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        }
+      },
+      "invalid_or_abstained": 0
+    },
+    "media_output": {
+      "accuracy": 0.80625,
+      "macro_f1_supported": 0.28102871318843836,
+      "per_label": {
+        "none": {
+          "support": 143,
+          "recall": 0.8671328671328671,
+          "precision": 0.9465648854961832,
+          "f1": 0.9051094890510949
+        },
+        "image_create": {
+          "support": 4,
+          "recall": 0.5,
+          "precision": 0.5,
+          "f1": 0.5
+        },
+        "image_edit": {
+          "support": 5,
+          "recall": 0.4,
+          "precision": 0.5,
+          "f1": 0.4444444444444444
+        },
+        "speech": {
+          "support": 1,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "music": {
+          "support": 1,
+          "recall": 0.0,
+          "precision": null,
+          "f1": 0.0
+        },
+        "video_generate": {
+          "support": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "video_render": {
+          "support": 2,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "mixed": {
+          "support": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "unclear": {
+          "support": 4,
+          "recall": 0.25,
+          "precision": 0.07692307692307693,
+          "f1": 0.11764705882352941
+        }
+      },
+      "invalid_or_abstained": 0
+    },
+    "project_access": {
+      "accuracy": 0.525,
+      "macro_f1_supported": 0.21358543417366946,
+      "per_label": {
+        "none": {
+          "support": 126,
+          "recall": 0.6507936507936508,
+          "precision": 0.7321428571428571,
+          "f1": 0.6890756302521008
+        },
+        "read": {
+          "support": 13,
+          "recall": 0.07692307692307693,
+          "precision": 0.25,
+          "f1": 0.11764705882352941
+        },
+        "write": {
+          "support": 16,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "unclear": {
+          "support": 5,
+          "recall": 0.2,
+          "precision": 0.02702702702702703,
+          "f1": 0.047619047619047616
+        }
+      },
+      "invalid_or_abstained": 0
+    },
+    "run_commands": {
+      "accuracy": 0.3875,
+      "macro_f1_supported": 0.22037782249049853,
+      "per_label": {
+        "yes": {
+          "support": 22,
+          "recall": 0.13636363636363635,
+          "precision": 0.08823529411764706,
+          "f1": 0.10714285714285714
+        },
+        "no": {
+          "support": 133,
+          "recall": 0.44360902255639095,
+          "precision": 0.7375,
+          "f1": 0.5539906103286385
+        },
+        "unclear": {
+          "support": 5,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        }
+      },
+      "invalid_or_abstained": 0
+    },
+    "browser_use": {
+      "accuracy": 0.36875,
+      "macro_f1_supported": 0.20309511389323595,
+      "per_label": {
+        "yes": {
+          "support": 6,
+          "recall": 0.3333333333333333,
+          "precision": 0.041666666666666664,
+          "f1": 0.07407407407407407
+        },
+        "no": {
+          "support": 150,
+          "recall": 0.38,
+          "precision": 0.9047619047619048,
+          "f1": 0.5352112676056338
+        },
+        "unclear": {
+          "support": 4,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        }
+      },
+      "invalid_or_abstained": 0
+    },
+    "executor_intent": {
+      "accuracy": 0.6,
+      "macro_f1_supported": 0.3103623188405797,
+      "per_label": {
+        "none": {
+          "support": 140,
+          "recall": 0.65,
+          "precision": 0.91,
+          "f1": 0.7583333333333333
+        },
+        "assign": {
+          "support": 8,
+          "recall": 0.375,
+          "precision": 0.75,
+          "f1": 0.5
+        },
+        "exclude": {
+          "support": 4,
+          "recall": 0.25,
+          "precision": 0.25,
+          "f1": 0.25
+        },
+        "reassign": {
+          "support": 4,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        },
+        "mention_only": {
+          "support": 4,
+          "recall": 0.25,
+          "precision": 0.023809523809523808,
+          "f1": 0.043478260869565216
+        },
+        "unclear": {
+          "support": 0,
+          "recall": null,
+          "precision": 0.0,
+          "f1": 0.0
+        }
+      },
+      "invalid_or_abstained": 0
+    },
+    "orchestration": {
+      "accuracy": 0.3125,
+      "macro_f1_supported": 0.22736283359819132,
+      "per_label": {
+        "direct": {
+          "support": 45,
+          "recall": 0.8666666666666667,
+          "precision": 0.291044776119403,
+          "f1": 0.43575418994413406
+        },
+        "single_agent": {
+          "support": 90,
+          "recall": 0.1111111111111111,
+          "precision": 0.5,
+          "f1": 0.18181818181818182
+        },
+        "swarm": {
+          "support": 25,
+          "recall": 0.04,
+          "precision": 0.16666666666666666,
+          "f1": 0.06451612903225806
+        }
+      },
+      "invalid_or_abstained": 0
+    },
+    "schedule_intent": {
+      "accuracy": 0.78125,
+      "macro_f1_supported": 0.33655280722418535,
+      "per_label": {
+        "none": {
+          "support": 126,
+          "recall": 0.9841269841269841,
+          "precision": 0.7898089171974523,
+          "f1": 0.8763250883392226
+        },
+        "once": {
+          "support": 13,
+          "recall": 0.07692307692307693,
+          "precision": 0.5,
+          "f1": 0.13333333333333333
+        },
+        "recurring": {
+          "support": 21,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0
+        }
+      },
+      "invalid_or_abstained": 0
+    }
+  },
+  "all_heads_exact_match": 0.0,
+  "mean_head_accuracy": 0.4578125,
+  "languages": {
+    "cs": {
+      "task_type": 0.3125,
+      "difficulty": 0.25,
+      "web_search": 0.25,
+      "input_modality": 0.1875,
+      "document_read": 0.625,
+      "media_output": 0.75,
+      "project_access": 0.5625,
+      "run_commands": 0.375,
+      "browser_use": 0.5625,
+      "executor_intent": 0.5625,
+      "orchestration": 0.25,
+      "schedule_intent": 0.875
+    },
+    "en": {
+      "task_type": 0.21428571428571427,
+      "difficulty": 0.3333333333333333,
+      "web_search": 0.30952380952380953,
+      "input_modality": 0.21428571428571427,
+      "document_read": 0.5476190476190477,
+      "media_output": 0.7857142857142857,
+      "project_access": 0.5238095238095238,
+      "run_commands": 0.47619047619047616,
+      "browser_use": 0.30952380952380953,
+      "executor_intent": 0.4523809523809524,
+      "orchestration": 0.2619047619047619,
+      "schedule_intent": 0.7619047619047619
+    },
+    "fr": {
+      "task_type": 0.35,
+      "difficulty": 0.36666666666666664,
+      "web_search": 0.2833333333333333,
+      "input_modality": 0.16666666666666666,
+      "document_read": 0.55,
+      "media_output": 0.8,
+      "project_access": 0.5166666666666667,
+      "run_commands": 0.36666666666666664,
+      "browser_use": 0.31666666666666665,
+      "executor_intent": 0.6666666666666666,
+      "orchestration": 0.36666666666666664,
+      "schedule_intent": 0.8
+    },
+    "zh": {
+      "task_type": 0.2857142857142857,
+      "difficulty": 0.35714285714285715,
+      "web_search": 0.2619047619047619,
+      "input_modality": 0.19047619047619047,
+      "document_read": 0.7380952380952381,
+      "media_output": 0.8571428571428571,
+      "project_access": 0.5238095238095238,
+      "run_commands": 0.3333333333333333,
+      "browser_use": 0.42857142857142855,
+      "executor_intent": 0.6666666666666666,
+      "orchestration": 0.30952380952380953,
+      "schedule_intent": 0.7380952380952381
+    }
+  },
+  "note": "Synthetic-label agreement, not production quality or calibrated confidence. Translations are correlated; inspect family-level mistakes.",
+  "core_10": {
+    "rows": 160,
+    "heads": {
+      "task_type": {
+        "accuracy": 0.29375,
+        "macro_f1_supported": 0.31036750726587387,
+        "per_label": {
+          "conversation": {
+            "support": 27,
+            "recall": 0.07407407407407407,
+            "precision": 1.0,
+            "f1": 0.13793103448275862
+          },
+          "coding": {
+            "support": 20,
+            "recall": 0.15,
+            "precision": 0.75,
+            "f1": 0.25
+          },
+          "research": {
+            "support": 20,
+            "recall": 0.25,
+            "precision": 0.5555555555555556,
+            "f1": 0.3448275862068966
+          },
+          "writing": {
+            "support": 15,
+            "recall": 0.8666666666666667,
+            "precision": 0.35135135135135137,
+            "f1": 0.5
+          },
+          "translation": {
+            "support": 8,
+            "recall": 1.0,
+            "precision": 0.7272727272727273,
+            "f1": 0.8421052631578947
+          },
+          "data_analysis": {
+            "support": 6,
+            "recall": 0.0,
+            "precision": null,
+            "f1": 0.0
+          },
+          "media": {
+            "support": 14,
+            "recall": 0.5714285714285714,
+            "precision": 1.0,
+            "f1": 0.7272727272727273
+          },
+          "automation": {
+            "support": 41,
+            "recall": 0.14634146341463414,
+            "precision": 0.6666666666666666,
+            "f1": 0.24
+          },
+          "mixed": {
+            "support": 5,
+            "recall": 0.0,
+            "precision": 0.0,
+            "f1": 0.0
+          },
+          "unclear": {
+            "support": 4,
+            "recall": 0.5,
+            "precision": 0.03278688524590164,
+            "f1": 0.06153846153846154
+          }
+        },
+        "invalid_or_abstained": 0
+      },
+      "difficulty": {
+        "accuracy": 0.34375,
+        "macro_f1_supported": 0.15043478260869564,
+        "per_label": {
+          "simple": {
+            "support": 64,
+            "recall": 0.84375,
+            "precision": 0.3776223776223776,
+            "f1": 0.5217391304347826
+          },
+          "standard": {
+            "support": 67,
+            "recall": 0.0,
+            "precision": 0.0,
+            "f1": 0.0
+          },
+          "complex": {
+            "support": 24,
+            "recall": 0.041666666666666664,
+            "precision": 1.0,
+            "f1": 0.08
+          },
+          "unclear": {
+            "support": 5,
+            "recall": 0.0,
+            "precision": 0.0,
+            "f1": 0.0
+          }
+        },
+        "invalid_or_abstained": 0
+      },
+      "web_search": {
+        "accuracy": 0.28125,
+        "macro_f1_supported": 0.1964160332142748,
+        "per_label": {
+          "yes": {
+            "support": 34,
+            "recall": 0.11764705882352941,
+            "precision": 0.14814814814814814,
+            "f1": 0.13114754098360656
+          },
+          "no": {
+            "support": 122,
+            "recall": 0.3360655737704918,
+            "precision": 0.7192982456140351,
+            "f1": 0.4581005586592179
+          },
+          "unclear": {
+            "support": 4,
+            "recall": 0.0,
+            "precision": 0.0,
+            "f1": 0.0
+          }
+        },
+        "invalid_or_abstained": 0
+      },
+      "input_modality": {
+        "accuracy": 0.1875,
+        "macro_f1_supported": 0.7003819709702063,
+        "per_label": {
+          "text": {
+            "support": 150,
+            "recall": 0.13333333333333333,
+            "precision": 1.0,
+            "f1": 0.23529411764705882
+          },
+          "image": {
+            "support": 5,
+            "recall": 1.0,
+            "precision": 0.8333333333333334,
+            "f1": 0.9090909090909091
+          },
+          "audio": {
+            "support": 3,
+            "recall": 1.0,
+            "precision": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "video": {
+            "support": 2,
+            "recall": 1.0,
+            "precision": 0.6666666666666666,
+            "f1": 0.8
+          },
+          "mixed": {
+            "support": 0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0
+          },
+          "unclear": {
+            "support": 0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0
+          }
+        },
+        "invalid_or_abstained": 0
+      },
+      "document_read": {
+        "accuracy": 0.60625,
+        "macro_f1_supported": 0.40979284369114877,
+        "per_label": {
+          "yes": {
+            "support": 16,
+            "recall": 0.4375,
+            "precision": 0.5,
+            "f1": 0.4666666666666667
+          },
+          "no": {
+            "support": 143,
+            "recall": 0.6293706293706294,
+            "precision": 0.967741935483871,
+            "f1": 0.7627118644067796
+          },
+          "unclear": {
+            "support": 1,
+            "recall": 0.0,
+            "precision": 0.0,
+            "f1": 0.0
+          }
+        },
+        "invalid_or_abstained": 0
+      },
+      "media_output": {
+        "accuracy": 0.80625,
+        "macro_f1_supported": 0.28102871318843836,
+        "per_label": {
+          "none": {
+            "support": 143,
+            "recall": 0.8671328671328671,
+            "precision": 0.9465648854961832,
+            "f1": 0.9051094890510949
+          },
+          "image_create": {
+            "support": 4,
+            "recall": 0.5,
+            "precision": 0.5,
+            "f1": 0.5
+          },
+          "image_edit": {
+            "support": 5,
+            "recall": 0.4,
+            "precision": 0.5,
+            "f1": 0.4444444444444444
+          },
+          "speech": {
+            "support": 1,
+            "recall": 0.0,
+            "precision": 0.0,
+            "f1": 0.0
+          },
+          "music": {
+            "support": 1,
+            "recall": 0.0,
+            "precision": null,
+            "f1": 0.0
+          },
+          "video_generate": {
+            "support": 0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0
+          },
+          "video_render": {
+            "support": 2,
+            "recall": 0.0,
+            "precision": 0.0,
+            "f1": 0.0
+          },
+          "mixed": {
+            "support": 0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0
+          },
+          "unclear": {
+            "support": 4,
+            "recall": 0.25,
+            "precision": 0.07692307692307693,
+            "f1": 0.11764705882352941
+          }
+        },
+        "invalid_or_abstained": 0
+      },
+      "project_access": {
+        "accuracy": 0.525,
+        "macro_f1_supported": 0.21358543417366946,
+        "per_label": {
+          "none": {
+            "support": 126,
+            "recall": 0.6507936507936508,
+            "precision": 0.7321428571428571,
+            "f1": 0.6890756302521008
+          },
+          "read": {
+            "support": 13,
+            "recall": 0.07692307692307693,
+            "precision": 0.25,
+            "f1": 0.11764705882352941
+          },
+          "write": {
+            "support": 16,
+            "recall": 0.0,
+            "precision": 0.0,
+            "f1": 0.0
+          },
+          "unclear": {
+            "support": 5,
+            "recall": 0.2,
+            "precision": 0.02702702702702703,
+            "f1": 0.047619047619047616
+          }
+        },
+        "invalid_or_abstained": 0
+      },
+      "run_commands": {
+        "accuracy": 0.3875,
+        "macro_f1_supported": 0.22037782249049853,
+        "per_label": {
+          "yes": {
+            "support": 22,
+            "recall": 0.13636363636363635,
+            "precision": 0.08823529411764706,
+            "f1": 0.10714285714285714
+          },
+          "no": {
+            "support": 133,
+            "recall": 0.44360902255639095,
+            "precision": 0.7375,
+            "f1": 0.5539906103286385
+          },
+          "unclear": {
+            "support": 5,
+            "recall": 0.0,
+            "precision": 0.0,
+            "f1": 0.0
+          }
+        },
+        "invalid_or_abstained": 0
+      },
+      "browser_use": {
+        "accuracy": 0.36875,
+        "macro_f1_supported": 0.20309511389323595,
+        "per_label": {
+          "yes": {
+            "support": 6,
+            "recall": 0.3333333333333333,
+            "precision": 0.041666666666666664,
+            "f1": 0.07407407407407407
+          },
+          "no": {
+            "support": 150,
+            "recall": 0.38,
+            "precision": 0.9047619047619048,
+            "f1": 0.5352112676056338
+          },
+          "unclear": {
+            "support": 4,
+            "recall": 0.0,
+            "precision": 0.0,
+            "f1": 0.0
+          }
+        },
+        "invalid_or_abstained": 0
+      },
+      "executor_intent": {
+        "accuracy": 0.6,
+        "macro_f1_supported": 0.3103623188405797,
+        "per_label": {
+          "none": {
+            "support": 140,
+            "recall": 0.65,
+            "precision": 0.91,
+            "f1": 0.7583333333333333
+          },
+          "assign": {
+            "support": 8,
+            "recall": 0.375,
+            "precision": 0.75,
+            "f1": 0.5
+          },
+          "exclude": {
+            "support": 4,
+            "recall": 0.25,
+            "precision": 0.25,
+            "f1": 0.25
+          },
+          "reassign": {
+            "support": 4,
+            "recall": 0.0,
+            "precision": 0.0,
+            "f1": 0.0
+          },
+          "mention_only": {
+            "support": 4,
+            "recall": 0.25,
+            "precision": 0.023809523809523808,
+            "f1": 0.043478260869565216
+          },
+          "unclear": {
+            "support": 0,
+            "recall": null,
+            "precision": 0.0,
+            "f1": 0.0
+          }
+        },
+        "invalid_or_abstained": 0
+      }
+    },
+    "all_heads_exact_match": 0.0,
+    "mean_head_accuracy": 0.44,
+    "languages": {
+      "cs": {
+        "task_type": 0.3125,
+        "difficulty": 0.25,
+        "web_search": 0.25,
+        "input_modality": 0.1875,
+        "document_read": 0.625,
+        "media_output": 0.75,
+        "project_access": 0.5625,
+        "run_commands": 0.375,
+        "browser_use": 0.5625,
+        "executor_intent": 0.5625
+      },
+      "en": {
+        "task_type": 0.21428571428571427,
+        "difficulty": 0.3333333333333333,
+        "web_search": 0.30952380952380953,
+        "input_modality": 0.21428571428571427,
+        "document_read": 0.5476190476190477,
+        "media_output": 0.7857142857142857,
+        "project_access": 0.5238095238095238,
+        "run_commands": 0.47619047619047616,
+        "browser_use": 0.30952380952380953,
+        "executor_intent": 0.4523809523809524
+      },
+      "fr": {
+        "task_type": 0.35,
+        "difficulty": 0.36666666666666664,
+        "web_search": 0.2833333333333333,
+        "input_modality": 0.16666666666666666,
+        "document_read": 0.55,
+        "media_output": 0.8,
+        "project_access": 0.5166666666666667,
+        "run_commands": 0.36666666666666664,
+        "browser_use": 0.31666666666666665,
+        "executor_intent": 0.6666666666666666
+      },
+      "zh": {
+        "task_type": 0.2857142857142857,
+        "difficulty": 0.35714285714285715,
+        "web_search": 0.2619047619047619,
+        "input_modality": 0.19047619047619047,
+        "document_read": 0.7380952380952381,
+        "media_output": 0.8571428571428571,
+        "project_access": 0.5238095238095238,
+        "run_commands": 0.3333333333333333,
+        "browser_use": 0.42857142857142855,
+        "executor_intent": 0.6666666666666666
+      }
+    },
+    "note": "Synthetic-label agreement, not production quality or calibrated confidence. Translations are correlated; inspect family-level mistakes."
+  },
+  "optional_heads": {
+    "rows": 160,
+    "heads": {
+      "orchestration": {
+        "accuracy": 0.3125,
+        "macro_f1_supported": 0.22736283359819132,
+        "per_label": {
+          "direct": {
+            "support": 45,
+            "recall": 0.8666666666666667,
+            "precision": 0.291044776119403,
+            "f1": 0.43575418994413406
+          },
+          "single_agent": {
+            "support": 90,
+            "recall": 0.1111111111111111,
+            "precision": 0.5,
+            "f1": 0.18181818181818182
+          },
+          "swarm": {
+            "support": 25,
+            "recall": 0.04,
+            "precision": 0.16666666666666666,
+            "f1": 0.06451612903225806
+          }
+        },
+        "invalid_or_abstained": 0
+      },
+      "schedule_intent": {
+        "accuracy": 0.78125,
+        "macro_f1_supported": 0.33655280722418535,
+        "per_label": {
+          "none": {
+            "support": 126,
+            "recall": 0.9841269841269841,
+            "precision": 0.7898089171974523,
+            "f1": 0.8763250883392226
+          },
+          "once": {
+            "support": 13,
+            "recall": 0.07692307692307693,
+            "precision": 0.5,
+            "f1": 0.13333333333333333
+          },
+          "recurring": {
+            "support": 21,
+            "recall": 0.0,
+            "precision": 0.0,
+            "f1": 0.0
+          }
+        },
+        "invalid_or_abstained": 0
+      }
+    },
+    "all_heads_exact_match": 0.29375,
+    "mean_head_accuracy": 0.546875,
+    "languages": {
+      "cs": {
+        "orchestration": 0.25,
+        "schedule_intent": 0.875
+      },
+      "en": {
+        "orchestration": 0.2619047619047619,
+        "schedule_intent": 0.7619047619047619
+      },
+      "fr": {
+        "orchestration": 0.36666666666666664,
+        "schedule_intent": 0.8
+      },
+      "zh": {
+        "orchestration": 0.30952380952380953,
+        "schedule_intent": 0.7380952380952381
+      }
+    },
+    "note": "Synthetic-label agreement, not production quality or calibrated confidence. Translations are correlated; inspect family-level mistakes."
+  },
+  "slices": {
+    "bot_routine_intent": {
+      "rows": 40,
+      "mean_head_accuracy_all": 0.4604166666666667,
+      "all_heads_exact_match": 0.0,
+      "mean_head_accuracy_core10": 0.4975,
+      "core10_exact_match": 0.0,
+      "heads": {
+        "task_type": {
+          "accuracy": 0.15,
+          "macro_f1_supported": 0.22123015873015872
+        },
+        "difficulty": {
+          "accuracy": 0.45,
+          "macro_f1_supported": 0.3103448275862069
+        },
+        "web_search": {
+          "accuracy": 0.4,
+          "macro_f1_supported": 0.43956043956043955
+        },
+        "input_modality": {
+          "accuracy": 0.225,
+          "macro_f1_supported": 0.3673469387755102
+        },
+        "document_read": {
+          "accuracy": 0.65,
+          "macro_f1_supported": 0.5968253968253968
+        },
+        "media_output": {
+          "accuracy": 0.9,
+          "macro_f1_supported": 0.9473684210526315
+        },
+        "project_access": {
+          "accuracy": 0.575,
+          "macro_f1_supported": 0.24338624338624337
+        },
+        "run_commands": {
+          "accuracy": 0.525,
+          "macro_f1_supported": 0.3442622950819672
+        },
+        "browser_use": {
+          "accuracy": 0.4,
+          "macro_f1_supported": 0.5714285714285714
+        },
+        "executor_intent": {
+          "accuracy": 0.7,
+          "macro_f1_supported": 0.26363636363636367
+        },
+        "orchestration": {
+          "accuracy": 0.225,
+          "macro_f1_supported": 0.21791443850267378
+        },
+        "schedule_intent": {
+          "accuracy": 0.325,
+          "macro_f1_supported": 0.21746880570409982
+        }
+      },
+      "languages": {
+        "en": {
+          "task_type": 0.07142857142857142,
+          "difficulty": 0.42857142857142855,
+          "web_search": 0.2857142857142857,
+          "input_modality": 0.2857142857142857,
+          "document_read": 0.5,
+          "media_output": 0.7857142857142857,
+          "project_access": 0.5714285714285714,
+          "run_commands": 0.5,
+          "browser_use": 0.21428571428571427,
+          "executor_intent": 0.5,
+          "orchestration": 0.21428571428571427,
+          "schedule_intent": 0.35714285714285715
+        },
+        "fr": {
+          "task_type": 0.25,
+          "difficulty": 0.5833333333333334,
+          "web_search": 0.6666666666666666,
+          "input_modality": 0.08333333333333333,
+          "document_read": 0.5833333333333334,
+          "media_output": 1.0,
+          "project_access": 0.6666666666666666,
+          "run_commands": 0.5833333333333334,
+          "browser_use": 0.3333333333333333,
+          "executor_intent": 0.75,
+          "orchestration": 0.25,
+          "schedule_intent": 0.3333333333333333
+        },
+        "zh": {
+          "task_type": 0.14285714285714285,
+          "difficulty": 0.35714285714285715,
+          "web_search": 0.2857142857142857,
+          "input_modality": 0.2857142857142857,
+          "document_read": 0.8571428571428571,
+          "media_output": 0.9285714285714286,
+          "project_access": 0.5,
+          "run_commands": 0.5,
+          "browser_use": 0.6428571428571429,
+          "executor_intent": 0.8571428571428571,
+          "orchestration": 0.21428571428571427,
+          "schedule_intent": 0.2857142857142857
+        }
+      },
+      "mean_head_accuracy_optional": 0.275
+    },
+    "everyday_general": {
+      "rows": 40,
+      "mean_head_accuracy_all": 0.47291666666666665,
+      "all_heads_exact_match": 0.0,
+      "mean_head_accuracy_core10": 0.425,
+      "core10_exact_match": 0.0,
+      "heads": {
+        "task_type": {
+          "accuracy": 0.275,
+          "macro_f1_supported": 0.34142512077294684
+        },
+        "difficulty": {
+          "accuracy": 0.375,
+          "macro_f1_supported": 0.14423076923076922
+        },
+        "web_search": {
+          "accuracy": 0.2,
+          "macro_f1_supported": 0.11594202898550725
+        },
+        "input_modality": {
+          "accuracy": 0.2,
+          "macro_f1_supported": 0.6000000000000001
+        },
+        "document_read": {
+          "accuracy": 0.625,
+          "macro_f1_supported": 0.7
+        },
+        "media_output": {
+          "accuracy": 0.775,
+          "macro_f1_supported": 0.4560931899641577
+        },
+        "project_access": {
+          "accuracy": 0.6,
+          "macro_f1_supported": 0.375
+        },
+        "run_commands": {
+          "accuracy": 0.425,
+          "macro_f1_supported": 0.30357142857142855
+        },
+        "browser_use": {
+          "accuracy": 0.325,
+          "macro_f1_supported": 0.20770975056689342
+        },
+        "executor_intent": {
+          "accuracy": 0.45,
+          "macro_f1_supported": 0.26163522012578616
+        },
+        "orchestration": {
+          "accuracy": 0.425,
+          "macro_f1_supported": 0.2763511861090731
+        },
+        "schedule_intent": {
+          "accuracy": 1.0,
+          "macro_f1_supported": 1.0
+        }
+      },
+      "languages": {
+        "en": {
+          "task_type": 0.2857142857142857,
+          "difficulty": 0.5,
+          "web_search": 0.2857142857142857,
+          "input_modality": 0.21428571428571427,
+          "document_read": 0.5714285714285714,
+          "media_output": 0.6428571428571429,
+          "project_access": 0.7142857142857143,
+          "run_commands": 0.6428571428571429,
+          "browser_use": 0.42857142857142855,
+          "executor_intent": 0.42857142857142855,
+          "orchestration": 0.35714285714285715,
+          "schedule_intent": 1.0
+        },
+        "fr": {
+          "task_type": 0.16666666666666666,
+          "difficulty": 0.16666666666666666,
+          "web_search": 0.08333333333333333,
+          "input_modality": 0.16666666666666666,
+          "document_read": 0.5,
+          "media_output": 0.9166666666666666,
+          "project_access": 0.5,
+          "run_commands": 0.3333333333333333,
+          "browser_use": 0.4166666666666667,
+          "executor_intent": 0.3333333333333333,
+          "orchestration": 0.5,
+          "schedule_intent": 1.0
+        },
+        "zh": {
+          "task_type": 0.35714285714285715,
+          "difficulty": 0.42857142857142855,
+          "web_search": 0.21428571428571427,
+          "input_modality": 0.21428571428571427,
+          "document_read": 0.7857142857142857,
+          "media_output": 0.7857142857142857,
+          "project_access": 0.5714285714285714,
+          "run_commands": 0.2857142857142857,
+          "browser_use": 0.14285714285714285,
+          "executor_intent": 0.5714285714285714,
+          "orchestration": 0.42857142857142855,
+          "schedule_intent": 1.0
+        }
+      },
+      "mean_head_accuracy_optional": 0.7125
+    },
+    "french_codeswitch": {
+      "rows": 40,
+      "mean_head_accuracy_all": 0.49166666666666664,
+      "all_heads_exact_match": 0.0,
+      "mean_head_accuracy_core10": 0.46749999999999997,
+      "core10_exact_match": 0.0,
+      "heads": {
+        "task_type": {
+          "accuracy": 0.45,
+          "macro_f1_supported": 0.4117049617049617
+        },
+        "difficulty": {
+          "accuracy": 0.35,
+          "macro_f1_supported": 0.12962962962962962
+        },
+        "web_search": {
+          "accuracy": 0.25,
+          "macro_f1_supported": 0.17254901960784313
+        },
+        "input_modality": {
+          "accuracy": 0.25,
+          "macro_f1_supported": 0.8125
+        },
+        "document_read": {
+          "accuracy": 0.6,
+          "macro_f1_supported": 0.32962962962962966
+        },
+        "media_output": {
+          "accuracy": 0.7,
+          "macro_f1_supported": 0.347741935483871
+        },
+        "project_access": {
+          "accuracy": 0.55,
+          "macro_f1_supported": 0.3309941520467836
+        },
+        "run_commands": {
+          "accuracy": 0.375,
+          "macro_f1_supported": 0.2145748987854251
+        },
+        "browser_use": {
+          "accuracy": 0.45,
+          "macro_f1_supported": 0.25366300366300365
+        },
+        "executor_intent": {
+          "accuracy": 0.7,
+          "macro_f1_supported": 0.5039344262295082
+        },
+        "orchestration": {
+          "accuracy": 0.35,
+          "macro_f1_supported": 0.31694352159468436
+        },
+        "schedule_intent": {
+          "accuracy": 0.875,
+          "macro_f1_supported": 0.3111111111111111
+        }
+      },
+      "languages": {
+        "cs": {
+          "task_type": 0.3125,
+          "difficulty": 0.25,
+          "web_search": 0.25,
+          "input_modality": 0.1875,
+          "document_read": 0.625,
+          "media_output": 0.75,
+          "project_access": 0.5625,
+          "run_commands": 0.375,
+          "browser_use": 0.5625,
+          "executor_intent": 0.5625,
+          "orchestration": 0.25,
+          "schedule_intent": 0.875
+        },
+        "fr": {
+          "task_type": 0.5416666666666666,
+          "difficulty": 0.4166666666666667,
+          "web_search": 0.25,
+          "input_modality": 0.2916666666666667,
+          "document_read": 0.5833333333333334,
+          "media_output": 0.6666666666666666,
+          "project_access": 0.5416666666666666,
+          "run_commands": 0.375,
+          "browser_use": 0.375,
+          "executor_intent": 0.7916666666666666,
+          "orchestration": 0.4166666666666667,
+          "schedule_intent": 0.875
+        }
+      },
+      "mean_head_accuracy_optional": 0.6125
+    },
+    "pug_pack_vs_direct": {
+      "rows": 40,
+      "mean_head_accuracy_all": 0.40625,
+      "all_heads_exact_match": 0.0,
+      "mean_head_accuracy_core10": 0.37,
+      "core10_exact_match": 0.0,
+      "heads": {
+        "task_type": {
+          "accuracy": 0.3,
+          "macro_f1_supported": 0.4371492704826038
+        },
+        "difficulty": {
+          "accuracy": 0.2,
+          "macro_f1_supported": 0.14556416881998277
+        },
+        "web_search": {
+          "accuracy": 0.275,
+          "macro_f1_supported": 0.3090418353576248
+        },
+        "input_modality": {
+          "accuracy": 0.075,
+          "macro_f1_supported": 0.5487804878048781
+        },
+        "document_read": {
+          "accuracy": 0.55,
+          "macro_f1_supported": 0.6781609195402298
+        },
+        "media_output": {
+          "accuracy": 0.85,
+          "macro_f1_supported": 0.4594594594594595
+        },
+        "project_access": {
+          "accuracy": 0.375,
+          "macro_f1_supported": 0.1851851851851852
+        },
+        "run_commands": {
+          "accuracy": 0.225,
+          "macro_f1_supported": 0.2702020202020202
+        },
+        "browser_use": {
+          "accuracy": 0.3,
+          "macro_f1_supported": 0.46153846153846156
+        },
+        "executor_intent": {
+          "accuracy": 0.55,
+          "macro_f1_supported": 0.14666666666666667
+        },
+        "orchestration": {
+          "accuracy": 0.25,
+          "macro_f1_supported": 0.17254901960784313
+        },
+        "schedule_intent": {
+          "accuracy": 0.925,
+          "macro_f1_supported": 0.3203463203463203
+        }
+      },
+      "languages": {
+        "en": {
+          "task_type": 0.2857142857142857,
+          "difficulty": 0.07142857142857142,
+          "web_search": 0.35714285714285715,
+          "input_modality": 0.14285714285714285,
+          "document_read": 0.5714285714285714,
+          "media_output": 0.9285714285714286,
+          "project_access": 0.2857142857142857,
+          "run_commands": 0.2857142857142857,
+          "browser_use": 0.2857142857142857,
+          "executor_intent": 0.42857142857142855,
+          "orchestration": 0.21428571428571427,
+          "schedule_intent": 0.9285714285714286
+        },
+        "fr": {
+          "task_type": 0.25,
+          "difficulty": 0.25,
+          "web_search": 0.16666666666666666,
+          "input_modality": 0.0,
+          "document_read": 0.5,
+          "media_output": 0.75,
+          "project_access": 0.3333333333333333,
+          "run_commands": 0.16666666666666666,
+          "browser_use": 0.08333333333333333,
+          "executor_intent": 0.6666666666666666,
+          "orchestration": 0.25,
+          "schedule_intent": 0.9166666666666666
+        },
+        "zh": {
+          "task_type": 0.35714285714285715,
+          "difficulty": 0.2857142857142857,
+          "web_search": 0.2857142857142857,
+          "input_modality": 0.07142857142857142,
+          "document_read": 0.5714285714285714,
+          "media_output": 0.8571428571428571,
+          "project_access": 0.5,
+          "run_commands": 0.21428571428571427,
+          "browser_use": 0.5,
+          "executor_intent": 0.5714285714285714,
+          "orchestration": 0.2857142857142857,
+          "schedule_intent": 0.9285714285714286
+        }
+      },
+      "mean_head_accuracy_optional": 0.5875
+    }
+  },
+  "data_sha256": "613ba816fa2eb254d484b475f3e37f1d2c443c72f3e455b90c239d07e5276372",
+  "model_dir": "laya-multilingual@1720e3e",
+  "device": "mps",
+  "load_seconds": 3.717,
+  "failures": 0,
+  "first_case_ms": 183.952,
+  "successful_p50_ms": 57.2,
+  "successful_p95_ms": 72.85
+}

@@ -1,0 +1,1997 @@
+[
+  {
+    "id": "V6_RLC-001",
+    "group_id": "V6_RLC-G001",
+    "family_id": "V6_RLC_F001",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "executor_assign",
+      "pasted_text",
+      "summary"
+    ],
+    "state": {
+      "message": "让 Orion 帮我把下面这段会议纪要整理成三条要点：本周确认了新版首页的配色；支付渠道下周二切换；客服排班从下月起改为两班倒，另外市场部要求周五前交活动预算。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Nova",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-002",
+    "group_id": "V6_RLC-G002",
+    "family_id": "V6_RLC_F002",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "executor_exclude",
+      "email_draft"
+    ],
+    "state": {
+      "message": "这次别用 Nova 了，换个人帮我写封邮件催房东修热水器，已经坏了三天，语气客气但要坚定。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Alex",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-003",
+    "group_id": "V6_RLC-G003",
+    "family_id": "V6_RLC_F003",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "executor_reassign",
+      "bugfix",
+      "run_tests"
+    ],
+    "state": {
+      "message": "Alex 那边太慢了，改给 Muse 接着修 src/billing.ts 里金额四舍五入的 bug，修完把单测跑一遍。",
+      "recent_context": "上一轮：已将「修复 src/billing.ts 金额舍入错误」分配给 Alex，状态：进行中。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Muse",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-004",
+    "group_id": "V6_RLC-G004",
+    "family_id": "V6_RLC_F004",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "executor_mention_only",
+      "weekly_report"
+    ],
+    "state": {
+      "message": "上次 Muse 写的那份周报格式挺清爽的，你照那个风格帮我写本周的：完成登录页改版，修了两个支付 bug，下周做消息推送。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-005",
+    "group_id": "V6_RLC-G005",
+    "family_id": "V6_RLC_F005",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "quoted_reference_none",
+      "translation"
+    ],
+    "state": {
+      "message": "把这条批注翻译成英文，我要转给海外的设计师。",
+      "recent_context": "",
+      "reference_text": "主管批注：请 Nova 重写这一段，语气太硬，客户读了会不舒服。",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-006",
+    "group_id": "V6_RLC-G006",
+    "family_id": "V6_RLC_F006",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "executor_unclear",
+      "vague_task"
+    ],
+    "state": {
+      "message": "季度那件事，给 Orion 或者 Nova 都行吧……我也说不好，你先别定。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Nova",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "unclear",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-007",
+    "group_id": "V6_RLC-G007",
+    "family_id": "V6_RLC_F007",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "executor_assign",
+      "recurring_monitor",
+      "status_page"
+    ],
+    "state": {
+      "message": "Have Nova check our payment vendor's public status page every weekday at 9am and ping me if anything shows degraded or red.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_RLC-008",
+    "group_id": "V6_RLC-G008",
+    "family_id": "V6_RLC_F008",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "executor_exclude",
+      "pdf_summary"
+    ],
+    "state": {
+      "message": "Don't loop Alex in on this one, he's on leave. Just give me five bullets on the termination and renewal terms in the attached contract.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Orion",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-009",
+    "group_id": "V6_RLC-G009",
+    "family_id": "V6_RLC_F009",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "executor_reassign",
+      "translation"
+    ],
+    "state": {
+      "message": "Actually take the translation off Muse and hand it to Orion, Muse is swamped. Same brief: Spanish version of the onboarding email below.\n\n\"Welcome aboard! Your account is ready. Click 'Get started' to set up your first project.\"",
+      "recent_context": "Previous turn: translation of onboarding email assigned to Muse.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-010",
+    "group_id": "V6_RLC-G010",
+    "family_id": "V6_RLC_F010",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "executor_mention_only",
+      "spreadsheet",
+      "churn"
+    ],
+    "state": {
+      "message": "Orion said last week our churn number looked off. Can you recompute monthly churn from the attached file and tell me whether he was right?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-011",
+    "group_id": "V6_RLC-G011",
+    "family_id": "V6_RLC_F011",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "quoted_reference_none",
+      "translation"
+    ],
+    "state": {
+      "message": "Translate this quote into German for our Berlin office.",
+      "recent_context": "",
+      "reference_text": "Client email: \"Please ask Muse to rewrite this paragraph before Friday, it reads too salesy.\"",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-012",
+    "group_id": "V6_RLC-G012",
+    "family_id": "V6_RLC_F012",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "executor_unclear",
+      "terse"
+    ],
+    "state": {
+      "message": "can one of them take it? not sure who",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "unclear",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-013",
+    "group_id": "V6_RLC-G013",
+    "family_id": "V6_RLC_F013",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "executor_assign",
+      "multi_module_refactor"
+    ],
+    "state": {
+      "message": "Confie à Muse la refonte du module de paiement : découpe src/payments en services séparés (facturation, remboursements, webhooks), mets à jour les tests et vérifie que toute la suite passe.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Orion",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-014",
+    "group_id": "V6_RLC-G014",
+    "family_id": "V6_RLC_F014",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "executor_exclude",
+      "speech_writing"
+    ],
+    "state": {
+      "message": "Surtout pas Orion pour celui-là. Écris-moi un discours de mariage de trois minutes pour mon frère, drôle mais touchant, il adore la voile.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-015",
+    "group_id": "V6_RLC-G015",
+    "family_id": "V6_RLC_F015",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "executor_reassign",
+      "web_research"
+    ],
+    "state": {
+      "message": "Finalement, passe ça à Alex plutôt qu'à Nova, et qu'il vérifie les montants actuels sur les sites officiels.",
+      "recent_context": "Tâche assignée à Nova : recherche sur les aides à la rénovation énergétique en 2026.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-016",
+    "group_id": "V6_RLC-G016",
+    "family_id": "V6_RLC_F016",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "executor_mention_only",
+      "explanation"
+    ],
+    "state": {
+      "message": "Nova m'a dit que tu t'y connais en tableaux croisés dynamiques. Explique-moi juste à quoi ça sert, en deux phrases.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-017",
+    "group_id": "V6_RLC-G017",
+    "family_id": "V6_RLC_F017",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "quoted_reference_none",
+      "translation"
+    ],
+    "state": {
+      "message": "Traduis cette remarque en anglais, c'est pour la cheffe de projet.",
+      "recent_context": "",
+      "reference_text": "« Demande à Alex de réécrire cette section, elle est beaucoup trop longue. » — commentaire de la relectrice",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-018",
+    "group_id": "V6_RLC-G018",
+    "family_id": "V6_RLC_F018",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "executor_unclear",
+      "context_carryover"
+    ],
+    "state": {
+      "message": "Alex ou Nova, peu importe… enfin non, peut-être Orion. Je te redis.",
+      "recent_context": "L'utilisateur a évoqué un script d'import CSV à écrire pour le projet, sans préciser le format.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Nova",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "no",
+      "executor_intent": "unclear",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-019",
+    "group_id": "V6_RLC-G019",
+    "family_id": "V6_RLC_F019",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "speech",
+      "tts"
+    ],
+    "state": {
+      "message": "把下面这段产品介绍配成女声普通话语音，语速稍慢一点，导出音频：「轻点一下，家里的灯光、空调和窗帘都听你的。」",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "speech",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-020",
+    "group_id": "V6_RLC-G020",
+    "family_id": "V6_RLC_F020",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "video_render",
+      "ffmpeg",
+      "run_commands"
+    ],
+    "state": {
+      "message": "用 ffmpeg 把这个视频的前 10 秒剪掉，压到 720p，导出一个新文件给我。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "video",
+      "document_read": "no",
+      "media_output": "video_render",
+      "project_access": "none",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-021",
+    "group_id": "V6_RLC-G021",
+    "family_id": "V6_RLC_F021",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "ignored_image",
+      "explanation"
+    ],
+    "state": {
+      "message": "截图不用看，传错了。直接给我讲讲 DNS 缓存是什么、为什么改了解析要等一会儿才生效。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-022",
+    "group_id": "V6_RLC-G022",
+    "family_id": "V6_RLC_F022",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "audio_input",
+      "transcription",
+      "todo"
+    ],
+    "state": {
+      "message": "把这段会议录音转成文字，然后按负责人列出待办事项。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-023",
+    "group_id": "V6_RLC-G023",
+    "family_id": "V6_RLC_F023",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "music",
+      "podcast_intro"
+    ],
+    "state": {
+      "message": "给我的播客做一段 15 秒的片头音乐，轻快的电子风，结尾留一点渐弱。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "music",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-024",
+    "group_id": "V6_RLC-G024",
+    "family_id": "V6_RLC_F024",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "video_generate",
+      "generative"
+    ],
+    "state": {
+      "message": "Generate a 6-second cinematic clip of a paper boat drifting down a rainy cobblestone street at dusk.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "video_generate",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-025",
+    "group_id": "V6_RLC-G025",
+    "family_id": "V6_RLC_F025",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "image_edit",
+      "photo_retouch"
+    ],
+    "state": {
+      "message": "Remove the coffee cup from the table and brighten everyone's faces a little. Keep the background as is.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "image_edit",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-026",
+    "group_id": "V6_RLC-G026",
+    "family_id": "V6_RLC_F026",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "mixed_media_output",
+      "launch_kit"
+    ],
+    "state": {
+      "message": "Put together a launch kit for our budgeting app: one hero image, a 20-second voiceover reading the tagline \"Know where every dollar goes,\" and a short upbeat background jingle.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "mixed",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-027",
+    "group_id": "V6_RLC-G027",
+    "family_id": "V6_RLC_F027",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "media_unclear",
+      "party_invite"
+    ],
+    "state": {
+      "message": "make something fun for the party invite? not sure if a picture or a little video, whatever works",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "unclear",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-028",
+    "group_id": "V6_RLC-G028",
+    "family_id": "V6_RLC_F028",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "mixed_input",
+      "image_and_audio",
+      "action_items"
+    ],
+    "state": {
+      "message": "Combine what's written on the whiteboard photo with what we discussed in the recording, and give me one deduplicated action-item list.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "mixed",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-029",
+    "group_id": "V6_RLC-G029",
+    "family_id": "V6_RLC_F029",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "video_render",
+      "python_moviepy",
+      "run_commands"
+    ],
+    "state": {
+      "message": "Écris et exécute un petit script Python avec moviepy pour concaténer intro.mp4 et outro.mp4 avec un fondu enchaîné d'une seconde, puis exporte en 1080p.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "video",
+      "document_read": "no",
+      "media_output": "video_render",
+      "project_access": "none",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-030",
+    "group_id": "V6_RLC-G030",
+    "family_id": "V6_RLC_F030",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "video_input",
+      "no_media_output"
+    ],
+    "state": {
+      "message": "Regarde cet extrait et dis-moi à quelle minute le but est marqué, et par quel numéro.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "video",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-031",
+    "group_id": "V6_RLC-G031",
+    "family_id": "V6_RLC_F031",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "ignored_audio",
+      "shopping_list"
+    ],
+    "state": {
+      "message": "Ignore le mémo vocal, je l'ai raté. Fais-moi juste une liste de courses pour une raclette pour six personnes.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-032",
+    "group_id": "V6_RLC-G032",
+    "family_id": "V6_RLC_F032",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "speech",
+      "poem_reading"
+    ],
+    "state": {
+      "message": "Lis ce poème avec une voix grave et posée, et donne-moi le fichier audio : « Demain, dès l'aube, à l'heure où blanchit la campagne… »",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "speech",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-033",
+    "group_id": "V6_RLC-G033",
+    "family_id": "V6_RLC_F033",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "browser_login",
+      "form_fill",
+      "pdf_read"
+    ],
+    "state": {
+      "message": "登录公司报销系统，把附件里这三张发票的金额和日期填进去，提交一笔差旅报销。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-034",
+    "group_id": "V6_RLC-G034",
+    "family_id": "V6_RLC_F034",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "public_search",
+      "tax_policy"
+    ],
+    "state": {
+      "message": "查一下今年个税专项附加扣除的标准有没有新调整，子女教育和赡养老人那两项现在各是多少？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-035",
+    "group_id": "V6_RLC-G035",
+    "family_id": "V6_RLC_F035",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "pdf_read",
+      "contract_review"
+    ],
+    "state": {
+      "message": "帮我看看这份租房合同里押金退还和提前解约的条款有没有坑。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-036",
+    "group_id": "V6_RLC-G036",
+    "family_id": "V6_RLC_F036",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "repo_read",
+      "no_modify"
+    ],
+    "state": {
+      "message": "看一下仓库里 src/router.ts 的路由优先级是怎么判断的，给我讲清楚就行，别改代码。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-037",
+    "group_id": "V6_RLC-G037",
+    "family_id": "V6_RLC_F037",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "pasted_text",
+      "classification"
+    ],
+    "state": {
+      "message": "下面是几条用户反馈，帮我分成 bug、需求、吐槽三类：\n1. 登录老是闪退\n2. 希望加个暗色模式\n3. 客服回复太慢了\n4. 导出 Excel 后中文乱码",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-038",
+    "group_id": "V6_RLC-G038",
+    "family_id": "V6_RLC_F038",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "browser_login",
+      "admin_portal"
+    ],
+    "state": {
+      "message": "Log into our store admin and change the flat shipping rate for Canada to $12, then save.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-039",
+    "group_id": "V6_RLC-G039",
+    "family_id": "V6_RLC_F039",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "public_search",
+      "travel_policy",
+      "citations"
+    ],
+    "state": {
+      "message": "What's the current visa-on-arrival policy for US passport holders visiting Indonesia? Cite official government sources, not travel blogs.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-040",
+    "group_id": "V6_RLC-G040",
+    "family_id": "V6_RLC_F040",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "repo_read",
+      "docs_drift"
+    ],
+    "state": {
+      "message": "Go through the README and the docs folder in our repo and tell me which setup steps no longer match package.json. Just a list, I'll fix them myself.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-041",
+    "group_id": "V6_RLC-G041",
+    "family_id": "V6_RLC_F041",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "spreadsheet_read",
+      "quick_lookup"
+    ],
+    "state": {
+      "message": "Which department went over budget in Q2?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-042",
+    "group_id": "V6_RLC-G042",
+    "family_id": "V6_RLC_F042",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "browser_login",
+      "download_certificate"
+    ],
+    "state": {
+      "message": "Connecte-toi à mon espace assurance maladie et télécharge l'attestation de droits la plus récente.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-043",
+    "group_id": "V6_RLC-G043",
+    "family_id": "V6_RLC_F043",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "public_search",
+      "opening_hours"
+    ],
+    "state": {
+      "message": "Quels sont les horaires du musée d'Orsay ce dimanche ? Y a-t-il une nocturne cette semaine ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-044",
+    "group_id": "V6_RLC-G044",
+    "family_id": "V6_RLC_F044",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "pdf_read",
+      "summary"
+    ],
+    "state": {
+      "message": "Résume la partie « Facteurs de risque » de ce rapport en cinq points, sans jargon.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-045",
+    "group_id": "V6_RLC-G045",
+    "family_id": "V6_RLC_F045",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "repo_read",
+      "explain_code"
+    ],
+    "state": {
+      "message": "Dans le dépôt, explique-moi comment fonctionne l'invalidation du cache dans src/cache/store.ts. Ne modifie rien.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-046",
+    "group_id": "V6_RLC-G046",
+    "family_id": "V6_RLC_F046",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "pasted_text",
+      "no_web_despite_site_mention"
+    ],
+    "state": {
+      "message": "Voici le texte que j'ai copié du site de la mairie : « Les inscriptions scolaires pour la rentrée ouvrent le 15 janvier et se font uniquement sur rendez-vous, munis d'un justificatif de domicile de moins de trois mois. » Résume-le en une phrase.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-047",
+    "group_id": "V6_RLC-G047",
+    "family_id": "V6_RLC_F047",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "mixed",
+      "research_code_writing",
+      "multi_option_comparison"
+    ],
+    "state": {
+      "message": "先查一下三家主流云厂商现在 GPU 按需实例的价格，再写个 Python 脚本跑出对比图，最后起草一段给老板的推荐说明，要写清楚各自的坑。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-048",
+    "group_id": "V6_RLC-G048",
+    "family_id": "V6_RLC_F048",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "unclear",
+      "ultra_vague"
+    ],
+    "state": {
+      "message": "那个，弄一下呗",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "unclear",
+      "input_modality": "text",
+      "document_read": "unclear",
+      "media_output": "unclear",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "unclear",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-049",
+    "group_id": "V6_RLC-G049",
+    "family_id": "V6_RLC_F049",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "difficulty_unclear",
+      "migration"
+    ],
+    "state": {
+      "message": "帮我把项目迁移到新框架。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-050",
+    "group_id": "V6_RLC-G050",
+    "family_id": "V6_RLC_F050",
+    "category": "rare_labels_and_contrasts",
+    "language": "zh",
+    "tags": [
+      "mixed",
+      "analysis_translation",
+      "spreadsheet"
+    ],
+    "state": {
+      "message": "分析一下这个表里各区域的销售趋势，挑出两个异常点，再把结论翻译成英文摘要给海外同事看（只要文案，我自己发）。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-051",
+    "group_id": "V6_RLC-G051",
+    "family_id": "V6_RLC_F051",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "mixed",
+      "code_fix_plus_copy"
+    ],
+    "state": {
+      "message": "Fix the failing test in tests/test_parser.py, then write a one-line changelog entry and a short post announcing the fix. Don't publish anything.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-052",
+    "group_id": "V6_RLC-G052",
+    "family_id": "V6_RLC_F052",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "unclear",
+      "no_context"
+    ],
+    "state": {
+      "message": "Same as last time but better.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "unclear",
+      "input_modality": "text",
+      "document_read": "unclear",
+      "media_output": "unclear",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "unclear",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-053",
+    "group_id": "V6_RLC-G053",
+    "family_id": "V6_RLC_F053",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "difficulty_unclear",
+      "writing"
+    ],
+    "state": {
+      "message": "Write the report.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "unclear",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-054",
+    "group_id": "V6_RLC-G054",
+    "family_id": "V6_RLC_F054",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "mixed",
+      "trip_planning",
+      "budget",
+      "swarm"
+    ],
+    "state": {
+      "message": "Plan a 5-day Kyoto trip for four adults in early April, total under $6k. Research ryokans with availability, check current rail pass prices, build a day-by-day itinerary, and give me a budget breakdown table.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-055",
+    "group_id": "V6_RLC-G055",
+    "family_id": "V6_RLC_F055",
+    "category": "rare_labels_and_contrasts",
+    "language": "en",
+    "tags": [
+      "unclear",
+      "attachment_present"
+    ],
+    "state": {
+      "message": "can you handle the thing with the deck?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "unclear",
+      "input_modality": "text",
+      "document_read": "unclear",
+      "media_output": "unclear",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-056",
+    "group_id": "V6_RLC-G056",
+    "family_id": "V6_RLC_F056",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "mixed",
+      "translation_plus_image"
+    ],
+    "state": {
+      "message": "Traduis l'article ci-dessous en anglais, puis génère une image d'illustration au format carré pour le post.\n\n« Le vélo cargo s'impose peu à peu dans les centres-villes : livraisons, trajets d'école, courses… »",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "image_create",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-057",
+    "group_id": "V6_RLC-G057",
+    "family_id": "V6_RLC_F057",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "unclear",
+      "no_object"
+    ],
+    "state": {
+      "message": "Tu peux regarder ça ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "unclear",
+      "input_modality": "unclear",
+      "document_read": "unclear",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "unclear",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-058",
+    "group_id": "V6_RLC-G058",
+    "family_id": "V6_RLC_F058",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "difficulty_unclear",
+      "automation"
+    ],
+    "state": {
+      "message": "Automatise mes factures.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "unclear",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "unclear",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-059",
+    "group_id": "V6_RLC-G059",
+    "family_id": "V6_RLC_F059",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "mixed",
+      "research_code_legal_note"
+    ],
+    "state": {
+      "message": "Vérifie les recommandations actuelles de la CNIL sur les bannières cookies, compare-les avec notre composant src/ui/CookieBanner.tsx, corrige le code si besoin et rédige une note d'une page pour le service juridique.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_RLC-060",
+    "group_id": "V6_RLC-G060",
+    "family_id": "V6_RLC_F060",
+    "category": "rare_labels_and_contrasts",
+    "language": "fr",
+    "tags": [
+      "difficulty_unclear",
+      "presentation"
+    ],
+    "state": {
+      "message": "Prépare la présentation pour jeudi.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "unclear",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  }
+]

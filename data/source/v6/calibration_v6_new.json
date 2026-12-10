@@ -1,0 +1,3021 @@
+[
+  {
+    "id": "CAL6-001",
+    "group_id": "CAL6-G001",
+    "family_id": "CAL6_F001",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "everyday",
+      "cooking",
+      "direct"
+    ],
+    "state": {
+      "message": "番茄炒蛋到底是先炒蛋还是先炒番茄？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-002",
+    "group_id": "CAL6-G002",
+    "family_id": "CAL6_F002",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "everyday",
+      "image_input",
+      "split_bill"
+    ],
+    "state": {
+      "message": "帮我看看这张小票总共花了多少，三个人平摊每人多少钱？服务费也要算进去。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-003",
+    "group_id": "CAL6-G003",
+    "family_id": "CAL6_F003",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "everyday",
+      "travel",
+      "weather",
+      "web"
+    ],
+    "state": {
+      "message": "下周二到周四去成都出差，帮我查一下那几天的天气，再按天气列个带衣服的清单。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-004",
+    "group_id": "CAL6-G004",
+    "family_id": "CAL6_F004",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "everyday",
+      "writing",
+      "message_draft"
+    ],
+    "state": {
+      "message": "帮我给房东写段微信，说下个月房租要晚五天交，语气客气一点，别显得找借口。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-005",
+    "group_id": "CAL6-G005",
+    "family_id": "CAL6_F005",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "everyday",
+      "document",
+      "contract"
+    ],
+    "state": {
+      "message": "合同里关于押金退还的条款在哪？帮我找出来用大白话解释一下，有没有对我不利的地方。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-006",
+    "group_id": "CAL6-G006",
+    "family_id": "CAL6_F006",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "everyday",
+      "audio_input",
+      "meeting_notes"
+    ],
+    "state": {
+      "message": "这是今天下午的会议录音，整理成纪要，最后单独列出每个人的待办。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-007",
+    "group_id": "CAL6-G007",
+    "family_id": "CAL6_F007",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "everyday",
+      "image_edit",
+      "photo"
+    ],
+    "state": {
+      "message": "把这张全家福背景里那两个路人P掉，其他别动。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "image_edit",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-008",
+    "group_id": "CAL6-G008",
+    "family_id": "CAL6_F008",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "everyday",
+      "music",
+      "birthday"
+    ],
+    "state": {
+      "message": "女儿下周六过五岁生日，给她做一首30秒左右的生日歌，歌词里要有她的小名「小雨」，欢快一点。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "music",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-009",
+    "group_id": "CAL6-G009",
+    "family_id": "CAL6_F009",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "unclear",
+      "ambiguous_attachment"
+    ],
+    "state": {
+      "message": "这个你看一下",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "unclear",
+      "document_read": "unclear",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-010",
+    "group_id": "CAL6-G010",
+    "family_id": "CAL6_F010",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "everyday",
+      "translation",
+      "japanese"
+    ],
+    "state": {
+      "message": "翻成日语，商务一点：「感谢您的耐心等待，货物将于明天发出。」",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-011",
+    "group_id": "CAL6-G011",
+    "family_id": "CAL6_F011",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "coding",
+      "tests",
+      "fix"
+    ],
+    "state": {
+      "message": "跑一下 npm test，看哪些用例挂了，能修的直接修掉，修完再跑一遍确认。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-012",
+    "group_id": "CAL6-G012",
+    "family_id": "CAL6_F012",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "coding",
+      "read_only",
+      "explain"
+    ],
+    "state": {
+      "message": "src/router.ts 里 resolveRoute 这个函数是干嘛的？给我讲讲它的调用链，不用改。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-013",
+    "group_id": "CAL6-G013",
+    "family_id": "CAL6_F013",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "coding",
+      "security_audit",
+      "swarm"
+    ],
+    "state": {
+      "message": "把仓库里认证、支付、通知三个模块分别做一次安全审计，出一份汇总报告，高危问题直接修掉并跑全量测试。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-014",
+    "group_id": "CAL6-G014",
+    "family_id": "CAL6_F014",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "pug_pack",
+      "assign",
+      "spreadsheet"
+    ],
+    "state": {
+      "message": "让 Orion 把这份三季度销售表做个透视分析，按区域和品类各出一张图，再写三句结论。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-015",
+    "group_id": "CAL6-G015",
+    "family_id": "CAL6_F015",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "pug_pack",
+      "exclude",
+      "translation"
+    ],
+    "state": {
+      "message": "这次别让 Nova 做了，她上次漏了两段。把产品手册翻成英文，术语表在第一页。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-016",
+    "group_id": "CAL6-G016",
+    "family_id": "CAL6_F016",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "pug_pack",
+      "mention_only"
+    ],
+    "state": {
+      "message": "Alex 是不是擅长做竞品分析这类活？随便问问。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-017",
+    "group_id": "CAL6-G017",
+    "family_id": "CAL6_F017",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "pug_pack",
+      "deep_research",
+      "fact_check",
+      "swarm"
+    ],
+    "state": {
+      "message": "做一份比亚迪、蔚来、小鹏2026年前三季度的对比研究：销量、毛利率、海外布局三块，每个数字都要找两个独立来源交叉核对，核不上的标出来。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-018",
+    "group_id": "CAL6-G018",
+    "family_id": "CAL6_F018",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "pug_pack",
+      "direct_contrast"
+    ],
+    "state": {
+      "message": "用一句话解释毛利率是什么。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-019",
+    "group_id": "CAL6-G019",
+    "family_id": "CAL6_F019",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "pug_pack",
+      "reassign",
+      "image_create"
+    ],
+    "state": {
+      "message": "Muse 那边排满了，海报换给 Nova 做吧，内容不变：秋季读书会，A3 竖版，暖色调。",
+      "recent_context": "刚才已把读书会海报设计派给 Muse。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "image_create",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-020",
+    "group_id": "CAL6-G020",
+    "family_id": "CAL6_F020",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "pug_pack",
+      "executor_unclear"
+    ],
+    "state": {
+      "message": "这个交给他们俩其中一个吧，看谁有空。",
+      "recent_context": "用户上传了 budget.xlsx，希望把各部门年度预算汇总成一页总表。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "unclear",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-021",
+    "group_id": "CAL6-G021",
+    "family_id": "CAL6_F021",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "bot",
+      "recurring",
+      "logs"
+    ],
+    "state": {
+      "message": "以后每天早上八点，把 logs/ 目录里前一天的错误日志按类型汇总一下发给我。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "CAL6-022",
+    "group_id": "CAL6-G022",
+    "family_id": "CAL6_F022",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "bot",
+      "once",
+      "reminder"
+    ],
+    "state": {
+      "message": "明天下午三点提醒我给牙医打电话改约。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "CAL6-023",
+    "group_id": "CAL6-G023",
+    "family_id": "CAL6_F023",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "bot",
+      "conceptual",
+      "cron"
+    ],
+    "state": {
+      "message": "cron 表达式 0 9 * * 1-5 是什么意思？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-024",
+    "group_id": "CAL6-G024",
+    "family_id": "CAL6_F024",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "bot",
+      "price_monitor",
+      "recurring"
+    ],
+    "state": {
+      "message": "每周一帮我看看那款27寸4K显示器在几个大电商平台上的价格，降到1500以下就告诉我。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "CAL6-025",
+    "group_id": "CAL6-G025",
+    "family_id": "CAL6_F025",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "bot",
+      "once",
+      "proofread"
+    ],
+    "state": {
+      "message": "周五下班前帮我过一遍这份报告的错别字，标出来发我就行，不用现在弄。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "CAL6-026",
+    "group_id": "CAL6-G026",
+    "family_id": "CAL6_F026",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "bot",
+      "trigger",
+      "always_on"
+    ],
+    "state": {
+      "message": "做个群机器人：只要有人在群里发「报销」两个字，就自动回复报销流程和表格下载说明。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "CAL6-027",
+    "group_id": "CAL6-G027",
+    "family_id": "CAL6_F027",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "bot",
+      "weekly_report",
+      "swarm",
+      "fact_check"
+    ],
+    "state": {
+      "message": "每周日晚上给我出一份AI芯片行业周报：新闻、融资、论文各一节，所有事实都要再找一个来源核对一遍。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "CAL6-028",
+    "group_id": "CAL6-G028",
+    "family_id": "CAL6_F028",
+    "category": "calibration_v6_new",
+    "language": "zh",
+    "tags": [
+      "bot",
+      "cancel_schedule",
+      "none"
+    ],
+    "state": {
+      "message": "上次设的那个每天喝水提醒帮我关掉吧，太烦了。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-029",
+    "group_id": "CAL6-G029",
+    "family_id": "CAL6_F029",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "everyday",
+      "cooking",
+      "direct"
+    ],
+    "state": {
+      "message": "Out of buttermilk — what can I use instead for pancakes?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-030",
+    "group_id": "CAL6-G030",
+    "family_id": "CAL6_F030",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "everyday",
+      "video_input",
+      "media_mixed"
+    ],
+    "state": {
+      "message": "Cut this down to a 60-second highlight reel — mostly the beach and sunset shots — and generate an upbeat instrumental track to go under it.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "video",
+      "document_read": "no",
+      "media_output": "mixed",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-031",
+    "group_id": "CAL6-G031",
+    "family_id": "CAL6_F031",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "everyday",
+      "speech",
+      "tts"
+    ],
+    "state": {
+      "message": "Turn this into an mp3 I can listen to on my commute, calm voice please: \"Today's priorities are the vendor call, the Q4 forecast review, and finishing the onboarding deck.\"",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "speech",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-032",
+    "group_id": "CAL6-G032",
+    "family_id": "CAL6_F032",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "everyday",
+      "mixed_input",
+      "insurance"
+    ],
+    "state": {
+      "message": "Based on my policy and this photo of the dent, does it look like the claim would be covered, and what's my deductible?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "mixed",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-033",
+    "group_id": "CAL6-G033",
+    "family_id": "CAL6_F033",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "everyday",
+      "trip_planning",
+      "swarm",
+      "budget"
+    ],
+    "state": {
+      "message": "Plan a 10-day Japan trip for a family of four (kids 7 and 11) in early April, under $8,000 total excluding flights. Mix Tokyo, Kyoto and one rural onsen night. I need rail pass math, when bookings open for each place, and a day-by-day budget.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-034",
+    "group_id": "CAL6-G034",
+    "family_id": "CAL6_F034",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "everyday",
+      "browser",
+      "booking"
+    ],
+    "state": {
+      "message": "Grab me a table for two at Luca's this Friday around 7 through their online reservation form. Window seat if they offer it.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-035",
+    "group_id": "CAL6-G035",
+    "family_id": "CAL6_F035",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "everyday",
+      "video_generate"
+    ],
+    "state": {
+      "message": "Make a 15-second animated clip of a paper boat drifting down a rainy cobblestone street at night.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "video_generate",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-036",
+    "group_id": "CAL6-G036",
+    "family_id": "CAL6_F036",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "coding",
+      "refactor",
+      "tests"
+    ],
+    "state": {
+      "message": "Swap moment for Temporal in src/utils/date.ts and fix any callers that break. Run the test suite before you call it done.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-037",
+    "group_id": "CAL6-G037",
+    "family_id": "CAL6_F037",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "coding",
+      "git",
+      "direct"
+    ],
+    "state": {
+      "message": "Why does git rebase -i keep saying \"cannot rebase: you have unstaged changes\" when git status looks almost clean?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-038",
+    "group_id": "CAL6-G038",
+    "family_id": "CAL6_F038",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "coding",
+      "dependencies",
+      "cve"
+    ],
+    "state": {
+      "message": "Run an audit on our package.json deps, cross-check anything flagged against the current advisories, and tell me which ones actually need bumping. Don't change anything yet.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-039",
+    "group_id": "CAL6-G039",
+    "family_id": "CAL6_F039",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "pug_pack",
+      "assign",
+      "draft_review",
+      "swarm"
+    ],
+    "state": {
+      "message": "Have Alex draft the grant proposal from my notes, then get Nova to independently review it against the funder's guidelines and flag anything non-compliant.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Orion",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-040",
+    "group_id": "CAL6-G040",
+    "family_id": "CAL6_F040",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "pug_pack",
+      "direct_contrast",
+      "grammar"
+    ],
+    "state": {
+      "message": "Quick one: \"the change will ___ everyone\" — affect or effect?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-041",
+    "group_id": "CAL6-G041",
+    "family_id": "CAL6_F041",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "pug_pack",
+      "exclude",
+      "summary"
+    ],
+    "state": {
+      "message": "Leave Orion out of this one. Just give me the board minutes in five bullets.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-042",
+    "group_id": "CAL6-G042",
+    "family_id": "CAL6_F042",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "pug_pack",
+      "comparison",
+      "swarm"
+    ],
+    "state": {
+      "message": "Our 6-person research lab needs a shared notes tool. Compare Notion, Obsidian, Logseq and Capacities on pricing, offline sync, real-time collaboration and plugin ecosystem, then recommend one with reasons.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-043",
+    "group_id": "CAL6-G043",
+    "family_id": "CAL6_F043",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "pug_pack",
+      "quoted_executor",
+      "none"
+    ],
+    "state": {
+      "message": "Summarize this retro note in two sentences for the team channel.",
+      "recent_context": "",
+      "reference_text": "Sprint 41 retro: the migration took longer than planned. Orion handled the schema changes, and the rollback plan was never tested. Next sprint we'll add a dry-run step and timebox spikes to two days.",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-044",
+    "group_id": "CAL6-G044",
+    "family_id": "CAL6_F044",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "unclear",
+      "vague_reference"
+    ],
+    "state": {
+      "message": "Can you do the thing from yesterday again but bigger?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "unclear",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "unclear",
+      "project_access": "unclear",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-045",
+    "group_id": "CAL6-G045",
+    "family_id": "CAL6_F045",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "bot",
+      "recurring",
+      "csv_summary"
+    ],
+    "state": {
+      "message": "Every Friday at 5pm, take the week's closed tickets from support_export.csv in the shared folder and send me a summary by category and average resolution time.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "CAL6-046",
+    "group_id": "CAL6-G046",
+    "family_id": "CAL6_F046",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "bot",
+      "once",
+      "deploy_check"
+    ],
+    "state": {
+      "message": "In two hours, check whether the staging deploy finished and ping me either way.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "unclear",
+      "browser_use": "unclear",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "CAL6-047",
+    "group_id": "CAL6-G047",
+    "family_id": "CAL6_F047",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "bot",
+      "conceptual",
+      "webhook"
+    ],
+    "state": {
+      "message": "For a chat bot, when would I use webhooks vs polling? Pros and cons, short.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-048",
+    "group_id": "CAL6-G048",
+    "family_id": "CAL6_F048",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "bot",
+      "recurring",
+      "browser",
+      "file_organize"
+    ],
+    "state": {
+      "message": "On the 1st of every month, log into the utility portal, download the latest bill PDF and save it into bills/ named by month.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "CAL6-049",
+    "group_id": "CAL6-G049",
+    "family_id": "CAL6_F049",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "bot",
+      "trigger",
+      "incidents"
+    ],
+    "state": {
+      "message": "Set up a bot that watches the #incidents channel and opens a ticket automatically whenever someone posts SEV1.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "CAL6-050",
+    "group_id": "CAL6-G050",
+    "family_id": "CAL6_F050",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "bot",
+      "self_correction",
+      "recurring"
+    ],
+    "state": {
+      "message": "Remind me on Dec 24 to call grandma — actually no, make it every Sunday at 6pm instead.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "CAL6-051",
+    "group_id": "CAL6-G051",
+    "family_id": "CAL6_F051",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "everyday",
+      "image_input",
+      "simple"
+    ],
+    "state": {
+      "message": "What breed do you think this is?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-052",
+    "group_id": "CAL6-G052",
+    "family_id": "CAL6_F052",
+    "category": "calibration_v6_new",
+    "language": "en",
+    "tags": [
+      "everyday",
+      "audio_input",
+      "mixed_task"
+    ],
+    "state": {
+      "message": "Transcribe this interview, translate it into Spanish, and pull the three statistics she cites into a small table.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-053",
+    "group_id": "CAL6-G053",
+    "family_id": "CAL6_F053",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "coding",
+      "tests",
+      "diagnose"
+    ],
+    "state": {
+      "message": "Tu peux lancer pytest -k paiement et m'expliquer pourquoi ça plante ? Ne touche à rien pour l'instant.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-054",
+    "group_id": "CAL6-G054",
+    "family_id": "CAL6_F054",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "coding",
+      "explain",
+      "direct"
+    ],
+    "state": {
+      "message": "Explique-moi vite fait la différence entre let et const en JS.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-055",
+    "group_id": "CAL6-G055",
+    "family_id": "CAL6_F055",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "coding",
+      "migration",
+      "swarm"
+    ],
+    "state": {
+      "message": "On migre tout le backend d'Express vers Fastify : routes, middlewares, gestion d'erreurs et tests. Fais-le module par module et vérifie que la CI repasse au vert à la fin.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-056",
+    "group_id": "CAL6-G056",
+    "family_id": "CAL6_F056",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "everyday",
+      "file_organize",
+      "write"
+    ],
+    "state": {
+      "message": "Range-moi le dossier assets/ : classe les images par année dans des sous-dossiers, d'après la date dans le nom de fichier.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-057",
+    "group_id": "CAL6-G057",
+    "family_id": "CAL6_F057",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "coding",
+      "snippet",
+      "direct"
+    ],
+    "state": {
+      "message": "Écris-moi un petit script bash qui renomme tous les .jpeg en .jpg dans le dossier courant. Juste le script, je le lancerai moi-même.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-058",
+    "group_id": "CAL6-G058",
+    "family_id": "CAL6_F058",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "coding",
+      "edit",
+      "retry"
+    ],
+    "state": {
+      "message": "Dans src/api/client.ts, ajoute un retry avec backoff exponentiel sur les 503, trois tentatives max.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-059",
+    "group_id": "CAL6-G059",
+    "family_id": "CAL6_F059",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "coding",
+      "docs_lookup",
+      "web"
+    ],
+    "state": {
+      "message": "Va voir la doc officielle de la dernière version de Vite et dis-moi si notre vite.config.ts utilise des options dépréciées.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-060",
+    "group_id": "CAL6-G060",
+    "family_id": "CAL6_F060",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "coding",
+      "screenshot",
+      "ambiguous_scope"
+    ],
+    "state": {
+      "message": "J'ai cette erreur au build depuis ce matin, une idée ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-061",
+    "group_id": "CAL6-G061",
+    "family_id": "CAL6_F061",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "everyday",
+      "cooking",
+      "direct"
+    ],
+    "state": {
+      "message": "C'est quoi le secret d'une vraie tarte Tatin qui ne colle pas au moule ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-062",
+    "group_id": "CAL6-G062",
+    "family_id": "CAL6_F062",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "everyday",
+      "proofread",
+      "inline"
+    ],
+    "state": {
+      "message": "Corrige les fautes sans changer le ton : « Madame, Monsieur, je me permet de vous adresser ma candidature pour le poste d'assistante de gestion, ayant acquis trois ans d'expériences dans le secteur logistique. »",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-063",
+    "group_id": "CAL6-G063",
+    "family_id": "CAL6_F063",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "everyday",
+      "bill_compare",
+      "documents"
+    ],
+    "state": {
+      "message": "Ma facture d'électricité me paraît bien plus salée que d'habitude. Tu peux comparer avec celle du mois dernier et me dire d'où vient l'écart ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-064",
+    "group_id": "CAL6-G064",
+    "family_id": "CAL6_F064",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "everyday",
+      "image_edit"
+    ],
+    "state": {
+      "message": "Retouche cette photo : éclaircis un peu le visage et enlève les yeux rouges.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "image_edit",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-065",
+    "group_id": "CAL6-G065",
+    "family_id": "CAL6_F065",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "everyday",
+      "opening_hours",
+      "web"
+    ],
+    "state": {
+      "message": "Le musée d'Orsay est ouvert ce dimanche ? Et jusqu'à quelle heure ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-066",
+    "group_id": "CAL6-G066",
+    "family_id": "CAL6_F066",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "everyday",
+      "slideshow",
+      "media_mixed"
+    ],
+    "state": {
+      "message": "Fais-moi une petite vidéo de 20 secondes avec les photos du dossier vacances/, et ajoute une voix off qui dit « Souvenirs de Bretagne, été 2026 ».",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "mixed",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-067",
+    "group_id": "CAL6-G067",
+    "family_id": "CAL6_F067",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "pug_pack",
+      "assign",
+      "press_release"
+    ],
+    "state": {
+      "message": "Confie la rédaction du communiqué de presse à Muse, à partir des notes de lancement ci-jointes. Une page, ton sobre.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-068",
+    "group_id": "CAL6-G068",
+    "family_id": "CAL6_F068",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "pug_pack",
+      "reassign",
+      "seo"
+    ],
+    "state": {
+      "message": "Finalement c'est Alex qui reprend l'audit SEO du site vitrine, pas Orion. Même périmètre.",
+      "recent_context": "Audit SEO du site vitrine (pages publiques) assigné à Orion hier.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-069",
+    "group_id": "CAL6-G069",
+    "family_id": "CAL6_F069",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "pug_pack",
+      "comparison",
+      "swarm",
+      "insurance"
+    ],
+    "state": {
+      "message": "Je dois choisir une mutuelle pour un couple avec un enfant. Compare quatre grands acteurs sur l'optique, le dentaire et les tarifs 2027, avec des sources vérifiées pour chaque chiffre, puis dis-moi lequel tu prendrais.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-070",
+    "group_id": "CAL6-G070",
+    "family_id": "CAL6_F070",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "pug_pack",
+      "direct_contrast"
+    ],
+    "state": {
+      "message": "Un PER, c'est quoi, en deux phrases ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-071",
+    "group_id": "CAL6-G071",
+    "family_id": "CAL6_F071",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "pug_pack",
+      "exclude",
+      "file_edit"
+    ],
+    "state": {
+      "message": "Nova, laisse tomber celui-là. Corrige juste le titre de rapport.docx dans le dossier partagé, il manque l'année.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-072",
+    "group_id": "CAL6-G072",
+    "family_id": "CAL6_F072",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "pug_pack",
+      "mention_only"
+    ],
+    "state": {
+      "message": "Orion avait fait du bon boulot sur le dernier rapport, non ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-073",
+    "group_id": "CAL6-G073",
+    "family_id": "CAL6_F073",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "pug_pack",
+      "long_doc",
+      "review",
+      "swarm"
+    ],
+    "state": {
+      "message": "Rédige un livre blanc d'une vingtaine de pages sur la facturation électronique obligatoire en France, calendrier 2026-2027 inclus, puis fais-le relire par un second agent qui vérifie chaque référence légale.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-074",
+    "group_id": "CAL6-G074",
+    "family_id": "CAL6_F074",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "pug_pack",
+      "event_planning",
+      "swarm",
+      "budget"
+    ],
+    "state": {
+      "message": "Organise un séminaire de deux jours pour 15 personnes autour de Lyon en mars, budget 12 000 € tout compris : salle, hébergement, une activité d'équipe et le transport depuis Paris. Propose deux scénarios chiffrés.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-075",
+    "group_id": "CAL6-G075",
+    "family_id": "CAL6_F075",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "bot",
+      "recurring",
+      "issues_digest"
+    ],
+    "state": {
+      "message": "Tous les lundis à 9h, envoie-moi un résumé des issues ouvertes sur le dépôt, triées par label, via la CLI gh.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "CAL6-076",
+    "group_id": "CAL6-G076",
+    "family_id": "CAL6_F076",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "bot",
+      "once",
+      "reminder"
+    ],
+    "state": {
+      "message": "Rappelle-moi jeudi à 18h de passer chercher le pain.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "CAL6-077",
+    "group_id": "CAL6-G077",
+    "family_id": "CAL6_F077",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "bot",
+      "conceptual",
+      "discord"
+    ],
+    "state": {
+      "message": "Comment on fait un bot Discord qui répond aux messages ? Juste le principe, pas de code.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-078",
+    "group_id": "CAL6-G078",
+    "family_id": "CAL6_F078",
+    "category": "calibration_v6_new",
+    "language": "fr",
+    "tags": [
+      "bot",
+      "price_monitor",
+      "recurring",
+      "travel"
+    ],
+    "state": {
+      "message": "Surveille le prix d'un aller Paris–Lisbonne pour le 14 février et préviens-moi dès qu'il passe sous 90 €.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "CAL6-079",
+    "group_id": "CAL6-G079",
+    "family_id": "CAL6_F079",
+    "category": "calibration_v6_new",
+    "language": "cs",
+    "tags": [
+      "bot",
+      "once",
+      "backup",
+      "code_switch"
+    ],
+    "state": {
+      "message": "Ce soir à 23h, run le backup avec scripts/backup.sh, et si ça fail, ping-moi direct.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "CAL6-080",
+    "group_id": "CAL6-G080",
+    "family_id": "CAL6_F080",
+    "category": "calibration_v6_new",
+    "language": "cs",
+    "tags": [
+      "bot",
+      "recurring",
+      "image_create",
+      "code_switch"
+    ],
+    "state": {
+      "message": "每天早上 generate 一张 word of the day 的 illustration 发给我，style 要统一。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "image_create",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "CAL6-081",
+    "group_id": "CAL6-G081",
+    "family_id": "CAL6_F081",
+    "category": "calibration_v6_new",
+    "language": "cs",
+    "tags": [
+      "coding",
+      "inline_trace",
+      "direct",
+      "code_switch"
+    ],
+    "state": {
+      "message": "帮我 debug 一下这个，不用跑代码 just tell me why：TypeError: Cannot read properties of undefined (reading 'map') at renderList (src/list.tsx:12)",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-082",
+    "group_id": "CAL6-G082",
+    "family_id": "CAL6_F082",
+    "category": "calibration_v6_new",
+    "language": "cs",
+    "tags": [
+      "coding",
+      "config",
+      "read",
+      "code_switch"
+    ],
+    "state": {
+      "message": "Can you check le fichier config.yaml et me dire pourquoi le port est wrong ? Le serveur démarre sur 3000 au lieu de 8080.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-083",
+    "group_id": "CAL6-G083",
+    "family_id": "CAL6_F083",
+    "category": "calibration_v6_new",
+    "language": "cs",
+    "tags": [
+      "everyday",
+      "video_input",
+      "video_render",
+      "code_switch"
+    ],
+    "state": {
+      "message": "把这个 standup 录像剪成 3 分钟的 highlights，加上中文字幕。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "video",
+      "document_read": "no",
+      "media_output": "video_render",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-084",
+    "group_id": "CAL6-G084",
+    "family_id": "CAL6_F084",
+    "category": "calibration_v6_new",
+    "language": "cs",
+    "tags": [
+      "pug_pack",
+      "assign",
+      "research",
+      "code_switch"
+    ],
+    "state": {
+      "message": "Hey，让 Orion 去 research 一下 EU AI Act 最新的 enforcement timeline，Nova 这次别参与。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Nova",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-085",
+    "group_id": "CAL6-G085",
+    "family_id": "CAL6_F085",
+    "category": "calibration_v6_new",
+    "language": "cs",
+    "tags": [
+      "everyday",
+      "advice",
+      "direct",
+      "code_switch"
+    ],
+    "state": {
+      "message": "C'est quoi le meilleur moyen de 学中文 quickly quand on bosse à plein temps ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-086",
+    "group_id": "CAL6-G086",
+    "family_id": "CAL6_F086",
+    "category": "calibration_v6_new",
+    "language": "cs",
+    "tags": [
+      "bot",
+      "recurring",
+      "ci",
+      "code_switch"
+    ],
+    "state": {
+      "message": "每周五下午 run 一下 lint 和 unit tests，fail 了就 open an issue 并附上失败日志。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "CAL6-087",
+    "group_id": "CAL6-G087",
+    "family_id": "CAL6_F087",
+    "category": "calibration_v6_new",
+    "language": "cs",
+    "tags": [
+      "everyday",
+      "poem",
+      "direct",
+      "code_switch"
+    ],
+    "state": {
+      "message": "Écris un court poème in English pour un collègue qui part à la retraite, avec une petite phrase en chinois à la fin, genre 一路顺风.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-088",
+    "group_id": "CAL6-G088",
+    "family_id": "CAL6_F088",
+    "category": "calibration_v6_new",
+    "language": "cs",
+    "tags": [
+      "coding",
+      "monorepo",
+      "swarm",
+      "code_switch"
+    ],
+    "state": {
+      "message": "Audit the whole monorepo — frontend、API 和 data pipeline 三块 — 找出所有 dead code 并重构掉, then run the full test suite and report.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-089",
+    "group_id": "CAL6-G089",
+    "family_id": "CAL6_F089",
+    "category": "calibration_v6_new",
+    "language": "cs",
+    "tags": [
+      "data",
+      "spreadsheet",
+      "code_switch"
+    ],
+    "state": {
+      "message": "这个 Excel 帮我 clean 一下 duplicates，然后 make a pivot by region，导出一份新的。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "CAL6-090",
+    "group_id": "CAL6-G090",
+    "family_id": "CAL6_F090",
+    "category": "calibration_v6_new",
+    "language": "cs",
+    "tags": [
+      "bot",
+      "once",
+      "flight_status",
+      "code_switch"
+    ],
+    "state": {
+      "message": "Tomorrow morning 七点帮我 check 一下航班 CA933 有没有 delay，有的话马上告诉我。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  }
+]

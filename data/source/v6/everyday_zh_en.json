@@ -1,0 +1,1947 @@
+[
+  {
+    "id": "V6_EG-001",
+    "group_id": "V6_EG-G001",
+    "family_id": "V6_EG_F001",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "cooking",
+      "diet_adjust",
+      "reference_text"
+    ],
+    "state": {
+      "message": "这个红烧肉的做法我想改成少油少糖的版本，家里有个6岁孩子也要吃，帮我调整一下用量和步骤。",
+      "recent_context": "",
+      "reference_text": "红烧肉：五花肉500克，冰糖40克，生抽2勺，老抽1勺，料酒2勺，食用油3勺。先煸炒出油，再炒糖色，加水炖60分钟收汁。",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-002",
+    "group_id": "V6_EG-G002",
+    "family_id": "V6_EG_F002",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "email_summary",
+      "reference_text"
+    ],
+    "state": {
+      "message": "tl;dr this for me pls",
+      "recent_context": "",
+      "reference_text": "Dear Residents, Please be advised that the building's water supply will be shut off on Thursday between 9:00 AM and 2:00 PM for scheduled pipe maintenance. Elevators B and C will also be out of service from Wednesday evening until Friday morning. Residents are asked to remove any items stored in the basement corridor by Tuesday, as contractors will need clear access. We apologize for the inconvenience. — Building Management",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-003",
+    "group_id": "V6_EG-G003",
+    "family_id": "V6_EG_F003",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "explain_simply",
+      "economics"
+    ],
+    "state": {
+      "message": "用小学生能听懂的话给我解释一下什么是通货膨胀，最好举个买冰淇淋的例子。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-004",
+    "group_id": "V6_EG-G004",
+    "family_id": "V6_EG_F004",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "resignation_email",
+      "writing"
+    ],
+    "state": {
+      "message": "I need to resign from my job as a dental receptionist. I've been there 3 years, I'm leaving on good terms to go back to school. Can you write a short, warm resignation email giving two weeks' notice and offering to help train my replacement?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-005",
+    "group_id": "V6_EG-G005",
+    "family_id": "V6_EG_F005",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "resume",
+      "rewrite",
+      "recent_context"
+    ],
+    "state": {
+      "message": "按刚才说的方向，把下面三条工作经历改成更有成果感的简历要点，每条不超过两行，带上数字。",
+      "recent_context": "用户：我想投一家连锁咖啡品牌的门店运营岗，之前做过两年奶茶店店长。",
+      "reference_text": "1. 负责门店日常排班和员工培训\n2. 处理顾客投诉\n3. 做过一次新品促销活动，卖得还不错",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-006",
+    "group_id": "V6_EG-G006",
+    "family_id": "V6_EG_F006",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "weather",
+      "live_info"
+    ],
+    "state": {
+      "message": "Planning a coastal hike near Lisbon tomorrow morning — what's the forecast looking like? Rain or wind I should worry about?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-007",
+    "group_id": "V6_EG-G007",
+    "family_id": "V6_EG_F007",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "train_price",
+      "live_info"
+    ],
+    "state": {
+      "message": "下周五傍晚从上海虹桥去杭州东的高铁，二等座大概多少钱？那个时间段车次多不多？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-008",
+    "group_id": "V6_EG-G008",
+    "family_id": "V6_EG_F008",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "product_reviews",
+      "comparison",
+      "fact_check"
+    ],
+    "state": {
+      "message": "I'm torn between three robot vacuums for a house with two shedding dogs and lots of rugs. Can you dig through recent reviews, owner complaints on forums, and current prices, double-check any claims about suction and mapping, and give me a clear comparison table with a recommendation?",
+      "recent_context": "Shortlist: the Roborock S9 MaxV, the Eufy X12 Omni, and a Dreame L30 Ultra.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-009",
+    "group_id": "V6_EG-G009",
+    "family_id": "V6_EG_F009",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "household_budget",
+      "xlsx"
+    ],
+    "state": {
+      "message": "附件是我们家这半年的开支表，帮我看看钱主要花哪儿了，哪几项涨得最厉害，下个月想每月省1500，从哪里砍比较现实？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-010",
+    "group_id": "V6_EG-G010",
+    "family_id": "V6_EG_F010",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "fitness",
+      "csv",
+      "chart"
+    ],
+    "state": {
+      "message": "Here's my running log from the last 4 months. Is my pace actually improving or am I just running shorter? A simple chart of pace vs distance over time would help.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-011",
+    "group_id": "V6_EG-G011",
+    "family_id": "V6_EG_F011",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "lease",
+      "pdf"
+    ],
+    "state": {
+      "message": "我下个月想提前退租，帮我在这份租房合同里找一下押金怎么退、提前解约要赔多少，用大白话告诉我。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-012",
+    "group_id": "V6_EG-G012",
+    "family_id": "V6_EG_F012",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "insurance",
+      "pdf"
+    ],
+    "state": {
+      "message": "A pipe burst under my kitchen sink last night. Does my homeowner's policy cover the water damage and the cabinet replacement? What's my deductible?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-013",
+    "group_id": "V6_EG-G013",
+    "family_id": "V6_EG_F013",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "poster",
+      "image_create"
+    ],
+    "state": {
+      "message": "帮我做一张社区跳蚤市场的海报，竖版，风格温暖一点，写上：12月20日 周六 上午9点-12点，小区中心花园，欢迎带闲置来换。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "image_create",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-014",
+    "group_id": "V6_EG-G014",
+    "family_id": "V6_EG_F014",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "background_removal",
+      "image_edit"
+    ],
+    "state": {
+      "message": "remove the background from this so it's just the candle on pure white, for my Etsy listing",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "image_edit",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-015",
+    "group_id": "V6_EG-G015",
+    "family_id": "V6_EG_F015",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "transcription",
+      "voice_note"
+    ],
+    "state": {
+      "message": "这是我开车时录的语音备忘，帮我原样转成文字，口头禅可以去掉。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-016",
+    "group_id": "V6_EG-G016",
+    "family_id": "V6_EG_F016",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "read_aloud",
+      "speech"
+    ],
+    "state": {
+      "message": "Could you read this bedtime story out loud in a calm, slow voice? I want to play it for my daughter tonight.",
+      "recent_context": "",
+      "reference_text": "Once upon a time, a little fox named Pip lived at the edge of a quiet forest. Every night, Pip counted the stars before falling asleep...",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "speech",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-017",
+    "group_id": "V6_EG-G017",
+    "family_id": "V6_EG_F017",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "focus_music",
+      "music"
+    ],
+    "state": {
+      "message": "给我生成一段30分钟的专注背景音乐，钢琴加一点雨声，不要有人声。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "music",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-018",
+    "group_id": "V6_EG-G018",
+    "family_id": "V6_EG_F018",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "video_render",
+      "clip_assembly"
+    ],
+    "state": {
+      "message": "Stitch these three clips from our camping trip into one ~60 second reel, cut the shaky parts, add simple fade transitions and a title card that says 'Yosemite 2026'.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "video",
+      "document_read": "no",
+      "media_output": "video_render",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-019",
+    "group_id": "V6_EG-G019",
+    "family_id": "V6_EG_F019",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "prompt_only",
+      "negative_media"
+    ],
+    "state": {
+      "message": "帮我写一段画图提示词：一只穿宇航服的柴犬站在月球上，赛璐璐风格。只要文字提示词就行，我自己去别的工具里画，不用你画。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-020",
+    "group_id": "V6_EG-G020",
+    "family_id": "V6_EG_F020",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "utility_portal",
+      "form_fill"
+    ],
+    "state": {
+      "message": "I'm logged into the water utility site in the browser. Go to the meter reading page and submit this month's reading: 04821. Then screenshot the confirmation for me.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-021",
+    "group_id": "V6_EG-G021",
+    "family_id": "V6_EG_F021",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "how_to_website",
+      "negative_browser"
+    ],
+    "state": {
+      "message": "我妈不太会用手机，你给我讲讲在12306上改签大概要点哪几步，我好教她。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-022",
+    "group_id": "V6_EG-G022",
+    "family_id": "V6_EG_F022",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "translation",
+      "school_notice"
+    ],
+    "state": {
+      "message": "My kid's school in Lyon sent this. What does it say in English?",
+      "recent_context": "",
+      "reference_text": "Chers parents, la sortie au musée prévue le jeudi 18 décembre est maintenue. Merci de fournir un pique-nique et une tenue adaptée à la météo. Le départ se fera à 8h30 devant l'école. Les autorisations signées doivent être rendues avant lundi.",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-023",
+    "group_id": "V6_EG-G023",
+    "family_id": "V6_EG_F023",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "menu_translation",
+      "image_input"
+    ],
+    "state": {
+      "message": "在大阪一家小店，菜单全是日文，帮我翻成中文，顺便标一下哪些是生的。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-024",
+    "group_id": "V6_EG-G024",
+    "family_id": "V6_EG_F024",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "mixed",
+      "lease",
+      "reminder"
+    ],
+    "state": {
+      "message": "Three things: 1) skim the attached lease and tell me what it says about pets, 2) draft a polite email to my landlord asking if a small cat would be OK, 3) remind me Friday at 10am to actually send it.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_EG-025",
+    "group_id": "V6_EG-G025",
+    "family_id": "V6_EG_F025",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "vague",
+      "underspecified"
+    ],
+    "state": {
+      "message": "帮我弄一下那个",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "unclear",
+      "input_modality": "text",
+      "document_read": "unclear",
+      "media_output": "unclear",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "unclear",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-026",
+    "group_id": "V6_EG-G026",
+    "family_id": "V6_EG_F026",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "thank_you_email",
+      "interview"
+    ],
+    "state": {
+      "message": "Quick thank-you note after my interview today for a library assistant role? Interviewer was Ms. Patel, we talked a lot about the kids' reading program.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-027",
+    "group_id": "V6_EG-G027",
+    "family_id": "V6_EG_F027",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "daily_weather",
+      "recurring"
+    ],
+    "state": {
+      "message": "以后每天早上7点半帮我查一下成都当天的天气，告诉我要不要带伞、穿几件。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_EG-028",
+    "group_id": "V6_EG-G028",
+    "family_id": "V6_EG_F028",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "invitation",
+      "social_post"
+    ],
+    "state": {
+      "message": "My husband turns 40 in January and I'm throwing a surprise dinner. Need (a) a fun invitation text I can send to ~20 friends — tell them to keep it secret, Saturday Jan 17, 7pm at our place, potluck desserts welcome — and (b) a short Instagram caption I can post the night of.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-029",
+    "group_id": "V6_EG-G029",
+    "family_id": "V6_EG_F029",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "apology",
+      "neighbor"
+    ],
+    "state": {
+      "message": "昨晚家里聚会吵到楼下了，想写张小纸条贴他们门上道个歉，诚恳一点但别太长。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-030",
+    "group_id": "V6_EG-G030",
+    "family_id": "V6_EG_F030",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "blog_outline"
+    ],
+    "state": {
+      "message": "outline for a blog post: 'minimalist budgeting for people who hate spreadsheets'. 5-6 sections, casual tone",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-031",
+    "group_id": "V6_EG-G031",
+    "family_id": "V6_EG_F031",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "restaurant_hours",
+      "live_info"
+    ],
+    "state": {
+      "message": "听说城西新开了一家越南河粉店叫「西贡小馆」，开张了没？营业到几点？周一休息吗？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-032",
+    "group_id": "V6_EG-G032",
+    "family_id": "V6_EG_F032",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "local_regulation",
+      "live_info"
+    ],
+    "state": {
+      "message": "Am I allowed to keep backyard chickens in Portland, Oregon? How many, do I need a permit, and are roosters banned?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-033",
+    "group_id": "V6_EG-G033",
+    "family_id": "V6_EG_F033",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "sales_csv",
+      "report"
+    ],
+    "state": {
+      "message": "老板明天要看第三季度各区域销售情况。附件里是原始数据，帮我算一下各区域环比、哪个品类拖了后腿，最后给我三句话的结论，我直接贴到周报里。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-034",
+    "group_id": "V6_EG-G034",
+    "family_id": "V6_EG_F034",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "warranty",
+      "pdf"
+    ],
+    "state": {
+      "message": "Is the dishwasher still under warranty for a leaking door seal?",
+      "recent_context": "User: bought it March 2025, receipt says extended warranty not purchased.",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-035",
+    "group_id": "V6_EG-G035",
+    "family_id": "V6_EG_F035",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "school_handbook",
+      "pdf"
+    ],
+    "state": {
+      "message": "孩子刚转学，学校发了本学生手册，太厚了。帮我挑出家长最需要知道的：请假怎么请、校服什么时候穿、手机能不能带。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-036",
+    "group_id": "V6_EG-G036",
+    "family_id": "V6_EG_F036",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "crop",
+      "image_edit",
+      "profile_photo"
+    ],
+    "state": {
+      "message": "Crop this to a square headshot for my work profile and brighten it a little, it's too dark.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "image_edit",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-037",
+    "group_id": "V6_EG-G037",
+    "family_id": "V6_EG_F037",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "stickers",
+      "image_create"
+    ],
+    "state": {
+      "message": "想给我家橘猫豆豆做一套6个的聊天表情包：圆脸、胖胖的、眯眯眼。表情分别是：早安、收到、哭哭、生气、干饭、晚安，Q版画风。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "image_create",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-038",
+    "group_id": "V6_EG-G038",
+    "family_id": "V6_EG_F038",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "video_script",
+      "negative_media"
+    ],
+    "state": {
+      "message": "Write me a 30-second script for a video promoting my home bakery's holiday cookie boxes. Just the script with shot notes — I'll film it myself on my phone.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-039",
+    "group_id": "V6_EG-G039",
+    "family_id": "V6_EG_F039",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "airline_checkin",
+      "browser"
+    ],
+    "state": {
+      "message": "航空公司官网我已经登录了，帮我把明天那趟航班办一下网上值机，选个靠过道的座位，前排的更好，然后把登机牌存下来。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-040",
+    "group_id": "V6_EG-G040",
+    "family_id": "V6_EG_F040",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "how_to_website",
+      "negative_browser"
+    ],
+    "state": {
+      "message": "generally speaking, where do streaming sites usually hide the 'cancel subscription' option? I always get lost in account settings",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-041",
+    "group_id": "V6_EG-G041",
+    "family_id": "V6_EG_F041",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "mixed",
+      "party_planning",
+      "poster"
+    ],
+    "state": {
+      "message": "部门年末聚餐交给我了。附件是预算表，你帮我：先看看人均能花多少；再写一份轻松点的邀请通知；最后做一张配套的电子海报发群里用。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "image_create",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-042",
+    "group_id": "V6_EG-G042",
+    "family_id": "V6_EG_F042",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "trip_planning",
+      "budget",
+      "multi_constraint"
+    ],
+    "state": {
+      "message": "Plan a 5-day Kyoto trip in early April for two adults and a 7-year-old. Budget is $3,000 total excluding flights. We want kid-friendly stuff, one day trip to Nara, not too much walking, and a hotel near a train station. Compare a few hotel options with current prices, work out transit passes, and give me a day-by-day plan with a budget breakdown.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-043",
+    "group_id": "V6_EG-G043",
+    "family_id": "V6_EG_F043",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "translation",
+      "landlord_message"
+    ],
+    "state": {
+      "message": "把这段翻成法语，语气客气一点，我自己发给房东。",
+      "recent_context": "",
+      "reference_text": "您好，厨房的水龙头这两天一直在滴水，请问这周能安排师傅来修一下吗？我工作日晚上6点以后和周末都在家。谢谢！",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-044",
+    "group_id": "V6_EG-G044",
+    "family_id": "V6_EG_F044",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "voice_message",
+      "audio_translation"
+    ],
+    "state": {
+      "message": "My grandma left me this voice message in Spanish and my Spanish is rusty. What is she saying?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-045",
+    "group_id": "V6_EG-G045",
+    "family_id": "V6_EG_F045",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "fitness",
+      "weight_log",
+      "diet"
+    ],
+    "state": {
+      "message": "这是我三个月的体重和饮食记录，最近一个月体重不降反升，帮我看看问题可能出在哪，给点调整饮食的建议。身高168。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-046",
+    "group_id": "V6_EG-G046",
+    "family_id": "V6_EG_F046",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "vague",
+      "missing_context"
+    ],
+    "state": {
+      "message": "can you fix it like last time? same as before but better",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "unclear",
+      "input_modality": "text",
+      "document_read": "unclear",
+      "media_output": "unclear",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "unclear",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-047",
+    "group_id": "V6_EG-G047",
+    "family_id": "V6_EG_F047",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "executor_assign",
+      "polish"
+    ],
+    "state": {
+      "message": "这封给导师的感谢信让 Nova 帮我润色一下，别改得太正式。",
+      "recent_context": "",
+      "reference_text": "王老师您好，这一年谢谢您带我做项目，学到了很多东西，特别是写报告的方法。以后有机会还想跟您学习。",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-048",
+    "group_id": "V6_EG-G048",
+    "family_id": "V6_EG_F048",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "executor_exclude",
+      "flight_price"
+    ],
+    "state": {
+      "message": "Not Orion for this one please. Just check what one-way economy fares from London Heathrow to New York JFK look like around December 20.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-049",
+    "group_id": "V6_EG-G049",
+    "family_id": "V6_EG_F049",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "executor_reassign",
+      "bills"
+    ],
+    "state": {
+      "message": "算了，这个换 Muse 来做吧，还是汇总一下这几个月水电燃气每月各多少、哪个月最贵。",
+      "recent_context": "助手：已将「家庭账单汇总」交给 Alex 处理。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-050",
+    "group_id": "V6_EG-G050",
+    "family_id": "V6_EG_F050",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "executor_mention_only",
+      "nutrition"
+    ],
+    "state": {
+      "message": "Alex mentioned earlier that I can swap spinach for kale in my green smoothie without changing much. Is that actually true nutrition-wise?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-051",
+    "group_id": "V6_EG-G051",
+    "family_id": "V6_EG_F051",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "meeting_notes",
+      "quoted_executor",
+      "summary"
+    ],
+    "state": {
+      "message": "把这份家长会纪要压缩成三条要点，我转给孩子爸看。",
+      "recent_context": "",
+      "reference_text": "家长会纪要：1. 元旦联欢会定于12月30日下午，Orion 家长负责联系场地布置；2. 期末考试安排在1月12日至14日；3. 寒假作业以阅读为主，每人至少读完两本书并写读后感；4. 下学期开始午餐改为自愿订餐。",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-052",
+    "group_id": "V6_EG-G052",
+    "family_id": "V6_EG_F052",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "price_watch",
+      "recurring"
+    ],
+    "state": {
+      "message": "Every Monday morning, check public retailer listings for the Fujifilm X-T50 body and ping me if anyone has it under $1,200.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_EG-053",
+    "group_id": "V6_EG-G053",
+    "family_id": "V6_EG_F053",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "reminder",
+      "once"
+    ],
+    "state": {
+      "message": "明天下午三点提醒我给我妈打电话，她生日。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_EG-054",
+    "group_id": "V6_EG-G054",
+    "family_id": "V6_EG_F054",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "retouch",
+      "object_removal",
+      "image_edit"
+    ],
+    "state": {
+      "message": "Love this beach photo but there's a random guy walking behind us on the left and a trash can on the right. Can you remove both and soften the harsh shadows on our faces a bit?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "image_edit",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-055",
+    "group_id": "V6_EG-G055",
+    "family_id": "V6_EG_F055",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "slideshow",
+      "video_render",
+      "mixed_input"
+    ],
+    "state": {
+      "message": "用这五张宝宝照片和这首歌做一个一分钟左右的成长小视频，每张照片配一行字幕，结尾写「一周岁快乐」。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "mixed",
+      "document_read": "no",
+      "media_output": "video_render",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-056",
+    "group_id": "V6_EG-G056",
+    "family_id": "V6_EG_F056",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "diet",
+      "prediabetes",
+      "breakfast"
+    ],
+    "state": {
+      "message": "Doctor says I'm prediabetic. I usually eat a bagel with cream cheese and orange juice for breakfast. What are some easy swaps that still feel like a real breakfast? I don't cook much on weekdays.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-057",
+    "group_id": "V6_EG-G057",
+    "family_id": "V6_EG_F057",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "product_reviews",
+      "live_info"
+    ],
+    "state": {
+      "message": "打算买个5升左右的空气炸锅，帮我查查最近半年网上大家对哪几款口碑好，有没有普遍吐槽涂层掉或者噪音大的。",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-058",
+    "group_id": "V6_EG-G058",
+    "family_id": "V6_EG_F058",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "grocery_reorder",
+      "browser"
+    ],
+    "state": {
+      "message": "Open my grocery delivery account (already signed in), reorder last Sunday's basket, and if anything's out of stock pick the closest substitute under the same price. Book the earliest Saturday morning slot.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-059",
+    "group_id": "V6_EG-G059",
+    "family_id": "V6_EG_F059",
+    "category": "everyday_zh_en",
+    "language": "zh",
+    "tags": [
+      "article_summary",
+      "reference_text",
+      "sleep"
+    ],
+    "state": {
+      "message": "这篇文章太长了，告诉我核心观点，以及我今晚就能用上的两条建议。",
+      "recent_context": "",
+      "reference_text": "越来越多研究表明，睡眠质量比睡眠时长更关键。睡前一小时减少蓝光暴露、保持卧室温度在18到20度之间、固定起床时间（包括周末），都能显著改善深睡比例。午睡不宜超过30分钟，否则可能影响夜间入睡。另外，睡前大量饮酒虽然让人更快入睡，但会打乱后半夜的睡眠结构……",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_EG-060",
+    "group_id": "V6_EG-G060",
+    "family_id": "V6_EG_F060",
+    "category": "everyday_zh_en",
+    "language": "en",
+    "tags": [
+      "mixed",
+      "hoa_rules",
+      "local_ordinance"
+    ],
+    "state": {
+      "message": "Our HOA rules (attached) say no outdoor music after 9pm. I heard the city passed a new noise ordinance this year — can you check whether it's stricter or looser, tell me which one actually applies, and then draft a friendly note to the neighbors about our New Year's Eve party?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  }
+]

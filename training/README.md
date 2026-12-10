@@ -7,7 +7,10 @@ The scripts that rebuild the dataset, score checkpoints and run one training rou
 | File | What it does | Needs |
 |---|---|---|
 | [`build_dataset.py`](build_dataset.py) | Rebuilds the v1 splits from `data/source/*.json` into a new directory, with a manifest that matches `data/manifest.json` byte for byte. | Python 3.11+ standard library |
+| [`build_v6_dataset.py`](build_v6_dataset.py) | Rebuilds `data/train_v6.jsonl`, `data/calibration_v6.jsonl`, and `data/manifest_v6.json` from `data/train_v4.jsonl` + `data/source/v6/*.json` with zero family/group/message/n-gram overlap against held-out splits. | Python 3.11+ standard library |
 | [`evaluate.py`](evaluate.py) | `run` scores a local checkpoint on a data file; `compare` makes a before/after table from two reports on the same data bytes. | `run`: `laya`, GPU or CPU. `compare`: standard library |
+| [`evaluate_slices.py`](evaluate_slices.py) | Evaluates a local PyTorch or ONNX checkpoint across multi-slice eval JSONL files (`data/eval_v6_slices.jsonl`), reporting 10 core heads, optional heads, per-slice, and per-language metrics. | `laya` (and `onnxruntime` for `--onnx-path`) |
+| [`train_v6.py`](train_v6.py) | Trains Task Router v6 from the pinned base checkpoint on CUDA or Apple Silicon MPS and fits post-hoc temperature scaling on `data/calibration_v6.jsonl`. | `laya`, `torch`, CUDA or MPS |
 | [`task_router_colab.ipynb`](task_router_colab.ipynb) | One full training round on a GPU runtime. Outputs cleared. | Colab GPU or any CUDA machine |
 
 `evaluate.py run` loads the checkpoint, predicts every row, and writes `predictions.jsonl`, `report.json` (per-head accuracy, macro F1, per-label recall and precision, per-language accuracy, majority-class baseline, latency) and `mistakes.csv`. Scoring itself needs only the standard library.

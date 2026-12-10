@@ -1,0 +1,430 @@
+{
+  "created_utc": "2026-12-10T00:50:43.682977+00:00",
+  "hardware": "Apple M5 Ultra (macOS, 30 CPU cores: 10P+20E)",
+  "source_model_version": "pugport-laya-v6",
+  "source_model_sha256": "a8d2094d9ea54f1a124c65f741826782d2eb97570a0c69d71c84476e709204d0",
+  "fp32_bundle_mb": 1263.3,
+  "int8_bundle_mb": 915.0,
+  "fp32_manifest_sha256": "3168980571da2fceb2b0aaeb520b6a8c8160552bd713277633b7c87e48c2a4e1",
+  "int8_manifest_sha256": "53c45f500b17387477d5b40bb69c874f3e36ed78a81030dee53950d5078dbfb2",
+  "providers_available": [
+    "CoreMLExecutionProvider",
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "probes": {
+    "int8_cpu_t4": {
+      "active_providers": [
+        "CPUExecutionProvider"
+      ],
+      "load_s": 1.51,
+      "latency_10h": {
+        "short": {
+          "n": 10,
+          "p50_ms": 392.59,
+          "p95_ms": 400.73,
+          "max_ms": 400.73
+        },
+        "medium": {
+          "n": 6,
+          "p50_ms": 760.38,
+          "p95_ms": 763.7,
+          "max_ms": 763.7
+        },
+        "long": {
+          "n": 3,
+          "p50_ms": 2620.18,
+          "p95_ms": 2630.18,
+          "max_ms": 2630.18
+        }
+      }
+    },
+    "int8_cpu_t8": {
+      "active_providers": [
+        "CPUExecutionProvider"
+      ],
+      "load_s": 1.22,
+      "latency_10h": {
+        "short": {
+          "n": 10,
+          "p50_ms": 336.62,
+          "p95_ms": 419.07,
+          "max_ms": 419.07
+        },
+        "medium": {
+          "n": 6,
+          "p50_ms": 620.49,
+          "p95_ms": 624.84,
+          "max_ms": 624.84
+        },
+        "long": {
+          "n": 3,
+          "p50_ms": 2045.71,
+          "p95_ms": 2053.62,
+          "max_ms": 2053.62
+        }
+      }
+    },
+    "int8_cpu_t10": {
+      "active_providers": [
+        "CPUExecutionProvider"
+      ],
+      "load_s": 1.34,
+      "latency_10h": {
+        "short": {
+          "n": 10,
+          "p50_ms": 337.83,
+          "p95_ms": 361.96,
+          "max_ms": 361.96
+        },
+        "medium": {
+          "n": 6,
+          "p50_ms": 607.1,
+          "p95_ms": 614.71,
+          "max_ms": 614.71
+        },
+        "long": {
+          "n": 3,
+          "p50_ms": 1974.75,
+          "p95_ms": 1996.4,
+          "max_ms": 1996.4
+        }
+      }
+    },
+    "fp32_cpu_t10": {
+      "active_providers": [
+        "CPUExecutionProvider"
+      ],
+      "load_s": 1.56,
+      "latency_10h": {
+        "short": {
+          "n": 10,
+          "p50_ms": 313.02,
+          "p95_ms": 362.57,
+          "max_ms": 362.57
+        },
+        "medium": {
+          "n": 6,
+          "p50_ms": 584.45,
+          "p95_ms": 610.83,
+          "max_ms": 610.83
+        },
+        "long": {
+          "n": 3,
+          "p50_ms": 1872.41,
+          "p95_ms": 1875.51,
+          "max_ms": 1875.51
+        }
+      }
+    },
+    "fp32_coreml": {
+      "error": "Fail: [ONNXRuntimeError] : 1 : FAIL : Exception during initialization: /Users/cloudtest/vss/_work/1/s/onnxruntime/core/providers/common.h:32 int64_t onnxruntime::HandleNegativeAxis(int64_t, int64_t) IsAxisInRange(axis, tensor_rank) was false. axis 2 is not in valid range [-2,1]\n"
+    },
+    "int8_coreml": {
+      "error": "Fail: [ONNXRuntimeError] : 1 : FAIL : Exception during initialization: /Users/cloudtest/vss/_work/1/s/onnxruntime/core/providers/common.h:32 int64_t onnxruntime::HandleNegativeAxis(int64_t, int64_t) IsAxisInRange(axis, tensor_rank) was false. axis 2 is not in valid range [-2,1]\n"
+    },
+    "fp32_coreml_neuralnetwork": {
+      "active_providers": [
+        "CoreMLExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "load_s": 5.17,
+      "latency_10h": {
+        "short": {
+          "n": 10,
+          "p50_ms": 816.3,
+          "p95_ms": 2671.8,
+          "max_ms": 2671.8
+        },
+        "medium": {
+          "n": 6,
+          "p50_ms": 4291.5,
+          "p95_ms": 6149.9,
+          "max_ms": 6149.9
+        }
+      },
+      "note": "Default CoreML NeuralNetwork provider partitions dynamic-shape mmBERT across CPU/CoreML boundaries and recompiles per seq_len, running 2.6x-7x slower than CPUExecutionProvider."
+    },
+    "int8_coreml_neuralnetwork": {
+      "active_providers": [
+        "CoreMLExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "load_s": 6.22,
+      "latency_10h": {
+        "short": {
+          "n": 10,
+          "p50_ms": 931.7,
+          "p95_ms": 2579.9,
+          "max_ms": 2579.9
+        },
+        "medium": {
+          "n": 6,
+          "p50_ms": 5187.5,
+          "p95_ms": 10502.3,
+          "max_ms": 10502.3
+        }
+      }
+    },
+    "cpu_allow_spinning_1_short_10h": {
+      "fp32_t10": {
+        "p50_ms": 259.9,
+        "p95_ms": 344.9
+      },
+      "fp32_t16": {
+        "p50_ms": 273.0,
+        "p95_ms": 311.9
+      },
+      "fp32_t20": {
+        "p50_ms": 273.9,
+        "p95_ms": 280.6
+      },
+      "int8_t10": {
+        "p50_ms": 278.6,
+        "p95_ms": 286.9
+      },
+      "int8_t16": {
+        "p50_ms": 282.3,
+        "p95_ms": 288.1
+      },
+      "int8_t20": {
+        "p50_ms": 290.7,
+        "p95_ms": 299.5
+      }
+    }
+  },
+  "agreement": {
+    "fp32_cpu": {
+      "active_providers": [
+        "CPUExecutionProvider"
+      ],
+      "threads": 10,
+      "eval_core10_agreement": {
+        "same": 1600,
+        "total": 1600,
+        "pct": 100.0
+      },
+      "eval_all12_agreement": {
+        "same": 1920,
+        "total": 1920,
+        "pct": 100.0
+      },
+      "test_core10_agreement": {
+        "same": 600,
+        "total": 600,
+        "pct": 100.0
+      },
+      "combined_core10_agreement": {
+        "same": 2200,
+        "total": 2200,
+        "pct": 100.0
+      },
+      "eval_core10_gold_acc_pct": 96.31,
+      "eval_all12_gold_acc_pct": 96.56,
+      "test_core10_gold_acc_pct": 99.17
+    },
+    "int8_cpu": {
+      "active_providers": [
+        "CPUExecutionProvider"
+      ],
+      "threads": 10,
+      "eval_core10_agreement": {
+        "same": 1585,
+        "total": 1600,
+        "pct": 99.062
+      },
+      "eval_all12_agreement": {
+        "same": 1903,
+        "total": 1920,
+        "pct": 99.115
+      },
+      "test_core10_agreement": {
+        "same": 600,
+        "total": 600,
+        "pct": 100.0
+      },
+      "combined_core10_agreement": {
+        "same": 2185,
+        "total": 2200,
+        "pct": 99.318
+      },
+      "eval_core10_gold_acc_pct": 96.12,
+      "eval_all12_gold_acc_pct": 96.3,
+      "test_core10_gold_acc_pct": 99.17
+    }
+  },
+  "latency": {
+    "pytorch_mps_fp32": {
+      "eval_v6_slices_12h": {
+        "rows": 160,
+        "p50_ms": 56.33,
+        "p95_ms": 69.49,
+        "max_ms": 78.92
+      },
+      "test_10h": {
+        "rows": 60,
+        "p50_ms": 44.02,
+        "p95_ms": 53.45,
+        "max_ms": 55.14
+      },
+      "synthetic_10h": {
+        "short": {
+          "n": 20,
+          "p50_ms": 38.83,
+          "p95_ms": 40.17,
+          "max_ms": 45.01
+        },
+        "medium": {
+          "n": 15,
+          "p50_ms": 64.38,
+          "p95_ms": 71.86,
+          "max_ms": 71.86
+        },
+        "long": {
+          "n": 7,
+          "p50_ms": 162.1,
+          "p95_ms": 168.79,
+          "max_ms": 168.79
+        }
+      },
+      "synthetic_12h": {
+        "short": {
+          "n": 20,
+          "p50_ms": 46.13,
+          "p95_ms": 47.67,
+          "max_ms": 53.15
+        },
+        "medium": {
+          "n": 15,
+          "p50_ms": 75.32,
+          "p95_ms": 82.41,
+          "max_ms": 82.41
+        },
+        "long": {
+          "n": 7,
+          "p50_ms": 193.19,
+          "p95_ms": 197.66,
+          "max_ms": 197.66
+        }
+      }
+    },
+    "fp32_cpu": {
+      "eval_v6_slices_12h": {
+        "rows": 160,
+        "p50_ms": 460.49,
+        "p95_ms": 565.51,
+        "max_ms": 732.62
+      },
+      "test_10h": {
+        "rows": 60,
+        "p50_ms": 368.38,
+        "p95_ms": 435.23,
+        "max_ms": 484.22
+      },
+      "synthetic_10h": {
+        "short": {
+          "n": 20,
+          "p50_ms": 327.36,
+          "p95_ms": 334.82,
+          "max_ms": 347.77
+        },
+        "medium": {
+          "n": 15,
+          "p50_ms": 589.31,
+          "p95_ms": 598.49,
+          "max_ms": 598.49
+        },
+        "long": {
+          "n": 7,
+          "p50_ms": 1897.02,
+          "p95_ms": 1922.79,
+          "max_ms": 1922.79
+        }
+      },
+      "synthetic_12h": {
+        "short": {
+          "n": 20,
+          "p50_ms": 382.48,
+          "p95_ms": 387.11,
+          "max_ms": 387.25
+        },
+        "medium": {
+          "n": 15,
+          "p50_ms": 699.67,
+          "p95_ms": 729.17,
+          "max_ms": 729.17
+        },
+        "long": {
+          "n": 7,
+          "p50_ms": 2281.03,
+          "p95_ms": 2342.42,
+          "max_ms": 2342.42
+        }
+      }
+    },
+    "int8_cpu": {
+      "eval_v6_slices_12h": {
+        "rows": 160,
+        "p50_ms": 482.47,
+        "p95_ms": 600.27,
+        "max_ms": 734.04
+      },
+      "test_10h": {
+        "rows": 60,
+        "p50_ms": 378.14,
+        "p95_ms": 425.48,
+        "max_ms": 448.7
+      },
+      "synthetic_10h": {
+        "short": {
+          "n": 20,
+          "p50_ms": 338.03,
+          "p95_ms": 347.29,
+          "max_ms": 382.69
+        },
+        "medium": {
+          "n": 15,
+          "p50_ms": 622.14,
+          "p95_ms": 631.63,
+          "max_ms": 631.63
+        },
+        "long": {
+          "n": 7,
+          "p50_ms": 2041.17,
+          "p95_ms": 2168.56,
+          "max_ms": 2168.56
+        }
+      },
+      "synthetic_12h": {
+        "short": {
+          "n": 20,
+          "p50_ms": 399.2,
+          "p95_ms": 402.94,
+          "max_ms": 403.96
+        },
+        "medium": {
+          "n": 15,
+          "p50_ms": 739.15,
+          "p95_ms": 767.51,
+          "max_ms": 767.51
+        },
+        "long": {
+          "n": 7,
+          "p50_ms": 2417.25,
+          "p95_ms": 2460.41,
+          "max_ms": 2460.41
+        }
+      }
+    }
+  },
+  "summary": {
+    "fp32_onnx_core10_agreement_pct": 100.0,
+    "fp32_onnx_all12_agreement_pct": 100.0,
+    "fp32_onnx_passes_99_5_gate": true,
+    "int8_onnx_per_tensor_core10_agreement_pct": 99.318,
+    "int8_onnx_per_tensor_all12_agreement_pct": 99.115,
+    "int8_onnx_passes_99_5_gate": false,
+    "recommended_mac_local_runtime": "PyTorch MPS FP32 (38.8ms p50 / 40.2ms p95 short 10h; 56.3ms p50 / 69.5ms p95 eval 12h) when PyTorch is installed; ONNX FP32 on CPUExecutionProvider (260-327ms p50 short 10h, 100.0% agreement) for PyTorch-free ONNX deployment. CoreMLExecutionProvider is not recommended as default for dynamic-shape mmBERT.",
+    "recommended_onnx_precision": "fp32"
+  }
+}

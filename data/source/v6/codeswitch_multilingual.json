@@ -1,0 +1,2054 @@
+[
+  {
+    "id": "V6_CS-001",
+    "group_id": "V6_CS-G001",
+    "family_id": "V6_CS_F001",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "coding",
+      "refactor",
+      "tests"
+    ],
+    "state": {
+      "message": "帮我 refactor 一下这个 auth middleware，逻辑太乱了，拆成 verifyToken 和 attachUser 两个函数，然后跑一遍 vitest 确认没 break",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-002",
+    "group_id": "V6_CS-G002",
+    "family_id": "V6_CS_F002",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "document",
+      "summary",
+      "policy"
+    ],
+    "state": {
+      "message": "这个 PDF 里的 reimbursement policy 帮我看一下要点，主要是出差报销的 cap 和 deadline",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-003",
+    "group_id": "V6_CS-G003",
+    "family_id": "V6_CS_F003",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "coding",
+      "explanation",
+      "react"
+    ],
+    "state": {
+      "message": "useEffect 和 useLayoutEffect 到底啥区别？简单 explain 一下就行，不用太 deep",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-004",
+    "group_id": "V6_CS-G004",
+    "family_id": "V6_CS_F004",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "research",
+      "pricing",
+      "fact-check",
+      "comparison"
+    ],
+    "state": {
+      "message": "帮我 research 一下现在主流 LLM API 的 pricing，至少对比 OpenAI、Anthropic、Google、Mistral 四家，input/output token 价格、context window、batch discount 都要有。每个数字都要 double-check 官网，最后出一个 comparison table 加一段 recommendation",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-005",
+    "group_id": "V6_CS-G005",
+    "family_id": "V6_CS_F005",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "automation",
+      "recurring",
+      "news-digest"
+    ],
+    "state": {
+      "message": "每天早上 8 点帮我 summarize 一下 Hacker News 前 10 条，每条一句话就行",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_CS-006",
+    "group_id": "V6_CS-G006",
+    "family_id": "V6_CS_F006",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "data_analysis",
+      "spreadsheet",
+      "chart"
+    ],
+    "state": {
+      "message": "sales_q3.xlsx 里按 region 做个 pivot，算一下 YoY growth，再出个 bar chart 给我看哪个 region 掉得最厉害",
+      "recent_context": "老板周五要看 Q3 复盘。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-007",
+    "group_id": "V6_CS-G007",
+    "family_id": "V6_CS_F007",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "conversation",
+      "closing"
+    ],
+    "state": {
+      "message": "嗯嗯 ok 那就这样吧，thanks 啦 🙏",
+      "recent_context": "助手刚给出了周报的修改建议。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-008",
+    "group_id": "V6_CS-G008",
+    "family_id": "V6_CS_F008",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "unclear",
+      "missing-context"
+    ],
+    "state": {
+      "message": "帮我 fix 一下",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-009",
+    "group_id": "V6_CS-G009",
+    "family_id": "V6_CS_F009",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "executor-assign",
+      "docs",
+      "links"
+    ],
+    "state": {
+      "message": "让 Nova 去把 docs/ 下面所有 markdown 的 broken relative links 扫一遍，能修的直接修掉，修不了的列个 list",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-010",
+    "group_id": "V6_CS-G010",
+    "family_id": "V6_CS_F010",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "image-input",
+      "error",
+      "nextjs"
+    ],
+    "state": {
+      "message": "这张 screenshot 里的报错是什么意思？Next.js build 的时候出来的",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-011",
+    "group_id": "V6_CS-G011",
+    "family_id": "V6_CS_F011",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "writing",
+      "social-post"
+    ],
+    "state": {
+      "message": "帮我写一个 LinkedIn post 宣布我们 v2 launch，重点是 offline mode 和更快的 sync，tone 要 professional 但不要太 salesy，200 字以内",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-012",
+    "group_id": "V6_CS-G012",
+    "family_id": "V6_CS_F012",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "executor-reassign",
+      "migration",
+      "db"
+    ],
+    "state": {
+      "message": "Orion 那边的 migration 做太慢了，换 Alex 接手吧。db/migrations 里剩下的三个 script 写完，然后跑一次 dry-run 看看有没有 conflict",
+      "recent_context": "Orion 两天前开始做 users 表拆分。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Alex"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-013",
+    "group_id": "V6_CS-G013",
+    "family_id": "V6_CS_F013",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "audio-input",
+      "transcription",
+      "action-items"
+    ],
+    "state": {
+      "message": "把这个 meeting recording 转成文字稿，再整理一个 action items list，每条标上 owner 和 due date",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-014",
+    "group_id": "V6_CS-G014",
+    "family_id": "V6_CS_F014",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "media",
+      "image-generation"
+    ],
+    "state": {
+      "message": "帮我 generate 一张 hero image，赛博朋克风格的城市夜景，霓虹灯 + 下雨，16:9，用在 landing page 上",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "image_create",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-015",
+    "group_id": "V6_CS-G015",
+    "family_id": "V6_CS_F015",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "reminder",
+      "once"
+    ],
+    "state": {
+      "message": "下周三下午 3 点 remind 我 follow up 一下 vendor 的 invoice",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_CS-016",
+    "group_id": "V6_CS-G016",
+    "family_id": "V6_CS_F016",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "conversation",
+      "advice",
+      "tools"
+    ],
+    "state": {
+      "message": "我在纠结要不要从 Notion 迁到 Obsidian，你觉得呢？主要是 offline 和 sync 的 concern，我笔记大概两千多条，团队偶尔要 share",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-017",
+    "group_id": "V6_CS-G017",
+    "family_id": "V6_CS_F017",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "coding",
+      "monorepo",
+      "multi-module-refactor"
+    ],
+    "state": {
+      "message": "把整个 monorepo 的 logging 从 console.log 换成 pino，packages/api、packages/worker、packages/web 都要改，log level 统一走 env 配置。每个 package 的 test 和 typecheck 都要跑过才算完",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-018",
+    "group_id": "V6_CS-G018",
+    "family_id": "V6_CS_F018",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "document",
+      "contract",
+      "review"
+    ],
+    "state": {
+      "message": "这个 contract draft 帮我 review 一下 liability 和 termination 条款有没有坑，再 suggest 一下怎么改对我们有利",
+      "recent_context": "我们是乙方，对方是一家 SaaS 客户。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-019",
+    "group_id": "V6_CS-G019",
+    "family_id": "V6_CS_F019",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "browser",
+      "form",
+      "receipts"
+    ],
+    "state": {
+      "message": "帮我登录一下公司的 expense portal，把这三张 receipt 提交上去，category 都选 travel",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-020",
+    "group_id": "V6_CS-G020",
+    "family_id": "V6_CS_F020",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en",
+      "translation",
+      "release-notes"
+    ],
+    "state": {
+      "message": "帮我把这段 release notes 翻成 English，语气 casual 一点：「本次更新修复了部分安卓机型登录闪退的问题，并优化了图片加载速度。感谢大家的反馈！」",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-021",
+    "group_id": "V6_CS-G021",
+    "family_id": "V6_CS_F021",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "research",
+      "benchmark",
+      "vector-db"
+    ],
+    "state": {
+      "message": "Peux-tu benchmark ces 3 vector DBs online — Qdrant, Weaviate et pgvector — sur la latency, le pricing managed et le support du hybrid search, et faire un summary table ? Vérifie bien les chiffres sur les sources officielles.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-022",
+    "group_id": "V6_CS-G022",
+    "family_id": "V6_CS_F022",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "ignored-image",
+      "explanation",
+      "web-dev"
+    ],
+    "state": {
+      "message": "Ignore le screenshot attaché, c'est pas le bon. Juste explain le trade-off entre SSR et SSG pour un blog avec peu de trafic.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-023",
+    "group_id": "V6_CS-G023",
+    "family_id": "V6_CS_F023",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "ci",
+      "debugging",
+      "logs"
+    ],
+    "state": {
+      "message": "Le build CI fail depuis ce matin. Check les logs du dernier run et dis-moi c'est quoi le root cause, mais touche pas au code pour l'instant.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-024",
+    "group_id": "V6_CS-G024",
+    "family_id": "V6_CS_F024",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "writing",
+      "cover-letter",
+      "cv"
+    ],
+    "state": {
+      "message": "Rédige-moi un cover letter en anglais pour un poste de Senior Product Designer, à partir de mon CV attaché. Mets en avant le design system que j'ai monté.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-025",
+    "group_id": "V6_CS-G025",
+    "family_id": "V6_CS_F025",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "recurring",
+      "digest",
+      "git"
+    ],
+    "state": {
+      "message": "Tous les vendredis à 17h, envoie-moi un digest des PRs mergées dans la semaine sur ce repo, groupées par feature / fix / chore.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_CS-026",
+    "group_id": "V6_CS-G026",
+    "family_id": "V6_CS_F026",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "concept",
+      "concurrency"
+    ],
+    "state": {
+      "message": "C'est quoi la différence entre un mutex et un semaphore ? Short answer please.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-027",
+    "group_id": "V6_CS-G027",
+    "family_id": "V6_CS_F027",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "video",
+      "editing",
+      "subtitles"
+    ],
+    "state": {
+      "message": "J'ai une vidéo de demo : coupe les 10 premières secondes, ajoute des sous-titres en anglais et exporte en 1080p.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "video",
+      "document_read": "no",
+      "media_output": "video_render",
+      "project_access": "none",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-028",
+    "group_id": "V6_CS-G028",
+    "family_id": "V6_CS_F028",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "data_analysis",
+      "churn",
+      "cohorts"
+    ],
+    "state": {
+      "message": "Analyse ce CSV : segment par plan, calcule le churn rate mensuel, et dis-moi quels cohorts sont les plus à risque.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-029",
+    "group_id": "V6_CS-G029",
+    "family_id": "V6_CS_F029",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "browser",
+      "form-fill",
+      "document"
+    ],
+    "state": {
+      "message": "Va sur le dashboard du payment provider (test mode, je suis déjà loggé) et remplis le formulaire business profile avec les infos du doc company_info.pdf. Ne valide pas la dernière étape, je veux relire.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-030",
+    "group_id": "V6_CS-G030",
+    "family_id": "V6_CS_F030",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "audit",
+      "security",
+      "multi-module"
+    ],
+    "state": {
+      "message": "Je veux un audit complet du repo : sécurité, perf et dead code, module par module (auth, billing, notifications). Lance les tests et le linter, et fais-moi un rapport final avec les priorités. No code changes.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-031",
+    "group_id": "V6_CS-G031",
+    "family_id": "V6_CS_F031",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "conversation",
+      "closing"
+    ],
+    "state": {
+      "message": "Merci, c'est parfait, see you tomorrow !",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-032",
+    "group_id": "V6_CS-G032",
+    "family_id": "V6_CS_F032",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "executor-exclude",
+      "unit-tests"
+    ],
+    "state": {
+      "message": "Pas Orion cette fois, il est overbooké. Écris les unit tests pour src/utils/date.ts toi-même — edge cases sur les timezones surtout — et fais-les tourner.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "exclude",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-033",
+    "group_id": "V6_CS-G033",
+    "family_id": "V6_CS_F033",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "reminder",
+      "once"
+    ],
+    "state": {
+      "message": "Rappelle-moi demain à 10h de renouveler le domain name, il expire vendredi.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_CS-034",
+    "group_id": "V6_CS-G034",
+    "family_id": "V6_CS_F034",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "coding",
+      "script",
+      "snippet-only"
+    ],
+    "state": {
+      "message": "Écris un script Python qui rename tous les fichiers d'un dossier selon leur date EXIF (format YYYY-MM-DD_HHMM). Juste le code, je le lancerai moi-même.",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-035",
+    "group_id": "V6_CS-G035",
+    "family_id": "V6_CS_F035",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "fr-en",
+      "research",
+      "current-facts",
+      "versions"
+    ],
+    "state": {
+      "message": "Quelle est la latest version de Node LTS en ce moment, et est-ce que Vite la supporte officiellement ?",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-036",
+    "group_id": "V6_CS-G036",
+    "family_id": "V6_CS_F036",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "document",
+      "lease",
+      "clause"
+    ],
+    "state": {
+      "message": "帮我把这份 contrat de bail 里的 préavis 条款读一下，我附了 PDF。我想知道如果我要退租，要提前几个月通知房东",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-037",
+    "group_id": "V6_CS-G037",
+    "family_id": "V6_CS_F037",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "writing",
+      "email",
+      "no-send"
+    ],
+    "state": {
+      "message": "帮我用法语写一封给房东的邮件，说暖气坏了三天了，请他尽快找 plombier 来修。礼貌一点，别发出去，我自己发",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-038",
+    "group_id": "V6_CS-G038",
+    "family_id": "V6_CS_F038",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "trip-planning",
+      "budget",
+      "multi-constraint"
+    ],
+    "state": {
+      "message": "我下个月要去 Lyon 和 Annecy 玩五天，两个人，总预算 1500 欧。帮我排个 itinéraire，TGV、hébergement、餐厅都要查好现在的价格，最好有一天去湖边 randonnée，再算一下预算够不够",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-039",
+    "group_id": "V6_CS-G039",
+    "family_id": "V6_CS_F039",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "conversation",
+      "language-usage"
+    ],
+    "state": {
+      "message": "Bonjour 是不是比 Salut 更正式？那 coucou 一般什么时候用，跟同事可以说吗？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-040",
+    "group_id": "V6_CS-G040",
+    "family_id": "V6_CS_F040",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "audio-input",
+      "transcription",
+      "translation"
+    ],
+    "state": {
+      "message": "这条 message vocal 是房东发的，帮我把里面的法语听写出来，再翻成中文",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "audio",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-041",
+    "group_id": "V6_CS-G041",
+    "family_id": "V6_CS_F041",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "reminder",
+      "recurring"
+    ],
+    "state": {
+      "message": "每周日晚上 8 点提醒我准备下周的 cours de français 作业",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_CS-042",
+    "group_id": "V6_CS-G042",
+    "family_id": "V6_CS_F042",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "image-input",
+      "bill",
+      "calculation"
+    ],
+    "state": {
+      "message": "帮我看一下这张 facture d'électricité 的照片，算算这两个月平均每天用了多少 kWh",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-043",
+    "group_id": "V6_CS-G043",
+    "family_id": "V6_CS_F043",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "media",
+      "speech",
+      "voice-over"
+    ],
+    "state": {
+      "message": "帮我生成一段法语 voix off，女声，语气温柔一点，念这段：« Bienvenue au Petit Grain, votre café de quartier, où chaque tasse est torréfiée sur place. »",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "speech",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-044",
+    "group_id": "V6_CS-G044",
+    "family_id": "V6_CS_F044",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "executor-mention",
+      "editing",
+      "inline-text"
+    ],
+    "state": {
+      "message": "Nova 写的那份 dossier de candidature 我觉得还行，你帮我润色一下法语就好，不用改结构",
+      "recent_context": "",
+      "reference_text": "Madame, Monsieur, je me permets de vous adresser ma candidature pour le Master en design d'interaction. Depuis trois ans, je travaille comme designer UX dans une start-up et j'ai eu l'occasion de mener plusieurs projets de recherche utilisateur...",
+      "attachments": [],
+      "candidate_executors": [
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-045",
+    "group_id": "V6_CS-G045",
+    "family_id": "V6_CS_F045",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "browser",
+      "marketplace",
+      "listing-edit"
+    ],
+    "state": {
+      "message": "帮我登录二手网站的账号，把我挂的那三件 meubles（canapé、table basse、étagère）价格各降 10%",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "yes",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-046",
+    "group_id": "V6_CS-G046",
+    "family_id": "V6_CS_F046",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "research",
+      "insurance",
+      "comparison",
+      "fact-check"
+    ],
+    "state": {
+      "message": "帮我做一个 tableau 对比法国三家 mutuelle 的 garanties（optique、dentaire、hospitalisation）和月费，要最新的 tarifs，然后再独立核对一遍数字，别有错",
+      "recent_context": "我是 35 岁自由职业者，没有家属。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-047",
+    "group_id": "V6_CS-G047",
+    "family_id": "V6_CS_F047",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "unclear",
+      "executor-unclear",
+      "missing-context"
+    ],
+    "state": {
+      "message": "那个… 让上次那个 agent 继续做吧，就是那个 truc, c'est quoi déjà？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "unclear",
+      "difficulty": "unclear",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "unclear",
+      "run_commands": "unclear",
+      "browser_use": "no",
+      "executor_intent": "unclear",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-048",
+    "group_id": "V6_CS-G048",
+    "family_id": "V6_CS_F048",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "file-organization",
+      "photos",
+      "rename"
+    ],
+    "state": {
+      "message": "把我 photos/vacances 文件夹里的照片按 ville 分好子文件夹，文件名统一改成 ville_date 的格式",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "image",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-049",
+    "group_id": "V6_CS-G049",
+    "family_id": "V6_CS_F049",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "long-form",
+      "academic",
+      "review"
+    ],
+    "state": {
+      "message": "帮我写一份 mémoire 的详细大纲加完整引言，主题是 l'impact de l'IA générative sur le marché du travail en France。引用必须真实可查，写完再从评审的角度独立 review 一遍，指出论证薄弱的地方",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "writing",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-050",
+    "group_id": "V6_CS-G050",
+    "family_id": "V6_CS_F050",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-fr",
+      "data_analysis",
+      "budget",
+      "spreadsheet"
+    ],
+    "state": {
+      "message": "把这个 Excel 里的 dépenses 按类别汇总一下，再告诉我哪个月超支最多、主要超在哪",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "data_analysis",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-051",
+    "group_id": "V6_CS-G051",
+    "family_id": "V6_CS_F051",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en-fr",
+      "translation",
+      "executor-assign"
+    ],
+    "state": {
+      "message": "别用 Orion，让 Muse 帮我把这段 pitch 翻成法语，保持 punchy：\"We help small cafés cut food waste by 30% with a simple daily forecast.\"",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Orion",
+        "Muse"
+      ]
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "assign",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-052",
+    "group_id": "V6_CS-G052",
+    "family_id": "V6_CS_F052",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en-fr",
+      "monitoring",
+      "recurring",
+      "release-notes"
+    ],
+    "state": {
+      "message": "Chaque lundi 9h 帮我 check 一下这几个项目的 release notes：Vite、Bun、Deno。有 breaking changes 就 flag 出来，没有就一句 \"rien de neuf\"",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "standard",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "recurring"
+    }
+  },
+  {
+    "id": "V6_CS-053",
+    "group_id": "V6_CS-G053",
+    "family_id": "V6_CS_F053",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en-fr",
+      "video",
+      "voice-over",
+      "subtitles",
+      "render"
+    ],
+    "state": {
+      "message": "帮我剪一个 30 秒的 promo video，素材都在 assets/ 里（几段 clips 和产品图），voice-over 用 français，字幕 English，最后 render 成竖屏 9:16",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "media",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "mixed",
+      "document_read": "no",
+      "media_output": "mixed",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-054",
+    "group_id": "V6_CS-G054",
+    "family_id": "V6_CS_F054",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en-fr",
+      "translation",
+      "document",
+      "tables"
+    ],
+    "state": {
+      "message": "Le PDF attaché est en chinois — 帮我 translate 成 English 和 français 两个版本，表格格式要保留",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-055",
+    "group_id": "V6_CS-G055",
+    "family_id": "V6_CS_F055",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en-fr",
+      "executor-reassign",
+      "i18n",
+      "lint"
+    ],
+    "state": {
+      "message": "Alex 之前负责的 i18n 那块现在交给 Nova。把 locales/fr.json 和 locales/en.json 里缺的 key 补齐，traductions 先用 placeholder 也行，然后跑一下 i18n lint",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Alex",
+        "Nova"
+      ]
+    },
+    "expected": {
+      "task_type": "coding",
+      "difficulty": "standard",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "write",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "reassign",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-056",
+    "group_id": "V6_CS-G056",
+    "family_id": "V6_CS_F056",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en-fr",
+      "reminder",
+      "once"
+    ],
+    "state": {
+      "message": "下周五 18h 之前 remind me 给 la mairie 打电话 about 停车许可",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "automation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "once"
+    }
+  },
+  {
+    "id": "V6_CS-057",
+    "group_id": "V6_CS-G057",
+    "family_id": "V6_CS_F057",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en-fr",
+      "translation",
+      "slang"
+    ],
+    "state": {
+      "message": "这句 \"on se capte plus tard\" 是什么意思？in English 怎么说比较自然？",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "translation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-058",
+    "group_id": "V6_CS-G058",
+    "family_id": "V6_CS_F058",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en-fr",
+      "research",
+      "company-setup",
+      "tax",
+      "comparison"
+    ],
+    "state": {
+      "message": "帮我对比一下在 Paris、Shanghai、Singapore 三地开一个 remote-first company entity 的 corporate tax、setup cost 和 timeline。sources 要官方的，chiffres 要交叉核对，最后给个 recommendation",
+      "recent_context": "团队 6 个人，全远程，主要客户在欧洲。",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "research",
+      "difficulty": "complex",
+      "web_search": "yes",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "swarm",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-059",
+    "group_id": "V6_CS-G059",
+    "family_id": "V6_CS_F059",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en-fr",
+      "conversation",
+      "executor-mention"
+    ],
+    "state": {
+      "message": "Muse 是不是那个比较擅长 design 的 agent ？Juste une question, 不用 assign 给它",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": [
+        "Muse",
+        "Orion"
+      ]
+    },
+    "expected": {
+      "task_type": "conversation",
+      "difficulty": "simple",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "no",
+      "media_output": "none",
+      "project_access": "none",
+      "run_commands": "no",
+      "browser_use": "no",
+      "executor_intent": "mention_only",
+      "orchestration": "direct",
+      "schedule_intent": "none"
+    }
+  },
+  {
+    "id": "V6_CS-060",
+    "group_id": "V6_CS-G060",
+    "family_id": "V6_CS_F060",
+    "category": "codeswitch_multilingual",
+    "language": "cs",
+    "tags": [
+      "zh-en-fr",
+      "mixed",
+      "meeting-prep",
+      "metrics",
+      "one-pager"
+    ],
+    "state": {
+      "message": "On a un meeting avec le client lundi, 帮我准备一下：先看 brief.docx 里他们的 concerns，再跑一下 analytics/ 里最新的 retention query，最后出一份 one-pager in English，把数据和回应对上",
+      "recent_context": "",
+      "reference_text": "",
+      "attachments": [],
+      "candidate_executors": []
+    },
+    "expected": {
+      "task_type": "mixed",
+      "difficulty": "complex",
+      "web_search": "no",
+      "input_modality": "text",
+      "document_read": "yes",
+      "media_output": "none",
+      "project_access": "read",
+      "run_commands": "yes",
+      "browser_use": "no",
+      "executor_intent": "none",
+      "orchestration": "single_agent",
+      "schedule_intent": "none"
+    }
+  }
+]

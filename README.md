@@ -22,7 +22,9 @@
   <img src="docs/assets/sealed-per-head-light.svg" width="880" alt="Per-head accuracy on 30 sealed real requests, v4 to v5, ordered by gain: project_access 26.7% to 96.7%, run_commands 40.0% to 96.7%, difficulty 33.3% to 80.0%, executor_intent 73.3% to 80.0%, task_type 86.7% to 93.3%, document_read 70.0% to 73.3%; media_output 100%, web_search, input_modality and browser_use 96.7% unchanged. Mean 72.0% to 91.0%.">
 </picture>
 
-v4 was trained on synthetic data only and scored 97.8% on the synthetic test, but 72.0% on real requests: it underrated how hard real coding work is and missed when a request needs project write access and commands. Adding 75 reviewed real rows (v5) fixed exactly those heads. The sealed set is 30 real requests, one per task group, frozen before v5 training and scored once. On the same 30 items, v5 is 2-3 points behind fine-tuned models 2.5x and 12x its size and ahead of a 9B model used zero-shot ([details](eval/REAL_TRAFFIC.md)). Production runs v4; v5 is evaluated and rolling out next.
+v4 was trained on synthetic data only and scored 97.8% on the synthetic test, but 72.0% on real requests: it underrated how hard real coding work is and missed when a request needs project write access and commands. Adding 75 reviewed real rows (v5) fixed exactly those heads. The sealed set is 30 real requests, one per task group, frozen before v5 training and scored once. On the same 30 items, v5 is 2-3 points behind fine-tuned models 2.5x and 12x its size and ahead of a 9B model used zero-shot ([details](eval/REAL_TRAFFIC.md)).
+
+**Task Router v6** expands synthetic training to 1,259 ZH/EN/FR/code-switching rows (plus 150 family-disjoint calibration rows, `T = 3.141`, calibration ECE `0.0736 -> 0.0249`), preserves all ten core heads unchanged, and adds two optional advisory heads (`orchestration`, `schedule_intent`). On the frozen 160-row 4-slice multilingual held-out eval ([`data/eval_v6_slices.jsonl`](data/eval_v6_slices.jsonl), zero family overlap), Core-10 mean rises from **90.0% (v4) to 96.3% (v6)** (exact 40.0% → 66.9%, French Core-10 87.3% → 96.3%, optional 2 heads 60.6% → 97.8%) while `data/test.jsonl` rises to **99.2%** (exact 91.7%) and `data/blind_test_v4.jsonl` holds **99.5%**. FP32 ONNX reaches **100.0% agreement** with PyTorch across 2,200 Core-10 decisions; see [`eval/v6/`](eval/v6/) and [`wyt-si-sync-pack.md`](wyt-si-sync-pack.md). Offline scoring of v6 on the private 30-item sealed real-traffic holdout is pending before live rollout. Production runs v4.
 
 ## How it works
 
@@ -96,7 +98,8 @@ Deployment, limits and privacy: [`service/README.md`](service/README.md). Contra
 | [`MODEL_CARD.md`](MODEL_CARD.md) | Architecture, all labels, training data and procedure, evaluation, limitations. |
 | [`data/`](data/) | The synthetic bilingual dataset: splits for every round, questions, hashes, provenance, label guide. |
 | [`training/`](training/) | Dataset builder, evaluator and the Colab notebook for one training round. |
-| [`eval/`](eval/) | Per-round synthetic reports, and the [real-traffic results](eval/REAL_TRAFFIC.md) with the open-model comparison. |
+| [`eval/`](eval/) | Per-round synthetic reports, [v6 multilingual + ONNX reports](eval/v6/), and the [real-traffic results](eval/REAL_TRAFFIC.md) with the open-model comparison. |
+| [`wyt-si-sync-pack.md`](wyt-si-sync-pack.md) | Verified v6 metrics JSON, `wyt.si/task-router/` copy diff, and `en` / `zh-CN` / `fr` release summaries. |
 | [`service/`](service/) | The inference API: app, request contract, OpenAPI spec, [API reference](service/API.md), deploy examples. |
 | [`tests/`](tests/) | Standard-library tests for all of the above. |
 
